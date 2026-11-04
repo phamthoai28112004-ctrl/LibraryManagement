@@ -1,0 +1,24 @@
+﻿# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+publish/
+
+# Logs & uploads
+logs/
+*.log
+backend/src/Library.Api/wwwroot/uploads/
+
+# Frontend
+node_modules/
+frontend/dist/
+.vite/
+
+# IDE / OS
+.idea/
+*.swp
+Thumbs.db
+.DS_Store

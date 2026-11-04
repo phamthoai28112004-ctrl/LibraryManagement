@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/backend/" />
+  <Folder Name="/backend/src/">
+    <Project Path="backend/src/Library.Api/Library.Api.csproj" />
+    <Project Path="backend/src/Library.Application/Library.Application.csproj" />
+    <Project Path="backend/src/Library.Domain/Library.Domain.csproj" />
+    <Project Path="backend/src/Library.Infrastructure/Library.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/backend/tests/">
+    <Project Path="backend/tests/Library.UnitTests/Library.UnitTests.csproj" />
+  </Folder>
+</Solution>
