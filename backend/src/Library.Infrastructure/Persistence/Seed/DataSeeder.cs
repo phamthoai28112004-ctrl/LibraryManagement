@@ -1,4 +1,4 @@
-using System.Globalization;
+﻿using System.Globalization;
 using Library.Application.Abstractions;
 using Library.Application.Common;
 using Library.Application.Features.Admin;
@@ -11,8 +11,8 @@ namespace Library.Infrastructure.Persistence.Seed;
 
 /// <summary>
 /// Dữ liệu mẫu cho Development (SPEC mục 8). Idempotent: chỉ thêm phần còn thiếu.
-/// Đã có vai trò, tài khoản admin/thuthu, tham số CauHinh (Phase 2) và danh mục + đầu sách + bản sao (Phase 3);
-/// bạn đọc, phiếu mượn... thêm ở phase sau.
+/// Đã có vai trò, tài khoản admin/thuthu, tham số CauHinh (Phase 2), danh mục + đầu sách + bản sao (Phase 3),
+/// bạn đọc + thẻ (Phase 4); phiếu mượn... thêm ở phase sau.
 /// </summary>
 public class DataSeeder(
     AppDbContext db,
@@ -20,15 +20,23 @@ public class DataSeeder(
     RoleManager<VaiTro> roleManager,
     IClock clock,
     CatalogSeeder catalogSeeder,
+    ReaderSeeder readerSeeder,
     ILogger<DataSeeder> logger)
 {
     public async Task SeedAsync(CancellationToken cancellationToken = default)
+    {
+        await SeedNenAsync(cancellationToken);
+        await catalogSeeder.SeedAsync(cancellationToken);
+        await readerSeeder.SeedAsync(cancellationToken);
+    }
+
+    /// <summary>Phần nền: vai trò, tài khoản admin/thuthu và tham số CauHinh (không gồm danh mục, bạn đọc).</summary>
+    public async Task SeedNenAsync(CancellationToken cancellationToken = default)
     {
         await SeedRolesAsync();
         await SeedUserAsync("admin", "admin@library.local", "Quản trị viên", "Admin@123", Roles.Admin);
         await SeedUserAsync("thuthu", "thuthu@library.local", "Thủ thư", "ThuThu@123", Roles.ThuThu);
         await SeedCauHinhAsync(cancellationToken);
-        await catalogSeeder.SeedAsync(cancellationToken);
     }
 
     private async Task SeedRolesAsync()

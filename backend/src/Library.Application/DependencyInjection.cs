@@ -3,6 +3,7 @@ using Library.Application.Features.Admin;
 using Library.Application.Features.Auth;
 using Library.Application.Features.Books;
 using Library.Application.Features.Catalog;
+using Library.Application.Features.Readers;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace Library.Application;
@@ -20,6 +21,7 @@ public static class DependencyInjection
         services.AddScoped<IPublisherService, PublisherService>();
         services.AddScoped<IBookService, BookService>();
         services.AddScoped<ICopyService, CopyService>();
+        services.AddScoped<IReaderService, ReaderService>();
         return services;
     }
 }

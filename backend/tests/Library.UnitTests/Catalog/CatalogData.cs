@@ -52,15 +52,17 @@ public static class CatalogData
             NgayNhap = DateOnly.FromDateTime(DateTime.UtcNow),
         };
 
+    private static int _soNguoiMuon;
+
     public record NguoiMuon(int MaThe, int MaThuThu, int MaBanDoc);
 
     public static async Task<NguoiMuon> TaoNguoiMuonAsync(AppDbContext db)
     {
         var thuThu = new NguoiDung { UserName = "tt", NormalizedUserName = "TT", Email = "tt@x.vn", HoTen = "Thủ thư", NgayTao = DateTime.UtcNow };
-        var banDoc = new BanDoc { HoTen = "Bạn đọc", LoaiBanDoc = LoaiBanDoc.SinhVien, SoGiayTo = "123456789", NgayTao = DateTime.UtcNow };
+        var banDoc = new BanDoc { HoTen = "Bạn đọc", LoaiBanDoc = LoaiBanDoc.SinhVien, SoGiayTo = $"TEST{Interlocked.Increment(ref _soNguoiMuon):D6}", NgayTao = DateTime.UtcNow };
         var the = new TheThuVien
         {
-            SoThe = "TV2026000001", BanDoc = banDoc, TrangThai = TrangThaiThe.HoatDong,
+            SoThe = $"TS{_soNguoiMuon:D10}", BanDoc = banDoc, TrangThai = TrangThaiThe.HoatDong,
             NgayCap = DateOnly.FromDateTime(DateTime.UtcNow), NgayHetHan = DateOnly.FromDateTime(DateTime.UtcNow.AddYears(1)),
         };
         db.AddRange(thuThu, banDoc, the);

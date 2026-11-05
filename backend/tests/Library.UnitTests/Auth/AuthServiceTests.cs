@@ -24,7 +24,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task Login_DungMatKhau_TraTokenVaVaiTro()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
 
@@ -38,7 +38,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task Login_BangEmail_ThanhCong()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
 
@@ -50,7 +50,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task Login_SaiMatKhauHoacKhongTonTai_CungMotThongBaoChung()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
 
@@ -64,7 +64,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task Login_Sai5Lan_BiKhoaKeCaKhiNhapDung()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
 
@@ -78,7 +78,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task Login_TaiKhoanBiVoHieuHoa_BiTuChoi()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using (var scope = _host.NewScope())
         {
             var users = scope.ServiceProvider.GetRequiredService<UserManager<NguoiDung>>();
@@ -96,7 +96,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task Register_TaoNguoiDungBanDocVaBanDocMoi()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
         var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
@@ -113,7 +113,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task Register_CungSoGiayToChuaCoTaiKhoan_LienKetBanDocCu()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
         var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
@@ -131,7 +131,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task Register_SoGiayToDaCoTaiKhoan_BiTuChoiVaKhongTaoNguoiDung()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
         var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
@@ -147,7 +147,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task Register_TrungTenDangNhapHoacEmail_BiTuChoi()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
 
@@ -161,7 +161,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task ForgotPassword_EmailKhongTonTai_KhongLoiVaKhongGuiMail()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
 
@@ -173,7 +173,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task ForgotPassword_RoiResetPassword_DangNhapDuocBangMatKhauMoi()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
 
@@ -195,7 +195,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task ResetPassword_TokenSai_BiTuChoi()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
 
@@ -208,7 +208,7 @@ public class AuthServiceTests : IDisposable
     [Fact]
     public async Task ChangePassword_SaiMatKhauCu_BiTuChoi_DungThiDoiDuoc()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
         var admin = await scope.ServiceProvider.GetRequiredService<UserManager<NguoiDung>>().FindByNameAsync("admin");

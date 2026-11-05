@@ -64,6 +64,7 @@ public static class DependencyInjection
         else services.AddScoped<IEmailSender, SmtpEmailSender>();
 
         services.AddScoped<CatalogSeeder>();
+        services.AddScoped<ReaderSeeder>();
         services.AddScoped<DataSeeder>();
 
         return services;

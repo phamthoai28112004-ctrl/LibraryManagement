@@ -24,7 +24,7 @@ public class UserServiceTests : IDisposable
     [Fact]
     public async Task List_TraVaiTroTungNguoiVaLocDuocTheoVaiTro()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var service = scope.ServiceProvider.GetRequiredService<IUserService>();
 
@@ -39,7 +39,7 @@ public class UserServiceTests : IDisposable
     [Fact]
     public async Task CreateThuThu_TaoTaiKhoanVaGhiNhatKy()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var service = scope.ServiceProvider.GetRequiredService<IUserService>();
         var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
@@ -54,7 +54,7 @@ public class UserServiceTests : IDisposable
     [Fact]
     public async Task Lock_TuKhoaChinhMinh_BiTuChoi()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var service = scope.ServiceProvider.GetRequiredService<IUserService>();
         var adminId = await IdAsync(scope, "admin");
@@ -66,7 +66,7 @@ public class UserServiceTests : IDisposable
     [Fact]
     public async Task Lock_RoiUnlock_NguoiDungKhongDangNhapDuocRoiDangNhapLai()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var service = scope.ServiceProvider.GetRequiredService<IUserService>();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();
@@ -84,7 +84,7 @@ public class UserServiceTests : IDisposable
     [Fact]
     public async Task UpdateRoles_TuBoQuyenAdminCuaMinh_BiTuChoi()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var service = scope.ServiceProvider.GetRequiredService<IUserService>();
         var adminId = await IdAsync(scope, "admin");
@@ -97,7 +97,7 @@ public class UserServiceTests : IDisposable
     [Fact]
     public async Task UpdateRoles_DoiVaiTroNguoiKhac_ThanhCong()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var service = scope.ServiceProvider.GetRequiredService<IUserService>();
         _host.CurrentUser.DangNhap(await IdAsync(scope, "admin"), Roles.Admin);
@@ -111,7 +111,7 @@ public class UserServiceTests : IDisposable
     [Fact]
     public async Task ResetPassword_DatMatKhauMoiVaXoaKhoaDangNhapSai()
     {
-        await _host.SeedAsync();
+        await _host.SeedNenAsync();
         await using var scope = _host.NewScope();
         var service = scope.ServiceProvider.GetRequiredService<IUserService>();
         var auth = scope.ServiceProvider.GetRequiredService<IAuthService>();

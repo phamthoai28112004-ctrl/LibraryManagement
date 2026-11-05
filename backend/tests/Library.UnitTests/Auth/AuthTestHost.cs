@@ -67,10 +67,18 @@ public sealed class AuthTestHost : IDisposable
 
     public AsyncServiceScope NewScope() => _root.CreateAsyncScope();
 
+    /// <summary>Seed đầy đủ như Development: nền + danh mục/đầu sách + bạn đọc.</summary>
     public async Task SeedAsync()
     {
         await using var scope = NewScope();
         await scope.ServiceProvider.GetRequiredService<DataSeeder>().SeedAsync();
+    }
+
+    /// <summary>Chỉ vai trò, tài khoản admin/thuthu và CauHinh (đủ cho test xác thực/quản trị).</summary>
+    public async Task SeedNenAsync()
+    {
+        await using var scope = NewScope();
+        await scope.ServiceProvider.GetRequiredService<DataSeeder>().SeedNenAsync();
     }
 
     public void Dispose()
