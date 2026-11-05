@@ -1,19 +1,33 @@
 ﻿using Library.Application.Abstractions;
+using Library.Application.Common;
 using Library.Application.Features.Admin;
 using Library.Domain.Entities;
+using Library.Infrastructure.Identity;
 using Library.Infrastructure.Persistence;
+using Library.Infrastructure.Persistence.Seed;
 using Library.Infrastructure.Services;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace Library.Infrastructure;
 
 public static class DependencyInjection
 {
-    public static IServiceCollection AddInfrastructure(this IServiceCollection services, string connectionString)
+    public static IServiceCollection AddInfrastructure(
+        this IServiceCollection services,
+        string connectionString,
+        IConfiguration configuration,
+        bool isDevelopment,
+        Action<DbContextOptionsBuilder>? configureDb = null)
     {
-        services.AddDbContext<AppDbContext>(options => options.UseSqlServer(connectionString));
+        // configureDb chỉ để test thay provider (SQLite in-memory).
+        services.AddDbContext<AppDbContext>(options =>
+        {
+            if (configureDb is null) options.UseSqlServer(connectionString);
+            else configureDb(options);
+        });
         services.AddScoped<IAppDbContext>(sp => sp.GetRequiredService<AppDbContext>());
 
         services.AddIdentityCore<NguoiDung>(options =>
@@ -37,6 +51,17 @@ public static class DependencyInjection
         services.AddMemoryCache();
         services.AddSingleton<IClock, SystemClock>();
         services.AddScoped<ICauHinhService, CauHinhService>();
+
+        services.Configure<JwtOptions>(configuration.GetSection(JwtOptions.SectionName));
+        services.Configure<FrontendOptions>(configuration.GetSection(FrontendOptions.SectionName));
+        services.Configure<SmtpOptions>(configuration.GetSection(SmtpOptions.SectionName));
+        services.AddScoped<ITokenService, TokenService>();
+
+        // Development chỉ ghi email ra log; môi trường khác gửi qua SMTP (MailKit).
+        if (isDevelopment) services.AddScoped<IEmailSender, LogEmailSender>();
+        else services.AddScoped<IEmailSender, SmtpEmailSender>();
+
+        services.AddScoped<DataSeeder>();
 
         return services;
     }

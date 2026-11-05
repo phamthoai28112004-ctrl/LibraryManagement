@@ -1,0 +1,96 @@
+using Library.Application;
+using Library.Application.Abstractions;
+using Library.Application.Common;
+using Library.Infrastructure;
+using Library.Infrastructure.Persistence;
+using Library.Infrastructure.Persistence.Seed;
+using Microsoft.Data.Sqlite;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.DependencyInjection.Extensions;
+using Microsoft.Extensions.Logging;
+
+namespace Library.UnitTests.Auth;
+
+/// <summary>Dựng DI thật (Identity, service, seeder) trên SQLite in-memory; chỉ thay email sender và CurrentUser.</summary>
+public sealed class AuthTestHost : IDisposable
+{
+    private readonly SqliteConnection _connection = new("DataSource=:memory:");
+    private readonly ServiceProvider _root;
+
+    public FakeEmailSender Emails { get; } = new();
+    public FakeCurrentUser CurrentUser { get; } = new();
+
+    public AuthTestHost()
+    {
+        _connection.Open();
+
+        var configuration = new ConfigurationBuilder().AddInMemoryCollection(new Dictionary<string, string?>
+        {
+            ["Jwt:Issuer"] = "LibraryApi",
+            ["Jwt:Audience"] = "LibraryClient",
+            ["Jwt:Key"] = "khoa-bi-mat-dung-cho-unit-test-0123456789",
+            ["Jwt:ExpiresHours"] = "8",
+            ["Frontend:BaseUrl"] = "http://localhost:5173",
+        }).Build();
+
+        var services = new ServiceCollection();
+        services.AddLogging(b => b.SetMinimumLevel(LogLevel.Warning));
+        services.AddDataProtection(); // Web host tự đăng ký; test phải thêm cho token đặt lại mật khẩu.
+        services.AddApplication();
+        services.AddInfrastructure("Server=unused", configuration, isDevelopment: true, o => o.UseSqlite(_connection));
+
+        services.RemoveAll<IEmailSender>();
+        services.AddSingleton<IEmailSender>(Emails);
+        services.RemoveAll<ICurrentUser>();
+        services.AddSingleton<ICurrentUser>(CurrentUser);
+
+        _root = services.BuildServiceProvider();
+
+        using var scope = _root.CreateScope();
+        scope.ServiceProvider.GetRequiredService<AppDbContext>().Database.EnsureCreated();
+    }
+
+    public AsyncServiceScope NewScope() => _root.CreateAsyncScope();
+
+    public async Task SeedAsync()
+    {
+        await using var scope = NewScope();
+        await scope.ServiceProvider.GetRequiredService<DataSeeder>().SeedAsync();
+    }
+
+    public void Dispose()
+    {
+        _root.Dispose();
+        _connection.Dispose();
+    }
+}
+
+public class FakeEmailSender : IEmailSender
+{
+    public List<(string To, string Subject, string Body)> Sent { get; } = [];
+
+    public Task SendAsync(string to, string subject, string htmlBody, CancellationToken cancellationToken = default)
+    {
+        Sent.Add((to, subject, htmlBody));
+        return Task.CompletedTask;
+    }
+}
+
+public class FakeCurrentUser : ICurrentUser
+{
+    private readonly List<string> _roles = [];
+
+    public bool IsAuthenticated => UserId is not null;
+    public int? UserId { get; private set; }
+    public IReadOnlyCollection<string> Roles => _roles;
+    public bool IsInRole(string role) => _roles.Contains(role);
+
+    public void DangNhap(int userId, params string[] roles)
+    {
+        UserId = userId;
+        _roles.Clear();
+        _roles.AddRange(roles);
+    }
+}

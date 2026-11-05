@@ -1,4 +1,5 @@
 ﻿using Library.Domain.Entities;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Storage;
 
@@ -15,6 +16,7 @@ public interface IAppDbContext
     DbSet<BanSao> BanSaos { get; }
     DbSet<NguoiDung> NguoiDungs { get; }
     DbSet<VaiTro> VaiTros { get; }
+    DbSet<IdentityUserRole<int>> UserRoles { get; }
     DbSet<BanDoc> BanDocs { get; }
     DbSet<TheThuVien> TheThuViens { get; }
     DbSet<PhieuMuon> PhieuMuons { get; }

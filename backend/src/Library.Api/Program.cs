@@ -6,7 +6,9 @@ using Library.Application;
 using Library.Application.Abstractions;
 using Library.Infrastructure;
 using Library.Infrastructure.Persistence;
+using Library.Infrastructure.Persistence.Seed;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
@@ -25,7 +27,9 @@ var configuration = builder.Configuration;
 builder.Services.AddApplication();
 builder.Services.AddInfrastructure(
     configuration.GetConnectionString("Default")
-    ?? throw new InvalidOperationException("Thiếu ConnectionStrings:Default."));
+    ?? throw new InvalidOperationException("Thiếu ConnectionStrings:Default."),
+    configuration,
+    builder.Environment.IsDevelopment());
 
 builder.Services.AddHttpContextAccessor();
 builder.Services.AddScoped<ICurrentUser, CurrentUser>();
@@ -129,10 +133,19 @@ builder.Services.AddOpenApi(options =>
             BearerFormat = "JWT",
             Description = "Dán JWT nhận được từ /api/auth/login (không cần gõ tiền tố Bearer).",
         };
-        document.Security =
-        [
-            new OpenApiSecurityRequirement { [new OpenApiSecuritySchemeReference("Bearer", document)] = [] },
-        ];
+        return Task.CompletedTask;
+    });
+    options.AddOperationTransformer((operation, context, _) =>
+    {
+        var metadata = context.Description.ActionDescriptor.EndpointMetadata;
+        if (metadata.OfType<IAuthorizeData>().Any() && !metadata.OfType<IAllowAnonymous>().Any())
+        {
+            operation.Security ??= [];
+            operation.Security.Add(new OpenApiSecurityRequirement
+            {
+                [new OpenApiSecuritySchemeReference("Bearer", context.Document)] = [],
+            });
+        }
         return Task.CompletedTask;
     });
 });
@@ -161,7 +174,8 @@ if (app.Environment.IsDevelopment())
 
     using var scope = app.Services.CreateScope();
     await scope.ServiceProvider.GetRequiredService<AppDbContext>().Database.MigrateAsync();
-    // DataSeeder (dữ liệu mẫu, Seed:Enabled) thêm ở phase sau.
+    if (configuration.GetValue<bool>("Seed:Enabled"))
+        await scope.ServiceProvider.GetRequiredService<DataSeeder>().SeedAsync();
 }
 
 app.MapFallbackToFile("index.html");
