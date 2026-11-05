@@ -55,12 +55,15 @@ public static class DependencyInjection
         services.Configure<JwtOptions>(configuration.GetSection(JwtOptions.SectionName));
         services.Configure<FrontendOptions>(configuration.GetSection(FrontendOptions.SectionName));
         services.Configure<SmtpOptions>(configuration.GetSection(SmtpOptions.SectionName));
+        services.Configure<FileStorageOptions>(configuration.GetSection(FileStorageOptions.SectionName));
+        services.AddScoped<IFileStorage, LocalFileStorage>();
         services.AddScoped<ITokenService, TokenService>();
 
         // Development chỉ ghi email ra log; môi trường khác gửi qua SMTP (MailKit).
         if (isDevelopment) services.AddScoped<IEmailSender, LogEmailSender>();
         else services.AddScoped<IEmailSender, SmtpEmailSender>();
 
+        services.AddScoped<CatalogSeeder>();
         services.AddScoped<DataSeeder>();
 
         return services;

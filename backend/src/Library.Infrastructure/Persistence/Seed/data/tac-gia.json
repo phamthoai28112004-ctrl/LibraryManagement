@@ -1,0 +1,242 @@
+[
+  {
+    "ten": "Robert C. Martin",
+    "namSinh": 1952,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Kỹ sư phần mềm người Mỹ, thường được gọi là Uncle Bob, tác giả nhiều sách về mã sạch và phát triển phần mềm linh hoạt."
+  },
+  {
+    "ten": "Martin Fowler",
+    "namSinh": 1963,
+    "quocTich": "Anh",
+    "tieuSu": "Kỹ sư phần mềm người Anh, chuyên gia về kiến trúc phần mềm, tái cấu trúc mã và phương pháp linh hoạt."
+  },
+  {
+    "ten": "Donald E. Knuth",
+    "namSinh": 1938,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Nhà khoa học máy tính người Mỹ, giáo sư danh dự Đại học Stanford, tác giả bộ The Art of Computer Programming và hệ soạn thảo TeX."
+  },
+  {
+    "ten": "Thomas H. Cormen",
+    "namSinh": null,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Giáo sư khoa học máy tính tại Dartmouth College, đồng tác giả giáo trình Introduction to Algorithms."
+  },
+  {
+    "ten": "Andrew S. Tanenbaum",
+    "namSinh": 1944,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Giáo sư khoa học máy tính người Mỹ gốc Hà Lan, tác giả hệ điều hành MINIX và nhiều giáo trình về hệ điều hành, mạng máy tính."
+  },
+  {
+    "ten": "Abraham Silberschatz",
+    "namSinh": null,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Giáo sư khoa học máy tính, đồng tác giả các giáo trình kinh điển về hệ điều hành và cơ sở dữ liệu."
+  },
+  {
+    "ten": "Ian Sommerville",
+    "namSinh": null,
+    "quocTich": "Anh",
+    "tieuSu": "Giáo sư kỹ thuật phần mềm người Anh, tác giả giáo trình Software Engineering."
+  },
+  {
+    "ten": "Brian W. Kernighan",
+    "namSinh": 1942,
+    "quocTich": "Canada",
+    "tieuSu": "Nhà khoa học máy tính, đồng tác giả The C Programming Language, từng làm việc tại Bell Labs và giảng dạy tại Đại học Princeton."
+  },
+  {
+    "ten": "Bjarne Stroustrup",
+    "namSinh": 1950,
+    "quocTich": "Đan Mạch",
+    "tieuSu": "Nhà khoa học máy tính người Đan Mạch, cha đẻ của ngôn ngữ lập trình C++."
+  },
+  {
+    "ten": "William Stallings",
+    "namSinh": null,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Tác giả người Mỹ của nhiều giáo trình về kiến trúc máy tính, truyền thông dữ liệu và an ninh thông tin."
+  },
+  {
+    "ten": "Steve McConnell",
+    "namSinh": null,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Kỹ sư phần mềm người Mỹ, tác giả Code Complete và nhiều sách về quản lý dự án phần mềm."
+  },
+  {
+    "ten": "Kent Beck",
+    "namSinh": 1961,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Kỹ sư phần mềm người Mỹ, người khởi xướng Extreme Programming và phát triển hướng kiểm thử (TDD)."
+  },
+  {
+    "ten": "Herbert Schildt",
+    "namSinh": null,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Tác giả người Mỹ của loạt sách tham khảo và nhập môn về Java, C, C++ và C#."
+  },
+  {
+    "ten": "Mark Lutz",
+    "namSinh": null,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Tác giả và giảng viên Python người Mỹ, nổi tiếng với Learning Python và Programming Python."
+  },
+  {
+    "ten": "Đỗ Xuân Lôi",
+    "namSinh": null,
+    "quocTich": "Việt Nam",
+    "tieuSu": "Giảng viên, tác giả giáo trình Cấu trúc dữ liệu và giải thuật được dùng tại nhiều trường đại học Việt Nam."
+  },
+  {
+    "ten": "Nguyễn Đức Nghĩa",
+    "namSinh": null,
+    "quocTich": "Việt Nam",
+    "tieuSu": "Giảng viên Đại học Bách khoa Hà Nội, tác giả các giáo trình toán rời rạc và tối ưu hóa."
+  },
+  {
+    "ten": "Lê Minh Hoàng",
+    "namSinh": null,
+    "quocTich": "Việt Nam",
+    "tieuSu": "Giảng viên Đại học Sư phạm Hà Nội, tác giả tài liệu về giải thuật và lập trình."
+  },
+  {
+    "ten": "N. Gregory Mankiw",
+    "namSinh": 1958,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Nhà kinh tế học người Mỹ, giáo sư Đại học Harvard, tác giả các giáo trình kinh tế học nhập môn được dùng rộng rãi."
+  },
+  {
+    "ten": "Paul Krugman",
+    "namSinh": 1953,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Nhà kinh tế học người Mỹ, đoạt giải Nobel Kinh tế năm 2008 cho nghiên cứu về thương mại quốc tế."
+  },
+  {
+    "ten": "Philip Kotler",
+    "namSinh": 1931,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Giáo sư marketing người Mỹ, được xem là một trong những người đặt nền móng cho marketing hiện đại."
+  },
+  {
+    "ten": "Peter F. Drucker",
+    "namSinh": 1909,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Nhà tư tưởng quản trị người Mỹ gốc Áo, được coi là cha đẻ của quản trị học hiện đại."
+  },
+  {
+    "ten": "Michael E. Porter",
+    "namSinh": 1947,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Giáo sư Trường Kinh doanh Harvard, chuyên gia về chiến lược cạnh tranh."
+  },
+  {
+    "ten": "Adam Smith",
+    "namSinh": 1723,
+    "quocTich": "Scotland",
+    "tieuSu": "Nhà kinh tế học và triết gia người Scotland, được xem là cha đẻ của kinh tế học cổ điển."
+  },
+  {
+    "ten": "Benjamin Graham",
+    "namSinh": 1894,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Nhà kinh tế học và nhà đầu tư người Mỹ gốc Anh, người đặt nền móng cho trường phái đầu tư giá trị."
+  },
+  {
+    "ten": "Nguyễn Nhật Ánh",
+    "namSinh": 1955,
+    "quocTich": "Việt Nam",
+    "tieuSu": "Nhà văn Việt Nam nổi tiếng với các tác phẩm viết cho tuổi thơ và tuổi mới lớn."
+  },
+  {
+    "ten": "Nam Cao",
+    "namSinh": 1917,
+    "quocTich": "Việt Nam",
+    "tieuSu": "Nhà văn hiện thực xuất sắc của văn học Việt Nam trước năm 1945, tác giả Chí Phèo và Lão Hạc."
+  },
+  {
+    "ten": "Nguyễn Du",
+    "namSinh": 1765,
+    "quocTich": "Việt Nam",
+    "tieuSu": "Đại thi hào dân tộc Việt Nam, tác giả Truyện Kiều."
+  },
+  {
+    "ten": "Tô Hoài",
+    "namSinh": 1920,
+    "quocTich": "Việt Nam",
+    "tieuSu": "Nhà văn Việt Nam, tác giả Dế Mèn phiêu lưu ký."
+  },
+  {
+    "ten": "Vũ Trọng Phụng",
+    "namSinh": 1912,
+    "quocTich": "Việt Nam",
+    "tieuSu": "Nhà văn Việt Nam nổi tiếng với tiểu thuyết trào phúng Số đỏ."
+  },
+  {
+    "ten": "Ngô Tất Tố",
+    "namSinh": 1893,
+    "quocTich": "Việt Nam",
+    "tieuSu": "Nhà văn, nhà báo Việt Nam, tác giả tiểu thuyết Tắt đèn."
+  },
+  {
+    "ten": "Haruki Murakami",
+    "namSinh": 1949,
+    "quocTich": "Nhật Bản",
+    "tieuSu": "Nhà văn Nhật Bản đương đại, tác giả Rừng Na Uy và Kafka bên bờ biển."
+  },
+  {
+    "ten": "J. K. Rowling",
+    "namSinh": 1965,
+    "quocTich": "Anh",
+    "tieuSu": "Nhà văn người Anh, tác giả bộ truyện Harry Potter."
+  },
+  {
+    "ten": "Fyodor Dostoevsky",
+    "namSinh": 1821,
+    "quocTich": "Nga",
+    "tieuSu": "Nhà văn Nga, một trong những tiểu thuyết gia vĩ đại của văn học thế giới."
+  },
+  {
+    "ten": "Leo Tolstoy",
+    "namSinh": 1828,
+    "quocTich": "Nga",
+    "tieuSu": "Đại văn hào Nga, tác giả Chiến tranh và hòa bình và Anna Karenina."
+  },
+  {
+    "ten": "George Orwell",
+    "namSinh": 1903,
+    "quocTich": "Anh",
+    "tieuSu": "Nhà văn và nhà báo người Anh, tác giả 1984 và Trại súc vật."
+  },
+  {
+    "ten": "Paulo Coelho",
+    "namSinh": 1947,
+    "quocTich": "Brazil",
+    "tieuSu": "Nhà văn Brazil, tác giả tiểu thuyết Nhà giả kim."
+  },
+  {
+    "ten": "Dale Carnegie",
+    "namSinh": 1888,
+    "quocTich": "Hoa Kỳ",
+    "tieuSu": "Nhà văn và nhà giảng thuyết người Mỹ, tác giả Đắc nhân tâm."
+  },
+  {
+    "ten": "Stephen Hawking",
+    "namSinh": 1942,
+    "quocTich": "Anh",
+    "tieuSu": "Nhà vật lý lý thuyết người Anh, tác giả Lược sử thời gian."
+  },
+  {
+    "ten": "Yuval Noah Harari",
+    "namSinh": 1976,
+    "quocTich": "Israel",
+    "tieuSu": "Nhà sử học người Israel, tác giả Sapiens: Lược sử loài người."
+  },
+  {
+    "ten": "Malcolm Gladwell",
+    "namSinh": 1963,
+    "quocTich": "Canada",
+    "tieuSu": "Nhà báo và tác giả người Canada, nổi tiếng với các sách khoa học xã hội phổ thông."
+  }
+]

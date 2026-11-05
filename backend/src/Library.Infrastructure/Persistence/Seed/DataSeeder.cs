@@ -11,13 +11,15 @@ namespace Library.Infrastructure.Persistence.Seed;
 
 /// <summary>
 /// Dữ liệu mẫu cho Development (SPEC mục 8). Idempotent: chỉ thêm phần còn thiếu.
-/// Phase 2 mới có vai trò, tài khoản admin/thuthu và tham số CauHinh; bạn đọc, sách, phiếu mượn thêm ở phase sau.
+/// Đã có vai trò, tài khoản admin/thuthu, tham số CauHinh (Phase 2) và danh mục + đầu sách + bản sao (Phase 3);
+/// bạn đọc, phiếu mượn... thêm ở phase sau.
 /// </summary>
 public class DataSeeder(
     AppDbContext db,
     UserManager<NguoiDung> userManager,
     RoleManager<VaiTro> roleManager,
     IClock clock,
+    CatalogSeeder catalogSeeder,
     ILogger<DataSeeder> logger)
 {
     public async Task SeedAsync(CancellationToken cancellationToken = default)
@@ -26,6 +28,7 @@ public class DataSeeder(
         await SeedUserAsync("admin", "admin@library.local", "Quản trị viên", "Admin@123", Roles.Admin);
         await SeedUserAsync("thuthu", "thuthu@library.local", "Thủ thư", "ThuThu@123", Roles.ThuThu);
         await SeedCauHinhAsync(cancellationToken);
+        await catalogSeeder.SeedAsync(cancellationToken);
     }
 
     private async Task SeedRolesAsync()

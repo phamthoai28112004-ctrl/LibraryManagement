@@ -1,0 +1,50 @@
+[
+  {
+    "ten": "Lập trình",
+    "moTa": "Ngôn ngữ lập trình, kỹ thuật viết mã và thực hành lập trình."
+  },
+  {
+    "ten": "Thuật toán & Cấu trúc dữ liệu",
+    "moTa": "Giải thuật, cấu trúc dữ liệu và nền tảng khoa học máy tính."
+  },
+  {
+    "ten": "Hệ thống & Mạng máy tính",
+    "moTa": "Hệ điều hành, mạng máy tính, cơ sở dữ liệu và an ninh thông tin."
+  },
+  {
+    "ten": "Kỹ thuật phần mềm",
+    "moTa": "Quy trình, kiến trúc, kiểm thử và quản lý dự án phần mềm."
+  },
+  {
+    "ten": "Toán học",
+    "moTa": "Toán rời rạc, tối ưu hóa và các giáo trình toán ứng dụng."
+  },
+  {
+    "ten": "Kinh tế học",
+    "moTa": "Kinh tế học vi mô, vĩ mô và lịch sử tư tưởng kinh tế."
+  },
+  {
+    "ten": "Quản trị & Marketing",
+    "moTa": "Quản trị doanh nghiệp, chiến lược cạnh tranh và marketing."
+  },
+  {
+    "ten": "Tài chính & Đầu tư",
+    "moTa": "Phân tích tài chính và đầu tư chứng khoán."
+  },
+  {
+    "ten": "Văn học Việt Nam",
+    "moTa": "Tiểu thuyết, truyện ngắn và thơ của các tác giả Việt Nam."
+  },
+  {
+    "ten": "Văn học nước ngoài",
+    "moTa": "Tác phẩm văn học nước ngoài được dịch ra tiếng Việt."
+  },
+  {
+    "ten": "Kỹ năng sống",
+    "moTa": "Giao tiếp, tư duy và phát triển bản thân."
+  },
+  {
+    "ten": "Khoa học & Xã hội",
+    "moTa": "Khoa học phổ thông, lịch sử và khoa học xã hội."
+  }
+]

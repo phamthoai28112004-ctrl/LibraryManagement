@@ -20,6 +20,11 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- Dữ liệu seed nhúng vào assembly để chạy được ở mọi nơi (publish, test) mà không phụ thuộc đường dẫn. -->
+    <EmbeddedResource Include="Persistence\Seed\data\*.json" LogicalName="seed/%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
   </ItemGroup>
 

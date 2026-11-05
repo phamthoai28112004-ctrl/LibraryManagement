@@ -4,6 +4,7 @@ using Library.Application.Common;
 using Library.Infrastructure;
 using Library.Infrastructure.Persistence;
 using Library.Infrastructure.Persistence.Seed;
+using Library.UnitTests.Catalog;
 using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
@@ -21,6 +22,8 @@ public sealed class AuthTestHost : IDisposable
 
     public FakeEmailSender Emails { get; } = new();
     public FakeCurrentUser CurrentUser { get; } = new();
+    public FakeFileStorage Files { get; } = new();
+    public CommandLog Commands { get; } = new();
 
     public AuthTestHost()
     {
@@ -39,17 +42,27 @@ public sealed class AuthTestHost : IDisposable
         services.AddLogging(b => b.SetMinimumLevel(LogLevel.Warning));
         services.AddDataProtection(); // Web host tự đăng ký; test phải thêm cho token đặt lại mật khẩu.
         services.AddApplication();
-        services.AddInfrastructure("Server=unused", configuration, isDevelopment: true, o => o.UseSqlite(_connection));
+        services.AddInfrastructure("Server=unused", configuration, isDevelopment: true, o => o.UseSqlite(_connection).AddInterceptors(Commands));
 
         services.RemoveAll<IEmailSender>();
         services.AddSingleton<IEmailSender>(Emails);
+        services.RemoveAll<IFileStorage>();
+        services.AddSingleton<IFileStorage>(Files);
         services.RemoveAll<ICurrentUser>();
         services.AddSingleton<ICurrentUser>(CurrentUser);
 
         _root = services.BuildServiceProvider();
 
         using var scope = _root.CreateScope();
-        scope.ServiceProvider.GetRequiredService<AppDbContext>().Database.EnsureCreated();
+        var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+
+        // SQLite không sinh cột rowversion như SQL Server nên cột NOT NULL sẽ làm INSERT BanSao lỗi.
+        // Tạo schema từ model nhưng thêm DEFAULT ngẫu nhiên cho RowVersion.
+        var script = db.Database.GenerateCreateScript()
+            .Replace("\"RowVersion\" BLOB NOT NULL", "\"RowVersion\" BLOB NOT NULL DEFAULT (randomblob(8))");
+        using var command = _connection.CreateCommand();
+        command.CommandText = script;
+        command.ExecuteNonQuery();
     }
 
     public AsyncServiceScope NewScope() => _root.CreateAsyncScope();

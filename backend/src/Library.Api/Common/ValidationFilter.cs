@@ -1,4 +1,5 @@
-﻿using FluentValidation;
+﻿using System.Text.Json;
+using FluentValidation;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Filters;
 
@@ -34,5 +35,6 @@ public class ValidationFilter : IAsyncActionFilter
     private static string? ToCamelCasePath(string propertyName)
         => string.IsNullOrEmpty(propertyName)
             ? null
-            : string.Join('.', propertyName.Split('.').Select(s => s.Length == 0 ? s : char.ToLowerInvariant(s[0]) + s[1..]));
+            // Dùng đúng chính sách đặt tên của JSON để tên trường khớp với body ("ISBN" → "isbn", "MaNXB" → "maNXB").
+            : string.Join('.', propertyName.Split('.').Select(JsonNamingPolicy.CamelCase.ConvertName));
 }

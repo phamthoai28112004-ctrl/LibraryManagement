@@ -1,0 +1,2252 @@
+[
+  {
+    "ten": "Clean Code",
+    "isbn": "978-0132350884",
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Robert C. Martin"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2008,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 240000,
+    "moTa": "Nguyên tắc và ví dụ thực tế để viết mã nguồn dễ đọc, dễ bảo trì.",
+    "soBanSao": 4,
+    "viTriKe": "LT-01"
+  },
+  {
+    "ten": "The Clean Coder",
+    "isbn": "978-0137081073",
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Robert C. Martin"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2011,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 240000,
+    "moTa": "Chuẩn mực nghề nghiệp, cách ước lượng và quản lý thời gian của lập trình viên chuyên nghiệp.",
+    "soBanSao": 2,
+    "viTriKe": "LT-01"
+  },
+  {
+    "ten": "The C Programming Language",
+    "isbn": "978-0131103627",
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Brian W. Kernighan"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 1988,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 235000,
+    "moTa": "Giáo trình kinh điển về ngôn ngữ C do chính những người thiết kế ra nó biên soạn.",
+    "soBanSao": 4,
+    "viTriKe": "LT-01"
+  },
+  {
+    "ten": "The Practice of Programming",
+    "isbn": "978-0201615869",
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Brian W. Kernighan"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 1999,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 285000,
+    "moTa": "Phong cách lập trình, thiết kế, gỡ lỗi, kiểm thử và tối ưu hiệu năng.",
+    "soBanSao": 2,
+    "viTriKe": "LT-01"
+  },
+  {
+    "ten": "The Go Programming Language",
+    "isbn": "978-0134190440",
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Brian W. Kernighan"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2015,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 245000,
+    "moTa": "Giáo trình ngôn ngữ Go với nhiều ví dụ về lập trình đồng thời.",
+    "soBanSao": 2,
+    "viTriKe": "LT-01"
+  },
+  {
+    "ten": "The C++ Programming Language",
+    "isbn": "978-0321563842",
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Bjarne Stroustrup"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2013,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 285000,
+    "moTa": "Tài liệu tham khảo toàn diện về C++ của người tạo ra ngôn ngữ.",
+    "soBanSao": 3,
+    "viTriKe": "LT-01"
+  },
+  {
+    "ten": "A Tour of C++",
+    "isbn": "978-0134997834",
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Bjarne Stroustrup"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2018,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 265000,
+    "moTa": "Giới thiệu ngắn gọn các tính năng cốt lõi của C++ hiện đại.",
+    "soBanSao": 2,
+    "viTriKe": "LT-02"
+  },
+  {
+    "ten": "Programming: Principles and Practice Using C++",
+    "isbn": "978-0321992789",
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Bjarne Stroustrup"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2014,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 245000,
+    "moTa": "Giáo trình nhập môn lập trình dùng C++ cho sinh viên.",
+    "soBanSao": 3,
+    "viTriKe": "LT-02"
+  },
+  {
+    "ten": "The Design and Evolution of C++",
+    "isbn": "978-0201543308",
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Bjarne Stroustrup"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 1994,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 290000,
+    "moTa": "Lịch sử hình thành và các quyết định thiết kế của ngôn ngữ C++.",
+    "soBanSao": 1,
+    "viTriKe": "LT-02"
+  },
+  {
+    "ten": "Java: The Complete Reference",
+    "isbn": null,
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Herbert Schildt"
+    ],
+    "nxb": "McGraw-Hill Education",
+    "namXuatBan": 2018,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 270000,
+    "moTa": "Tài liệu tham khảo đầy đủ về ngôn ngữ và thư viện Java.",
+    "soBanSao": 3,
+    "viTriKe": "LT-02"
+  },
+  {
+    "ten": "C++: The Complete Reference",
+    "isbn": null,
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Herbert Schildt"
+    ],
+    "nxb": "McGraw-Hill Education",
+    "namXuatBan": 2002,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 245000,
+    "moTa": "Tài liệu tham khảo đầy đủ về ngôn ngữ C++.",
+    "soBanSao": 2,
+    "viTriKe": "LT-02"
+  },
+  {
+    "ten": "C: The Complete Reference",
+    "isbn": null,
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Herbert Schildt"
+    ],
+    "nxb": "McGraw-Hill Education",
+    "namXuatBan": 2000,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 245000,
+    "moTa": "Tài liệu tham khảo đầy đủ về ngôn ngữ C.",
+    "soBanSao": 2,
+    "viTriKe": "LT-02"
+  },
+  {
+    "ten": "C#: The Complete Reference",
+    "isbn": null,
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Herbert Schildt"
+    ],
+    "nxb": "McGraw-Hill Education",
+    "namXuatBan": 2002,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 220000,
+    "moTa": "Tài liệu tham khảo đầy đủ về ngôn ngữ C#.",
+    "soBanSao": 2,
+    "viTriKe": "LT-03"
+  },
+  {
+    "ten": "Java: A Beginner's Guide",
+    "isbn": null,
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Herbert Schildt"
+    ],
+    "nxb": "McGraw-Hill Education",
+    "namXuatBan": 2018,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 265000,
+    "moTa": "Hướng dẫn nhập môn Java từng bước cho người mới học.",
+    "soBanSao": 2,
+    "viTriKe": "LT-03"
+  },
+  {
+    "ten": "C++: A Beginner's Guide",
+    "isbn": null,
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Herbert Schildt"
+    ],
+    "nxb": "McGraw-Hill Education",
+    "namXuatBan": 2003,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 260000,
+    "moTa": "Hướng dẫn nhập môn C++ cho người mới học.",
+    "soBanSao": 1,
+    "viTriKe": "LT-03"
+  },
+  {
+    "ten": "Learning Python",
+    "isbn": "978-1449355739",
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Mark Lutz"
+    ],
+    "nxb": "O'Reilly Media",
+    "namXuatBan": 2013,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 270000,
+    "moTa": "Giáo trình Python chi tiết từ cơ bản đến các tính năng nâng cao.",
+    "soBanSao": 3,
+    "viTriKe": "LT-03"
+  },
+  {
+    "ten": "Programming Python",
+    "isbn": "978-0596158101",
+    "theLoai": "Lập trình",
+    "tacGia": [
+      "Mark Lutz"
+    ],
+    "nxb": "O'Reilly Media",
+    "namXuatBan": 2010,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 225000,
+    "moTa": "Xây dựng ứng dụng thực tế với Python: giao diện, mạng, cơ sở dữ liệu.",
+    "soBanSao": 2,
+    "viTriKe": "LT-03"
+  },
+  {
+    "ten": "The Art of Computer Programming, Volume 1: Fundamental Algorithms",
+    "isbn": "978-0201896831",
+    "theLoai": "Thuật toán & Cấu trúc dữ liệu",
+    "tacGia": [
+      "Donald E. Knuth"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 1997,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 295000,
+    "moTa": "Tập 1 bộ sách kinh điển: khái niệm cơ bản, cấu trúc thông tin.",
+    "soBanSao": 2,
+    "viTriKe": "TT-01"
+  },
+  {
+    "ten": "The Art of Computer Programming, Volume 2: Seminumerical Algorithms",
+    "isbn": "978-0201896848",
+    "theLoai": "Thuật toán & Cấu trúc dữ liệu",
+    "tacGia": [
+      "Donald E. Knuth"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 1997,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 230000,
+    "moTa": "Tập 2: số ngẫu nhiên và số học trên máy tính.",
+    "soBanSao": 2,
+    "viTriKe": "TT-01"
+  },
+  {
+    "ten": "The Art of Computer Programming, Volume 3: Sorting and Searching",
+    "isbn": "978-0201896855",
+    "theLoai": "Thuật toán & Cấu trúc dữ liệu",
+    "tacGia": [
+      "Donald E. Knuth"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 1998,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 295000,
+    "moTa": "Tập 3: các giải thuật sắp xếp và tìm kiếm.",
+    "soBanSao": 2,
+    "viTriKe": "TT-01"
+  },
+  {
+    "ten": "The Art of Computer Programming, Volume 4A: Combinatorial Algorithms, Part 1",
+    "isbn": "978-0201038040",
+    "theLoai": "Thuật toán & Cấu trúc dữ liệu",
+    "tacGia": [
+      "Donald E. Knuth"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2011,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 245000,
+    "moTa": "Tập 4A: các giải thuật tổ hợp.",
+    "soBanSao": 1,
+    "viTriKe": "TT-01"
+  },
+  {
+    "ten": "The TeXbook",
+    "isbn": "978-0201134483",
+    "theLoai": "Thuật toán & Cấu trúc dữ liệu",
+    "tacGia": [
+      "Donald E. Knuth"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 1986,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 295000,
+    "moTa": "Sách hướng dẫn hệ soạn thảo văn bản TeX do chính tác giả viết.",
+    "soBanSao": 1,
+    "viTriKe": "TT-01"
+  },
+  {
+    "ten": "Literate Programming",
+    "isbn": null,
+    "theLoai": "Thuật toán & Cấu trúc dữ liệu",
+    "tacGia": [
+      "Donald E. Knuth"
+    ],
+    "nxb": null,
+    "namXuatBan": 1992,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 245000,
+    "moTa": "Tuyển tập bài viết về phương pháp lập trình văn học.",
+    "soBanSao": 1,
+    "viTriKe": "TT-01"
+  },
+  {
+    "ten": "Introduction to Algorithms",
+    "isbn": "978-0262033848",
+    "theLoai": "Thuật toán & Cấu trúc dữ liệu",
+    "tacGia": [
+      "Thomas H. Cormen"
+    ],
+    "nxb": "MIT Press",
+    "namXuatBan": 2009,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 280000,
+    "moTa": "Giáo trình giải thuật toàn diện, được dùng rộng rãi trong các trường đại học.",
+    "soBanSao": 5,
+    "viTriKe": "TT-02"
+  },
+  {
+    "ten": "Algorithms Unlocked",
+    "isbn": "978-0262518802",
+    "theLoai": "Thuật toán & Cấu trúc dữ liệu",
+    "tacGia": [
+      "Thomas H. Cormen"
+    ],
+    "nxb": "MIT Press",
+    "namXuatBan": 2013,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 235000,
+    "moTa": "Giới thiệu các giải thuật cốt lõi bằng ngôn ngữ dễ tiếp cận.",
+    "soBanSao": 2,
+    "viTriKe": "TT-02"
+  },
+  {
+    "ten": "Cấu trúc dữ liệu và giải thuật",
+    "isbn": null,
+    "theLoai": "Thuật toán & Cấu trúc dữ liệu",
+    "tacGia": [
+      "Đỗ Xuân Lôi"
+    ],
+    "nxb": "NXB Đại học Quốc gia Hà Nội",
+    "namXuatBan": 2010,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 105000,
+    "moTa": "Giáo trình cấu trúc dữ liệu và giải thuật cho sinh viên công nghệ thông tin.",
+    "soBanSao": 4,
+    "viTriKe": "TT-02"
+  },
+  {
+    "ten": "Giải thuật và lập trình",
+    "isbn": null,
+    "theLoai": "Thuật toán & Cấu trúc dữ liệu",
+    "tacGia": [
+      "Lê Minh Hoàng"
+    ],
+    "nxb": null,
+    "namXuatBan": 2002,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 90000,
+    "moTa": "Tài liệu về giải thuật và kỹ thuật lập trình, phục vụ học tập và thi học sinh giỏi tin học.",
+    "soBanSao": 3,
+    "viTriKe": "TT-02"
+  },
+  {
+    "ten": "Modern Operating Systems",
+    "isbn": "978-0133591620",
+    "theLoai": "Hệ thống & Mạng máy tính",
+    "tacGia": [
+      "Andrew S. Tanenbaum"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2014,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 285000,
+    "moTa": "Giáo trình hệ điều hành hiện đại với nhiều ví dụ thực tế.",
+    "soBanSao": 3,
+    "viTriKe": "HT-01"
+  },
+  {
+    "ten": "Computer Networks",
+    "isbn": "978-0132126953",
+    "theLoai": "Hệ thống & Mạng máy tính",
+    "tacGia": [
+      "Andrew S. Tanenbaum"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2010,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 225000,
+    "moTa": "Giáo trình mạng máy tính từ tầng vật lý đến tầng ứng dụng.",
+    "soBanSao": 3,
+    "viTriKe": "HT-01"
+  },
+  {
+    "ten": "Structured Computer Organization",
+    "isbn": "978-0132916523",
+    "theLoai": "Hệ thống & Mạng máy tính",
+    "tacGia": [
+      "Andrew S. Tanenbaum"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2012,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 300000,
+    "moTa": "Tổ chức máy tính theo cách tiếp cận phân tầng.",
+    "soBanSao": 2,
+    "viTriKe": "HT-01"
+  },
+  {
+    "ten": "Operating Systems: Design and Implementation",
+    "isbn": "978-0131429383",
+    "theLoai": "Hệ thống & Mạng máy tính",
+    "tacGia": [
+      "Andrew S. Tanenbaum"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2006,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 295000,
+    "moTa": "Thiết kế và cài đặt hệ điều hành qua mã nguồn MINIX.",
+    "soBanSao": 1,
+    "viTriKe": "HT-01"
+  },
+  {
+    "ten": "Operating System Concepts",
+    "isbn": "978-1118063330",
+    "theLoai": "Hệ thống & Mạng máy tính",
+    "tacGia": [
+      "Abraham Silberschatz"
+    ],
+    "nxb": null,
+    "namXuatBan": 2013,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 225000,
+    "moTa": "Giáo trình khái niệm hệ điều hành, thường gọi là \"sách khủng long\".",
+    "soBanSao": 4,
+    "viTriKe": "HT-01"
+  },
+  {
+    "ten": "Database System Concepts",
+    "isbn": "978-0073523323",
+    "theLoai": "Hệ thống & Mạng máy tính",
+    "tacGia": [
+      "Abraham Silberschatz"
+    ],
+    "nxb": "McGraw-Hill Education",
+    "namXuatBan": 2010,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 295000,
+    "moTa": "Giáo trình cơ sở dữ liệu: mô hình quan hệ, SQL, giao tác, lưu trữ.",
+    "soBanSao": 4,
+    "viTriKe": "HT-01"
+  },
+  {
+    "ten": "The Unix Programming Environment",
+    "isbn": null,
+    "theLoai": "Hệ thống & Mạng máy tính",
+    "tacGia": [
+      "Brian W. Kernighan"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 1984,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 290000,
+    "moTa": "Giới thiệu môi trường lập trình UNIX: shell, công cụ và lập trình hệ thống.",
+    "soBanSao": 1,
+    "viTriKe": "HT-02"
+  },
+  {
+    "ten": "Computer Organization and Architecture",
+    "isbn": "978-0134101613",
+    "theLoai": "Hệ thống & Mạng máy tính",
+    "tacGia": [
+      "William Stallings"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2015,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 285000,
+    "moTa": "Tổ chức và kiến trúc máy tính: bộ xử lý, bộ nhớ, vào ra.",
+    "soBanSao": 2,
+    "viTriKe": "HT-02"
+  },
+  {
+    "ten": "Cryptography and Network Security",
+    "isbn": "978-0133354690",
+    "theLoai": "Hệ thống & Mạng máy tính",
+    "tacGia": [
+      "William Stallings"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2013,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 275000,
+    "moTa": "Nguyên lý và thực hành mật mã học và an ninh mạng.",
+    "soBanSao": 3,
+    "viTriKe": "HT-02"
+  },
+  {
+    "ten": "Operating Systems: Internals and Design Principles",
+    "isbn": "978-0133805918",
+    "theLoai": "Hệ thống & Mạng máy tính",
+    "tacGia": [
+      "William Stallings"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2014,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 240000,
+    "moTa": "Nguyên lý thiết kế và cấu trúc bên trong của hệ điều hành.",
+    "soBanSao": 2,
+    "viTriKe": "HT-02"
+  },
+  {
+    "ten": "Data and Computer Communications",
+    "isbn": null,
+    "theLoai": "Hệ thống & Mạng máy tính",
+    "tacGia": [
+      "William Stallings"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2013,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 255000,
+    "moTa": "Truyền thông dữ liệu và mạng máy tính.",
+    "soBanSao": 2,
+    "viTriKe": "HT-02"
+  },
+  {
+    "ten": "Network Security Essentials",
+    "isbn": null,
+    "theLoai": "Hệ thống & Mạng máy tính",
+    "tacGia": [
+      "William Stallings"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 235000,
+    "moTa": "Những kiến thức thiết yếu về an ninh mạng.",
+    "soBanSao": 2,
+    "viTriKe": "HT-02"
+  },
+  {
+    "ten": "Clean Architecture",
+    "isbn": "978-0134494166",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Robert C. Martin"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 255000,
+    "moTa": "Nguyên tắc kiến trúc phần mềm sạch, độc lập với framework và cơ sở dữ liệu.",
+    "soBanSao": 3,
+    "viTriKe": "PM-01"
+  },
+  {
+    "ten": "Agile Software Development, Principles, Patterns, and Practices",
+    "isbn": "978-0135974445",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Robert C. Martin"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2002,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 220000,
+    "moTa": "Nguyên lý SOLID, mẫu thiết kế và thực hành phát triển linh hoạt.",
+    "soBanSao": 2,
+    "viTriKe": "PM-01"
+  },
+  {
+    "ten": "Clean Agile",
+    "isbn": "978-0135781869",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Robert C. Martin"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2019,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 300000,
+    "moTa": "Trở lại những giá trị gốc của phương pháp phát triển linh hoạt.",
+    "soBanSao": 1,
+    "viTriKe": "PM-01"
+  },
+  {
+    "ten": "Refactoring: Improving the Design of Existing Code",
+    "isbn": "978-0134757599",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Martin Fowler"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2018,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 225000,
+    "moTa": "Danh mục các kỹ thuật tái cấu trúc mã nguồn có sẵn một cách an toàn.",
+    "soBanSao": 3,
+    "viTriKe": "PM-01"
+  },
+  {
+    "ten": "Patterns of Enterprise Application Architecture",
+    "isbn": "978-0321127426",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Martin Fowler"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2002,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 250000,
+    "moTa": "Các mẫu kiến trúc cho ứng dụng doanh nghiệp.",
+    "soBanSao": 2,
+    "viTriKe": "PM-01"
+  },
+  {
+    "ten": "UML Distilled",
+    "isbn": "978-0321193681",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Martin Fowler"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2003,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 300000,
+    "moTa": "Hướng dẫn ngắn gọn về ngôn ngữ mô hình hóa UML.",
+    "soBanSao": 2,
+    "viTriKe": "PM-01"
+  },
+  {
+    "ten": "Analysis Patterns: Reusable Object Models",
+    "isbn": "978-0201895421",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Martin Fowler"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 1996,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 230000,
+    "moTa": "Các mẫu phân tích tái sử dụng trong mô hình hóa nghiệp vụ.",
+    "soBanSao": 1,
+    "viTriKe": "PM-02"
+  },
+  {
+    "ten": "Software Engineering",
+    "isbn": "978-0133943030",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Ian Sommerville"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2015,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 280000,
+    "moTa": "Giáo trình kỹ thuật phần mềm: quy trình, yêu cầu, thiết kế, kiểm thử.",
+    "soBanSao": 4,
+    "viTriKe": "PM-02"
+  },
+  {
+    "ten": "Engineering Software Products",
+    "isbn": "978-0133564617",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Ian Sommerville"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2019,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 265000,
+    "moTa": "Kỹ thuật phần mềm hiện đại cho sản phẩm phần mềm.",
+    "soBanSao": 2,
+    "viTriKe": "PM-02"
+  },
+  {
+    "ten": "Code Complete",
+    "isbn": "978-0735619678",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Steve McConnell"
+    ],
+    "nxb": null,
+    "namXuatBan": 2004,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 280000,
+    "moTa": "Cẩm nang thực hành xây dựng phần mềm chất lượng cao.",
+    "soBanSao": 3,
+    "viTriKe": "PM-02"
+  },
+  {
+    "ten": "Rapid Development",
+    "isbn": "978-1556159008",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Steve McConnell"
+    ],
+    "nxb": null,
+    "namXuatBan": 1996,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 225000,
+    "moTa": "Chiến lược rút ngắn thời gian phát triển phần mềm.",
+    "soBanSao": 1,
+    "viTriKe": "PM-02"
+  },
+  {
+    "ten": "Software Estimation: Demystifying the Black Art",
+    "isbn": "978-0735605350",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Steve McConnell"
+    ],
+    "nxb": null,
+    "namXuatBan": 2006,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 240000,
+    "moTa": "Các kỹ thuật ước lượng thời gian và chi phí phần mềm.",
+    "soBanSao": 1,
+    "viTriKe": "PM-02"
+  },
+  {
+    "ten": "Test Driven Development: By Example",
+    "isbn": "978-0321146533",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Kent Beck"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2002,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 290000,
+    "moTa": "Phát triển hướng kiểm thử qua ví dụ từng bước.",
+    "soBanSao": 2,
+    "viTriKe": "PM-03"
+  },
+  {
+    "ten": "Extreme Programming Explained",
+    "isbn": "978-0321278654",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Kent Beck"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2004,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 260000,
+    "moTa": "Giải thích các giá trị và thực hành của Extreme Programming.",
+    "soBanSao": 2,
+    "viTriKe": "PM-03"
+  },
+  {
+    "ten": "Implementation Patterns",
+    "isbn": "978-0321413093",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Kent Beck"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2007,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 300000,
+    "moTa": "Các mẫu viết mã ở mức chi tiết để mã dễ hiểu, dễ thay đổi.",
+    "soBanSao": 1,
+    "viTriKe": "PM-03"
+  },
+  {
+    "ten": "Smalltalk Best Practice Patterns",
+    "isbn": "978-0134769042",
+    "theLoai": "Kỹ thuật phần mềm",
+    "tacGia": [
+      "Kent Beck"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 1996,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 260000,
+    "moTa": "Các mẫu lập trình hướng đối tượng rút ra từ cộng đồng Smalltalk.",
+    "soBanSao": 1,
+    "viTriKe": "PM-03"
+  },
+  {
+    "ten": "Toán rời rạc",
+    "isbn": null,
+    "theLoai": "Toán học",
+    "tacGia": [
+      "Nguyễn Đức Nghĩa"
+    ],
+    "nxb": "NXB Đại học Quốc gia Hà Nội",
+    "namXuatBan": 2010,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 95000,
+    "moTa": "Giáo trình toán rời rạc: tổ hợp, đồ thị, đại số Boole.",
+    "soBanSao": 4,
+    "viTriKe": "TO-01"
+  },
+  {
+    "ten": "Tối ưu hóa: Quy hoạch tuyến tính và rời rạc",
+    "isbn": null,
+    "theLoai": "Toán học",
+    "tacGia": [
+      "Nguyễn Đức Nghĩa"
+    ],
+    "nxb": "NXB Giáo dục Việt Nam",
+    "namXuatBan": 2003,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 115000,
+    "moTa": "Giáo trình quy hoạch tuyến tính, quy hoạch nguyên và các bài toán tối ưu rời rạc.",
+    "soBanSao": 2,
+    "viTriKe": "TO-01"
+  },
+  {
+    "ten": "Nguyên lý kinh tế học – Tập 1: Kinh tế học vi mô",
+    "isbn": null,
+    "theLoai": "Kinh tế học",
+    "tacGia": [
+      "N. Gregory Mankiw"
+    ],
+    "nxb": "NXB Thống kê",
+    "namXuatBan": 2011,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 195000,
+    "moTa": "Giáo trình nhập môn kinh tế học vi mô.",
+    "soBanSao": 4,
+    "viTriKe": "KT-01"
+  },
+  {
+    "ten": "Nguyên lý kinh tế học – Tập 2: Kinh tế học vĩ mô",
+    "isbn": null,
+    "theLoai": "Kinh tế học",
+    "tacGia": [
+      "N. Gregory Mankiw"
+    ],
+    "nxb": "NXB Thống kê",
+    "namXuatBan": 2011,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 130000,
+    "moTa": "Giáo trình nhập môn kinh tế học vĩ mô.",
+    "soBanSao": 4,
+    "viTriKe": "KT-01"
+  },
+  {
+    "ten": "Principles of Economics",
+    "isbn": null,
+    "theLoai": "Kinh tế học",
+    "tacGia": [
+      "N. Gregory Mankiw"
+    ],
+    "nxb": null,
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 210000,
+    "moTa": "Giáo trình nguyên lý kinh tế học nhập môn.",
+    "soBanSao": 3,
+    "viTriKe": "KT-01"
+  },
+  {
+    "ten": "Macroeconomics",
+    "isbn": null,
+    "theLoai": "Kinh tế học",
+    "tacGia": [
+      "N. Gregory Mankiw"
+    ],
+    "nxb": null,
+    "namXuatBan": 2016,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 190000,
+    "moTa": "Giáo trình kinh tế học vĩ mô trung cấp.",
+    "soBanSao": 2,
+    "viTriKe": "KT-01"
+  },
+  {
+    "ten": "Essentials of Economics",
+    "isbn": null,
+    "theLoai": "Kinh tế học",
+    "tacGia": [
+      "N. Gregory Mankiw"
+    ],
+    "nxb": null,
+    "namXuatBan": 2014,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 250000,
+    "moTa": "Phiên bản rút gọn của Principles of Economics.",
+    "soBanSao": 1,
+    "viTriKe": "KT-01"
+  },
+  {
+    "ten": "The Return of Depression Economics and the Crisis of 2008",
+    "isbn": null,
+    "theLoai": "Kinh tế học",
+    "tacGia": [
+      "Paul Krugman"
+    ],
+    "nxb": null,
+    "namXuatBan": 2009,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 265000,
+    "moTa": "Phân tích nguyên nhân các cuộc khủng hoảng tài chính toàn cầu.",
+    "soBanSao": 2,
+    "viTriKe": "KT-01"
+  },
+  {
+    "ten": "The Conscience of a Liberal",
+    "isbn": null,
+    "theLoai": "Kinh tế học",
+    "tacGia": [
+      "Paul Krugman"
+    ],
+    "nxb": null,
+    "namXuatBan": 2007,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 160000,
+    "moTa": "Bất bình đẳng thu nhập và chính trị kinh tế nước Mỹ.",
+    "soBanSao": 1,
+    "viTriKe": "KT-02"
+  },
+  {
+    "ten": "End This Depression Now!",
+    "isbn": null,
+    "theLoai": "Kinh tế học",
+    "tacGia": [
+      "Paul Krugman"
+    ],
+    "nxb": null,
+    "namXuatBan": 2012,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 250000,
+    "moTa": "Đề xuất giải pháp thoát khỏi suy thoái kinh tế.",
+    "soBanSao": 1,
+    "viTriKe": "KT-02"
+  },
+  {
+    "ten": "The Age of Diminished Expectations",
+    "isbn": null,
+    "theLoai": "Kinh tế học",
+    "tacGia": [
+      "Paul Krugman"
+    ],
+    "nxb": "MIT Press",
+    "namXuatBan": 1997,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 280000,
+    "moTa": "Nhập môn các vấn đề kinh tế Mỹ hiện đại.",
+    "soBanSao": 1,
+    "viTriKe": "KT-02"
+  },
+  {
+    "ten": "The Wealth of Nations",
+    "isbn": null,
+    "theLoai": "Kinh tế học",
+    "tacGia": [
+      "Adam Smith"
+    ],
+    "nxb": null,
+    "namXuatBan": 2003,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 245000,
+    "moTa": "Tác phẩm nền tảng của kinh tế học cổ điển.",
+    "soBanSao": 2,
+    "viTriKe": "KT-02"
+  },
+  {
+    "ten": "The Theory of Moral Sentiments",
+    "isbn": null,
+    "theLoai": "Kinh tế học",
+    "tacGia": [
+      "Adam Smith"
+    ],
+    "nxb": null,
+    "namXuatBan": 2010,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 245000,
+    "moTa": "Tác phẩm về đạo đức học và bản chất con người của Adam Smith.",
+    "soBanSao": 1,
+    "viTriKe": "KT-02"
+  },
+  {
+    "ten": "Marketing Management",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Philip Kotler"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2016,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 260000,
+    "moTa": "Giáo trình quản trị marketing kinh điển.",
+    "soBanSao": 3,
+    "viTriKe": "QT-01"
+  },
+  {
+    "ten": "Principles of Marketing",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Philip Kotler"
+    ],
+    "nxb": "Pearson",
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 180000,
+    "moTa": "Giáo trình nguyên lý marketing căn bản.",
+    "soBanSao": 3,
+    "viTriKe": "QT-01"
+  },
+  {
+    "ten": "Marketing 4.0: Dịch chuyển từ truyền thống sang công nghệ số",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Philip Kotler"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 100000,
+    "moTa": "Marketing trong thời đại số, kết hợp kênh trực tuyến và trực tiếp.",
+    "soBanSao": 3,
+    "viTriKe": "QT-01"
+  },
+  {
+    "ten": "Marketing 3.0",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Philip Kotler"
+    ],
+    "nxb": null,
+    "namXuatBan": 2010,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 160000,
+    "moTa": "Marketing hướng tới giá trị và con người.",
+    "soBanSao": 1,
+    "viTriKe": "QT-01"
+  },
+  {
+    "ten": "Kotler on Marketing",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Philip Kotler"
+    ],
+    "nxb": null,
+    "namXuatBan": 1999,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 215000,
+    "moTa": "Tuyển tập tư tưởng và lời khuyên về marketing.",
+    "soBanSao": 1,
+    "viTriKe": "QT-01"
+  },
+  {
+    "ten": "The Effective Executive",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Peter F. Drucker"
+    ],
+    "nxb": null,
+    "namXuatBan": 2006,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 155000,
+    "moTa": "Năm thói quen giúp nhà quản lý làm việc hiệu quả.",
+    "soBanSao": 3,
+    "viTriKe": "QT-01"
+  },
+  {
+    "ten": "The Practice of Management",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Peter F. Drucker"
+    ],
+    "nxb": null,
+    "namXuatBan": 2007,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 185000,
+    "moTa": "Nền tảng của quản trị học hiện đại.",
+    "soBanSao": 2,
+    "viTriKe": "QT-02"
+  },
+  {
+    "ten": "Management: Tasks, Responsibilities, Practices",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Peter F. Drucker"
+    ],
+    "nxb": null,
+    "namXuatBan": 1993,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 170000,
+    "moTa": "Tổng quan toàn diện về nhiệm vụ và trách nhiệm của quản trị.",
+    "soBanSao": 1,
+    "viTriKe": "QT-02"
+  },
+  {
+    "ten": "Innovation and Entrepreneurship",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Peter F. Drucker"
+    ],
+    "nxb": null,
+    "namXuatBan": 2006,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 160000,
+    "moTa": "Thực hành đổi mới sáng tạo và tinh thần khởi nghiệp.",
+    "soBanSao": 2,
+    "viTriKe": "QT-02"
+  },
+  {
+    "ten": "The Essential Drucker",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Peter F. Drucker"
+    ],
+    "nxb": null,
+    "namXuatBan": 2008,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 240000,
+    "moTa": "Tuyển chọn những tư tưởng cốt lõi của Peter Drucker.",
+    "soBanSao": 1,
+    "viTriKe": "QT-02"
+  },
+  {
+    "ten": "Competitive Strategy",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Michael E. Porter"
+    ],
+    "nxb": null,
+    "namXuatBan": 1998,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 190000,
+    "moTa": "Kỹ thuật phân tích ngành và đối thủ cạnh tranh.",
+    "soBanSao": 2,
+    "viTriKe": "QT-02"
+  },
+  {
+    "ten": "Competitive Advantage",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Michael E. Porter"
+    ],
+    "nxb": null,
+    "namXuatBan": 1998,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 220000,
+    "moTa": "Xây dựng và duy trì lợi thế cạnh tranh, chuỗi giá trị.",
+    "soBanSao": 2,
+    "viTriKe": "QT-02"
+  },
+  {
+    "ten": "On Competition",
+    "isbn": null,
+    "theLoai": "Quản trị & Marketing",
+    "tacGia": [
+      "Michael E. Porter"
+    ],
+    "nxb": null,
+    "namXuatBan": 2008,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 200000,
+    "moTa": "Tuyển tập các bài viết về cạnh tranh và chiến lược.",
+    "soBanSao": 1,
+    "viTriKe": "QT-03"
+  },
+  {
+    "ten": "The Intelligent Investor",
+    "isbn": null,
+    "theLoai": "Tài chính & Đầu tư",
+    "tacGia": [
+      "Benjamin Graham"
+    ],
+    "nxb": null,
+    "namXuatBan": 2006,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 170000,
+    "moTa": "Cẩm nang kinh điển về đầu tư giá trị.",
+    "soBanSao": 3,
+    "viTriKe": "TC-01"
+  },
+  {
+    "ten": "Security Analysis",
+    "isbn": null,
+    "theLoai": "Tài chính & Đầu tư",
+    "tacGia": [
+      "Benjamin Graham"
+    ],
+    "nxb": "McGraw-Hill Education",
+    "namXuatBan": 2008,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 215000,
+    "moTa": "Nền tảng phân tích chứng khoán và đầu tư giá trị.",
+    "soBanSao": 1,
+    "viTriKe": "TC-01"
+  },
+  {
+    "ten": "The Interpretation of Financial Statements",
+    "isbn": null,
+    "theLoai": "Tài chính & Đầu tư",
+    "tacGia": [
+      "Benjamin Graham"
+    ],
+    "nxb": null,
+    "namXuatBan": 1998,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 195000,
+    "moTa": "Hướng dẫn đọc hiểu báo cáo tài chính doanh nghiệp.",
+    "soBanSao": 1,
+    "viTriKe": "TC-01"
+  },
+  {
+    "ten": "Cho tôi xin một vé đi tuổi thơ",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Nhật Ánh"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2018,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 60000,
+    "moTa": "Những ký ức tuổi thơ tinh nghịch, trong trẻo của một thế hệ.",
+    "soBanSao": 3,
+    "viTriKe": "VN-01"
+  },
+  {
+    "ten": "Mắt biếc",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Nhật Ánh"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2019,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 65000,
+    "moTa": "Chuyện tình đơn phương của Ngạn dành cho Hà Lan ở làng Đo Đo.",
+    "soBanSao": 1,
+    "viTriKe": "VN-01"
+  },
+  {
+    "ten": "Tôi thấy hoa vàng trên cỏ xanh",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Nhật Ánh"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2018,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 75000,
+    "moTa": "Tuổi thơ ở một làng quê nghèo qua đôi mắt của cậu bé Thiều.",
+    "soBanSao": 3,
+    "viTriKe": "VN-01"
+  },
+  {
+    "ten": "Cô gái đến từ hôm qua",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Nhật Ánh"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 105000,
+    "moTa": "Chuyện tình học trò dí dỏm giữa Thư và Việt.",
+    "soBanSao": 2,
+    "viTriKe": "VN-01"
+  },
+  {
+    "ten": "Kính vạn hoa",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Nhật Ánh"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2016,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 55000,
+    "moTa": "Những cuộc phiêu lưu của nhóm bạn học sinh trong thế giới tuổi mới lớn.",
+    "soBanSao": 2,
+    "viTriKe": "VN-01"
+  },
+  {
+    "ten": "Ngồi khóc trên cây",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Nhật Ánh"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2013,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 60000,
+    "moTa": "Câu chuyện về tình yêu và sự tử tế ở xứ sở những người biết khóc.",
+    "soBanSao": 2,
+    "viTriKe": "VN-01"
+  },
+  {
+    "ten": "Tôi là Bêtô",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Nhật Ánh"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2007,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 115000,
+    "moTa": "Cuộc sống nhìn từ đôi mắt của một chú chó tên Bêtô.",
+    "soBanSao": 2,
+    "viTriKe": "VN-02"
+  },
+  {
+    "ten": "Bảy bước tới mùa hè",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Nhật Ánh"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2015,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 55000,
+    "moTa": "Mùa hè của tuổi thơ ở một xóm nhỏ ven biển.",
+    "soBanSao": 2,
+    "viTriKe": "VN-02"
+  },
+  {
+    "ten": "Cây chuối non đi giày xanh",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Nhật Ánh"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2011,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 110000,
+    "moTa": "Câu chuyện thơ ngây về một cậu bé và những trò chơi tuổi nhỏ.",
+    "soBanSao": 2,
+    "viTriKe": "VN-02"
+  },
+  {
+    "ten": "Thằng quỷ nhỏ",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Nhật Ánh"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2016,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 130000,
+    "moTa": "Những trò nghịch ngợm của đám học trò trong xóm.",
+    "soBanSao": 2,
+    "viTriKe": "VN-02"
+  },
+  {
+    "ten": "Chúc một ngày tốt lành",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Nhật Ánh"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2008,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 120000,
+    "moTa": "Truyện về tình bạn và những điều giản dị của cuộc sống.",
+    "soBanSao": 2,
+    "viTriKe": "VN-02"
+  },
+  {
+    "ten": "Lá nằm trong lá",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Nhật Ánh"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2011,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 110000,
+    "moTa": "Chuyện về tình bạn, tình anh em và cuộc sống ở một làng quê.",
+    "soBanSao": 2,
+    "viTriKe": "VN-02"
+  },
+  {
+    "ten": "Chí Phèo",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nam Cao"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2015,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 70000,
+    "moTa": "Tác phẩm tiêu biểu của văn học hiện thực Việt Nam về bi kịch người nông dân bị tha hóa.",
+    "soBanSao": 3,
+    "viTriKe": "VN-03"
+  },
+  {
+    "ten": "Lão Hạc",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nam Cao"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2015,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 90000,
+    "moTa": "Truyện ngắn về số phận người nông dân nghèo và lòng tự trọng.",
+    "soBanSao": 3,
+    "viTriKe": "VN-03"
+  },
+  {
+    "ten": "Sống mòn",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nam Cao"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2014,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 130000,
+    "moTa": "Tiểu thuyết về cuộc sống quẩn quanh, mòn mỏi của người trí thức nghèo.",
+    "soBanSao": 2,
+    "viTriKe": "VN-03"
+  },
+  {
+    "ten": "Truyện ngắn Nam Cao",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nam Cao"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2013,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 115000,
+    "moTa": "Tuyển tập truyện ngắn tiêu biểu của Nam Cao.",
+    "soBanSao": 2,
+    "viTriKe": "VN-03"
+  },
+  {
+    "ten": "Truyện Kiều",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Nguyễn Du"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2012,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 65000,
+    "moTa": "Truyện thơ Nôm kiệt tác của văn học Việt Nam.",
+    "soBanSao": 4,
+    "viTriKe": "VN-03"
+  },
+  {
+    "ten": "Dế Mèn phiêu lưu ký",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Tô Hoài"
+    ],
+    "nxb": "NXB Kim Đồng",
+    "namXuatBan": 2019,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 55000,
+    "moTa": "Cuộc phiêu lưu của chú Dế Mèn qua thế giới loài vật.",
+    "soBanSao": 4,
+    "viTriKe": "VN-03"
+  },
+  {
+    "ten": "Vợ chồng A Phủ",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Tô Hoài"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2010,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 75000,
+    "moTa": "Truyện ngắn về số phận người dân miền núi Tây Bắc.",
+    "soBanSao": 2,
+    "viTriKe": "VN-04"
+  },
+  {
+    "ten": "Truyện Tây Bắc",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Tô Hoài"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2010,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 95000,
+    "moTa": "Tập truyện về con người và cảnh sắc Tây Bắc.",
+    "soBanSao": 2,
+    "viTriKe": "VN-04"
+  },
+  {
+    "ten": "Cát bụi chân ai",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Tô Hoài"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2006,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 80000,
+    "moTa": "Hồi ký và chân dung văn nghệ sĩ của Tô Hoài.",
+    "soBanSao": 1,
+    "viTriKe": "VN-04"
+  },
+  {
+    "ten": "Số đỏ",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Vũ Trọng Phụng"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2016,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 125000,
+    "moTa": "Tiểu thuyết trào phúng về xã hội thành thị Việt Nam đầu thế kỷ XX.",
+    "soBanSao": 3,
+    "viTriKe": "VN-04"
+  },
+  {
+    "ten": "Giông tố",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Vũ Trọng Phụng"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2014,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 100000,
+    "moTa": "Tiểu thuyết phê phán xã hội nông thôn thời thuộc địa.",
+    "soBanSao": 2,
+    "viTriKe": "VN-04"
+  },
+  {
+    "ten": "Vỡ đê",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Vũ Trọng Phụng"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2014,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 95000,
+    "moTa": "Tiểu thuyết phóng sự về nạn vỡ đê và đời sống người dân.",
+    "soBanSao": 1,
+    "viTriKe": "VN-04"
+  },
+  {
+    "ten": "Làm đĩ",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Vũ Trọng Phụng"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2013,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 120000,
+    "moTa": "Tiểu thuyết về thân phận người phụ nữ trong xã hội cũ.",
+    "soBanSao": 1,
+    "viTriKe": "VN-05"
+  },
+  {
+    "ten": "Tắt đèn",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Ngô Tất Tố"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2015,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 95000,
+    "moTa": "Tiểu thuyết về cuộc sống cùng cực của người nông dân thời thuế sưu.",
+    "soBanSao": 3,
+    "viTriKe": "VN-05"
+  },
+  {
+    "ten": "Lều chõng",
+    "isbn": null,
+    "theLoai": "Văn học Việt Nam",
+    "tacGia": [
+      "Ngô Tất Tố"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2012,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 110000,
+    "moTa": "Tiểu thuyết về chuyện thi cử của nho sĩ xưa.",
+    "soBanSao": 2,
+    "viTriKe": "VN-05"
+  },
+  {
+    "ten": "Rừng Na Uy",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Haruki Murakami"
+    ],
+    "nxb": null,
+    "namXuatBan": 2016,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 175000,
+    "moTa": "Câu chuyện tình yêu và mất mát của chàng sinh viên Toru Watanabe.",
+    "soBanSao": 1,
+    "viTriKe": "NN-01"
+  },
+  {
+    "ten": "Kafka bên bờ biển",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Haruki Murakami"
+    ],
+    "nxb": null,
+    "namXuatBan": 2013,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 140000,
+    "moTa": "Hai tuyến truyện song song giữa thực và ảo của cậu bé Kafka và ông Nakata.",
+    "soBanSao": 2,
+    "viTriKe": "NN-01"
+  },
+  {
+    "ten": "1Q84",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Haruki Murakami"
+    ],
+    "nxb": null,
+    "namXuatBan": 2013,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 135000,
+    "moTa": "Tiểu thuyết ba tập về hai nhân vật bước vào một thế giới song song.",
+    "soBanSao": 2,
+    "viTriKe": "NN-01"
+  },
+  {
+    "ten": "Biên niên ký chim vặn dây cót",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Haruki Murakami"
+    ],
+    "nxb": null,
+    "namXuatBan": 2012,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 130000,
+    "moTa": "Tiểu thuyết về cuộc tìm kiếm người vợ mất tích của Toru Okada.",
+    "soBanSao": 1,
+    "viTriKe": "NN-01"
+  },
+  {
+    "ten": "Xứ sở diệu kỳ tàn bạo và chốn tận cùng thế giới",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Haruki Murakami"
+    ],
+    "nxb": null,
+    "namXuatBan": 2014,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 175000,
+    "moTa": "Hai thế giới đan xen: một thế giới tương lai và một thị trấn bí ẩn.",
+    "soBanSao": 1,
+    "viTriKe": "NN-01"
+  },
+  {
+    "ten": "Tazaki Tsukuru không màu và những năm tháng hành hương",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Haruki Murakami"
+    ],
+    "nxb": null,
+    "namXuatBan": 2015,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 100000,
+    "moTa": "Hành trình đi tìm nguyên nhân bị nhóm bạn thân xa lánh.",
+    "soBanSao": 1,
+    "viTriKe": "NN-01"
+  },
+  {
+    "ten": "Harry Potter và Hòn đá Phù thủy",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "J. K. Rowling"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 120000,
+    "moTa": "Tập 1: cậu bé Harry Potter khám phá thế giới phù thủy.",
+    "soBanSao": 1,
+    "viTriKe": "NN-02"
+  },
+  {
+    "ten": "Harry Potter và Phòng chứa Bí mật",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "J. K. Rowling"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 185000,
+    "moTa": "Tập 2: Harry trở lại Hogwarts và đối mặt Phòng chứa Bí mật.",
+    "soBanSao": 3,
+    "viTriKe": "NN-02"
+  },
+  {
+    "ten": "Harry Potter và Tên tù nhân ngục Azkaban",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "J. K. Rowling"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 125000,
+    "moTa": "Tập 3: Sirius Black trốn thoát khỏi nhà tù Azkaban.",
+    "soBanSao": 3,
+    "viTriKe": "NN-02"
+  },
+  {
+    "ten": "Harry Potter và Chiếc cốc lửa",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "J. K. Rowling"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 80000,
+    "moTa": "Tập 4: Harry bị buộc tham gia Giải đấu Tam Pháp thuật.",
+    "soBanSao": 3,
+    "viTriKe": "NN-02"
+  },
+  {
+    "ten": "Harry Potter và Hội Phượng hoàng",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "J. K. Rowling"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 75000,
+    "moTa": "Tập 5: Hội Phượng hoàng chống lại thế lực của Voldemort.",
+    "soBanSao": 2,
+    "viTriKe": "NN-02"
+  },
+  {
+    "ten": "Harry Potter và Hoàng tử lai",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "J. K. Rowling"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 75000,
+    "moTa": "Tập 6: Harry tìm hiểu quá khứ của Voldemort.",
+    "soBanSao": 2,
+    "viTriKe": "NN-02"
+  },
+  {
+    "ten": "Harry Potter và Bảo bối Tử thần",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "J. K. Rowling"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 150000,
+    "moTa": "Tập 7: cuộc chiến cuối cùng với Voldemort.",
+    "soBanSao": 2,
+    "viTriKe": "NN-03"
+  },
+  {
+    "ten": "Tội ác và hình phạt",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Fyodor Dostoevsky"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2012,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 90000,
+    "moTa": "Tiểu thuyết tâm lý về tội ác và sự dằn vặt lương tâm của Raskolnikov.",
+    "soBanSao": 3,
+    "viTriKe": "NN-03"
+  },
+  {
+    "ten": "Anh em nhà Karamazov",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Fyodor Dostoevsky"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2012,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 135000,
+    "moTa": "Tiểu thuyết triết lý về gia đình, đức tin và tội lỗi.",
+    "soBanSao": 2,
+    "viTriKe": "NN-03"
+  },
+  {
+    "ten": "Đêm trắng",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Fyodor Dostoevsky"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2010,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 150000,
+    "moTa": "Truyện vừa về mối tình mong manh trong những đêm trắng ở Sankt-Peterburg.",
+    "soBanSao": 1,
+    "viTriKe": "NN-03"
+  },
+  {
+    "ten": "Chiến tranh và hòa bình",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Leo Tolstoy"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2012,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 160000,
+    "moTa": "Bộ tiểu thuyết sử thi về nước Nga thời chiến tranh với Napoléon.",
+    "soBanSao": 2,
+    "viTriKe": "NN-03"
+  },
+  {
+    "ten": "Anna Karenina",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Leo Tolstoy"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2012,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 155000,
+    "moTa": "Bi kịch tình yêu của Anna trong xã hội thượng lưu Nga.",
+    "soBanSao": 2,
+    "viTriKe": "NN-03"
+  },
+  {
+    "ten": "Phục sinh",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Leo Tolstoy"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2011,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 115000,
+    "moTa": "Tiểu thuyết về sự sám hối và phục sinh tâm hồn của công tước Nekhlyudov.",
+    "soBanSao": 1,
+    "viTriKe": "NN-04"
+  },
+  {
+    "ten": "1984",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "George Orwell"
+    ],
+    "nxb": null,
+    "namXuatBan": 2018,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 165000,
+    "moTa": "Tiểu thuyết phản địa đàng về xã hội bị giám sát toàn diện.",
+    "soBanSao": 3,
+    "viTriKe": "NN-04"
+  },
+  {
+    "ten": "Trại súc vật",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "George Orwell"
+    ],
+    "nxb": null,
+    "namXuatBan": 2018,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 170000,
+    "moTa": "Ngụ ngôn về một cuộc cách mạng của loài vật bị biến chất.",
+    "soBanSao": 2,
+    "viTriKe": "NN-04"
+  },
+  {
+    "ten": "Nhà giả kim",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Paulo Coelho"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2013,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 140000,
+    "moTa": "Hành trình theo đuổi vận mệnh của cậu bé chăn cừu Santiago.",
+    "soBanSao": 1,
+    "viTriKe": "NN-04"
+  },
+  {
+    "ten": "Veronika quyết chết",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Paulo Coelho"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2012,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 190000,
+    "moTa": "Câu chuyện về cô gái trẻ chọn cái chết rồi tìm lại ý nghĩa cuộc sống.",
+    "soBanSao": 2,
+    "viTriKe": "NN-04"
+  },
+  {
+    "ten": "Bên bờ sông Piedra tôi đã ngồi khóc",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Paulo Coelho"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2012,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 150000,
+    "moTa": "Chuyện tình và hành trình tìm lại bản thân của Pilar.",
+    "soBanSao": 2,
+    "viTriKe": "NN-04"
+  },
+  {
+    "ten": "Mười một phút",
+    "isbn": null,
+    "theLoai": "Văn học nước ngoài",
+    "tacGia": [
+      "Paulo Coelho"
+    ],
+    "nxb": "NXB Văn học",
+    "namXuatBan": 2011,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 155000,
+    "moTa": "Câu chuyện về tình yêu và tình dục qua cuộc đời cô gái Maria.",
+    "soBanSao": 1,
+    "viTriKe": "NN-05"
+  },
+  {
+    "ten": "Đắc nhân tâm",
+    "isbn": null,
+    "theLoai": "Kỹ năng sống",
+    "tacGia": [
+      "Dale Carnegie"
+    ],
+    "nxb": null,
+    "namXuatBan": 2018,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 115000,
+    "moTa": "Nghệ thuật ứng xử và thu phục lòng người.",
+    "soBanSao": 1,
+    "viTriKe": "KS-01"
+  },
+  {
+    "ten": "Quẳng gánh lo đi và vui sống",
+    "isbn": null,
+    "theLoai": "Kỹ năng sống",
+    "tacGia": [
+      "Dale Carnegie"
+    ],
+    "nxb": null,
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 105000,
+    "moTa": "Những phương pháp thực tế để vượt qua lo âu.",
+    "soBanSao": 3,
+    "viTriKe": "KS-01"
+  },
+  {
+    "ten": "The Art of Public Speaking",
+    "isbn": null,
+    "theLoai": "Kỹ năng sống",
+    "tacGia": [
+      "Dale Carnegie"
+    ],
+    "nxb": null,
+    "namXuatBan": 2005,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 150000,
+    "moTa": "Nghệ thuật nói trước công chúng.",
+    "soBanSao": 1,
+    "viTriKe": "KS-01"
+  },
+  {
+    "ten": "The Quick and Easy Way to Effective Speaking",
+    "isbn": null,
+    "theLoai": "Kỹ năng sống",
+    "tacGia": [
+      "Dale Carnegie"
+    ],
+    "nxb": null,
+    "namXuatBan": 1990,
+    "ngonNgu": "Tiếng Anh",
+    "giaBia": 185000,
+    "moTa": "Hướng dẫn nhanh để nói trước đám đông hiệu quả.",
+    "soBanSao": 1,
+    "viTriKe": "KS-01"
+  },
+  {
+    "ten": "Lược sử thời gian",
+    "isbn": null,
+    "theLoai": "Khoa học & Xã hội",
+    "tacGia": [
+      "Stephen Hawking"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2018,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 170000,
+    "moTa": "Nhập môn vũ trụ học từ vụ nổ lớn đến hố đen.",
+    "soBanSao": 1,
+    "viTriKe": "KH-01"
+  },
+  {
+    "ten": "Vũ trụ trong vỏ hạt dẻ",
+    "isbn": null,
+    "theLoai": "Khoa học & Xã hội",
+    "tacGia": [
+      "Stephen Hawking"
+    ],
+    "nxb": "NXB Trẻ",
+    "namXuatBan": 2012,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 185000,
+    "moTa": "Tiếp nối Lược sử thời gian với các khám phá vật lý mới.",
+    "soBanSao": 2,
+    "viTriKe": "KH-01"
+  },
+  {
+    "ten": "Thiết kế vĩ đại",
+    "isbn": null,
+    "theLoai": "Khoa học & Xã hội",
+    "tacGia": [
+      "Stephen Hawking"
+    ],
+    "nxb": null,
+    "namXuatBan": 2011,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 145000,
+    "moTa": "Những câu hỏi lớn về nguồn gốc vũ trụ và vai trò của vật lý.",
+    "soBanSao": 2,
+    "viTriKe": "KH-01"
+  },
+  {
+    "ten": "Câu trả lời ngắn cho những câu hỏi lớn",
+    "isbn": null,
+    "theLoai": "Khoa học & Xã hội",
+    "tacGia": [
+      "Stephen Hawking"
+    ],
+    "nxb": null,
+    "namXuatBan": 2019,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 200000,
+    "moTa": "Hawking trả lời các câu hỏi lớn về vũ trụ, trí tuệ nhân tạo và tương lai loài người.",
+    "soBanSao": 2,
+    "viTriKe": "KH-01"
+  },
+  {
+    "ten": "Sapiens: Lược sử loài người",
+    "isbn": null,
+    "theLoai": "Khoa học & Xã hội",
+    "tacGia": [
+      "Yuval Noah Harari"
+    ],
+    "nxb": null,
+    "namXuatBan": 2017,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 170000,
+    "moTa": "Lịch sử loài người từ thời nguyên thủy đến hiện đại.",
+    "soBanSao": 1,
+    "viTriKe": "KH-01"
+  },
+  {
+    "ten": "Homo Deus: Lược sử tương lai",
+    "isbn": null,
+    "theLoai": "Khoa học & Xã hội",
+    "tacGia": [
+      "Yuval Noah Harari"
+    ],
+    "nxb": null,
+    "namXuatBan": 2018,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 135000,
+    "moTa": "Tương lai của loài người trong kỷ nguyên công nghệ và dữ liệu.",
+    "soBanSao": 2,
+    "viTriKe": "KH-01"
+  },
+  {
+    "ten": "21 bài học cho thế kỷ 21",
+    "isbn": null,
+    "theLoai": "Khoa học & Xã hội",
+    "tacGia": [
+      "Yuval Noah Harari"
+    ],
+    "nxb": null,
+    "namXuatBan": 2019,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 210000,
+    "moTa": "Những thách thức lớn của thế giới đương đại.",
+    "soBanSao": 2,
+    "viTriKe": "KH-02"
+  },
+  {
+    "ten": "Outliers: Những kẻ xuất chúng",
+    "isbn": null,
+    "theLoai": "Khoa học & Xã hội",
+    "tacGia": [
+      "Malcolm Gladwell"
+    ],
+    "nxb": null,
+    "namXuatBan": 2010,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 135000,
+    "moTa": "Điều gì tạo nên những người thành công phi thường.",
+    "soBanSao": 2,
+    "viTriKe": "KH-02"
+  },
+  {
+    "ten": "Điểm bùng phát",
+    "isbn": null,
+    "theLoai": "Khoa học & Xã hội",
+    "tacGia": [
+      "Malcolm Gladwell"
+    ],
+    "nxb": null,
+    "namXuatBan": 2009,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 205000,
+    "moTa": "Những thay đổi nhỏ có thể tạo ra hiệu ứng lan rộng như thế nào.",
+    "soBanSao": 2,
+    "viTriKe": "KH-02"
+  },
+  {
+    "ten": "Blink: Trong chớp mắt",
+    "isbn": null,
+    "theLoai": "Khoa học & Xã hội",
+    "tacGia": [
+      "Malcolm Gladwell"
+    ],
+    "nxb": null,
+    "namXuatBan": 2009,
+    "ngonNgu": "Tiếng Việt",
+    "giaBia": 110000,
+    "moTa": "Sức mạnh của những quyết định tức thời.",
+    "soBanSao": 2,
+    "viTriKe": "KH-02"
+  }
+]

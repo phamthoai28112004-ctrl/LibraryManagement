@@ -1,6 +1,8 @@
 ﻿using FluentValidation;
 using Library.Application.Features.Admin;
 using Library.Application.Features.Auth;
+using Library.Application.Features.Books;
+using Library.Application.Features.Catalog;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace Library.Application;
@@ -13,6 +15,11 @@ public static class DependencyInjection
         services.AddScoped<IAuthService, AuthService>();
         services.AddScoped<IProfileService, ProfileService>();
         services.AddScoped<IUserService, UserService>();
+        services.AddScoped<IAuthorService, AuthorService>();
+        services.AddScoped<ICategoryService, CategoryService>();
+        services.AddScoped<IPublisherService, PublisherService>();
+        services.AddScoped<IBookService, BookService>();
+        services.AddScoped<ICopyService, CopyService>();
         return services;
     }
 }
