@@ -12,7 +12,7 @@ namespace Library.Infrastructure.Persistence.Seed;
 /// <summary>
 /// Dữ liệu mẫu cho Development (SPEC mục 8). Idempotent: chỉ thêm phần còn thiếu.
 /// Đã có vai trò, tài khoản admin/thuthu, tham số CauHinh (Phase 2), danh mục + đầu sách + bản sao (Phase 3),
-/// bạn đọc + thẻ (Phase 4); phiếu mượn... thêm ở phase sau.
+/// bạn đọc + thẻ (Phase 4), phiếu mượn + phí (Phase 5); đặt trước, yêu cầu mượn thêm ở Phase 6.
 /// </summary>
 public class DataSeeder(
     AppDbContext db,
@@ -21,6 +21,7 @@ public class DataSeeder(
     IClock clock,
     CatalogSeeder catalogSeeder,
     ReaderSeeder readerSeeder,
+    LoanSeeder loanSeeder,
     ILogger<DataSeeder> logger)
 {
     public async Task SeedAsync(CancellationToken cancellationToken = default)
@@ -28,6 +29,7 @@ public class DataSeeder(
         await SeedNenAsync(cancellationToken);
         await catalogSeeder.SeedAsync(cancellationToken);
         await readerSeeder.SeedAsync(cancellationToken);
+        await loanSeeder.SeedAsync(cancellationToken);
     }
 
     /// <summary>Phần nền: vai trò, tài khoản admin/thuthu và tham số CauHinh (không gồm danh mục, bạn đọc).</summary>

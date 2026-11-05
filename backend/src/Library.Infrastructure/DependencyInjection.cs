@@ -65,6 +65,7 @@ public static class DependencyInjection
 
         services.AddScoped<CatalogSeeder>();
         services.AddScoped<ReaderSeeder>();
+        services.AddScoped<LoanSeeder>();
         services.AddScoped<DataSeeder>();
 
         return services;

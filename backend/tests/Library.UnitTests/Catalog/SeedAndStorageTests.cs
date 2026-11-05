@@ -34,7 +34,8 @@ public class SeedTests : IDisposable
         var soBan = await db.DauSachs.Select(x => x.BanSaos.Count).ToListAsync();
         Assert.All(soBan, n => Assert.InRange(n, 1, 5));
         Assert.True(soBan.Count(n => n == 1) >= 5, "Cần một số đầu sách chỉ có 1 bản để demo đặt trước.");
-        Assert.True(await db.BanSaos.AllAsync(x => x.TrangThai == TrangThaiBanSao.SanSang));
+        // Bản sao ra khỏi kho chỉ vì đang được mượn (phiếu mượn mẫu từ Phase 5); chi tiết nhất quán kiểm ở LoanSeedTests.
+        Assert.True(await db.BanSaos.AllAsync(x => x.TrangThai == TrangThaiBanSao.SanSang || x.TrangThai == TrangThaiBanSao.DangMuon));
     }
 
     [Fact]

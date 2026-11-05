@@ -15,7 +15,7 @@ namespace Library.Infrastructure.Persistence.Seed;
 /// Idempotent: tài khoản đã có thì bỏ qua; 30 bạn đọc chỉ seed khi chưa có bạn đọc nào không tài khoản.
 /// </summary>
 /// <remarks>
-/// <c>bandoc4</c> "có 1 cuốn quá hạn" cần phiếu mượn nên được bổ sung ở Phase 5; ở đây bandoc4 chỉ có thẻ hợp lệ.
+/// <c>bandoc4</c> "có 1 cuốn quá hạn" cần phiếu mượn nên do <see cref="LoanSeeder"/> bổ sung; ở đây bandoc4 chỉ có thẻ hợp lệ.
 /// </remarks>
 public class ReaderSeeder(
     AppDbContext db,

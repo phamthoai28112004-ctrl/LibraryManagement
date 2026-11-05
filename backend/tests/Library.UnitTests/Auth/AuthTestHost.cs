@@ -24,6 +24,7 @@ public sealed class AuthTestHost : IDisposable
     public FakeCurrentUser CurrentUser { get; } = new();
     public FakeFileStorage Files { get; } = new();
     public CommandLog Commands { get; } = new();
+    public TestClock Clock { get; } = new();
 
     public AuthTestHost()
     {
@@ -50,6 +51,8 @@ public sealed class AuthTestHost : IDisposable
         services.AddSingleton<IFileStorage>(Files);
         services.RemoveAll<ICurrentUser>();
         services.AddSingleton<ICurrentUser>(CurrentUser);
+        services.RemoveAll<IClock>();
+        services.AddSingleton<IClock>(Clock);
 
         _root = services.BuildServiceProvider();
 
@@ -86,6 +89,13 @@ public sealed class AuthTestHost : IDisposable
         _root.Dispose();
         _connection.Dispose();
     }
+}
+
+/// <summary>Đồng hồ giả: mặc định bằng giờ hiện tại, test có thể tua bằng <see cref="UtcNow"/>.</summary>
+public class TestClock : IClock
+{
+    public DateTime UtcNow { get; set; } = DateTime.UtcNow;
+    public DateOnly Today => VnTime.NgayVn(UtcNow);
 }
 
 public class FakeEmailSender : IEmailSender
