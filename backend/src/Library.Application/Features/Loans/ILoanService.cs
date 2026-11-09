@@ -20,6 +20,12 @@ public interface ILoanService
 
     Task<PhieuMuonDto> GetAsync(int maPhieuMuon, CancellationToken cancellationToken = default);
 
+    /// <summary>Các cuốn đang mượn/quá hạn của bạn đọc đăng nhập, kèm khả năng gia hạn (QD04).</summary>
+    Task<IReadOnlyList<SachDangMuonDto>> ListMyLoansAsync(CancellationToken cancellationToken = default);
+
+    /// <summary>Các cuốn đã kết thúc (đã trả hoặc đã báo mất) của bạn đọc đăng nhập.</summary>
+    Task<PagedResult<LichSuMuonDto>> ListMyHistoryAsync(PagingQuery query, CancellationToken cancellationToken = default);
+
     Task<ReturnPreviewDto> ReturnPreviewAsync(string maCaBiet, CancellationToken cancellationToken = default);
 
     /// <summary>Nhận trả một cuốn: tính phí trễ / hư hỏng, chuyển cho người đặt trước nếu có.</summary>

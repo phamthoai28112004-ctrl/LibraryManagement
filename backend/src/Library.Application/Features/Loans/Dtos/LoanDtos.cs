@@ -45,6 +45,35 @@ public record PhieuMuonDto(
     string? GhiChu,
     IReadOnlyList<ChiTietMuonDto> ChiTiets);
 
+public record SachDangMuonDto(
+    int MaChiTiet,
+    int MaPhieuMuon,
+    string MaCaBiet,
+    int MaDauSach,
+    string TenSach,
+    string? AnhBia,
+    DateTime NgayMuon,
+    DateOnly HanTra,
+    byte SoLanGiaHan,
+    TrangThaiChiTietMuon TrangThai,
+    int SoNgayTre,
+    bool CoTheGiaHan,
+    string? LyDoKhongGiaHan);
+
+public record LichSuMuonDto(
+    int MaChiTiet,
+    int MaPhieuMuon,
+    string MaCaBiet,
+    int MaDauSach,
+    string TenSach,
+    string? AnhBia,
+    DateTime NgayMuon,
+    DateOnly HanTra,
+    DateTime? NgayTra,
+    byte SoLanGiaHan,
+    TrangThaiChiTietMuon TrangThai,
+    TinhTrangKhiTra? TinhTrangKhiTra);
+
 /// <summary>Kết quả đánh giá QD08: danh sách rỗng nghĩa là đủ điều kiện.</summary>
 public record DanhGiaDieuKien(List<string> LyDo, int SoDangMuon);
 

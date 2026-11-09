@@ -59,6 +59,7 @@ public static class DependencyInjection
         services.Configure<FileStorageOptions>(configuration.GetSection(FileStorageOptions.SectionName));
         services.AddScoped<IFileStorage, LocalFileStorage>();
         services.AddScoped<ITokenService, TokenService>();
+        services.AddSingleton<IExcelExporter, ClosedXmlExcelExporter>();
 
         // Development chỉ ghi email ra log; môi trường khác gửi qua SMTP (MailKit).
         if (isDevelopment) services.AddScoped<IEmailSender, LogEmailSender>();

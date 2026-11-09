@@ -30,6 +30,18 @@ public class FeeService(IAppDbContext db, ICurrentUser currentUser, IClock clock
             query, cancellationToken);
     }
 
+    public Task<PagedResult<KhoanPhiDto>> ListMineAsync(PagingQuery query, CancellationToken cancellationToken = default)
+    {
+        var maNguoiDung = currentUser.UserId ?? throw new ForbiddenException("Cần đăng nhập để xem khoản phí.");
+
+        return PagedResult<KhoanPhiDto>.CreateAsync(
+            db.KhoanPhis.AsNoTracking()
+                .Where(f => f.BanDoc.MaNguoiDung == maNguoiDung)
+                .OrderByDescending(f => f.NgayLap).ThenByDescending(f => f.MaKhoanPhi)
+                .Select(FeeMappings.DtoExpr),
+            query, cancellationToken);
+    }
+
     public async Task<KhoanPhiDto> PayAsync(int maKhoanPhi, CancellationToken cancellationToken = default)
     {
         var phi = await TimPhiChuaThanhToanAsync(maKhoanPhi, "thu", cancellationToken);

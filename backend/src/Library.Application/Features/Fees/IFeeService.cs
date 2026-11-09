@@ -14,6 +14,9 @@ public interface IFeeService
 
     Task<PagedResult<KhoanPhiDto>> ListAsync(FeeListQuery query, CancellationToken cancellationToken = default);
 
+    /// <summary>Mọi khoản phí của bạn đọc đăng nhập, mới nhất trước.</summary>
+    Task<PagedResult<KhoanPhiDto>> ListMineAsync(PagingQuery query, CancellationToken cancellationToken = default);
+
     /// <summary>Thu phí: chỉ khoản ChuaThanhToan. Ghi NhatKy.</summary>
     Task<KhoanPhiDto> PayAsync(int maKhoanPhi, CancellationToken cancellationToken = default);
 

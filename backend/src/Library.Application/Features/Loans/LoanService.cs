@@ -224,6 +224,50 @@ public class LoanService(
                .FirstOrDefaultAsync(cancellationToken)
            ?? throw new NotFoundException("Không tìm thấy phiếu mượn.");
 
+    // ---------------- Của bạn đọc đăng nhập ----------------
+
+    public async Task<IReadOnlyList<SachDangMuonDto>> ListMyLoansAsync(CancellationToken cancellationToken = default)
+    {
+        var maNguoiDung = currentUser.UserId ?? throw new ForbiddenException("Cần đăng nhập để xem sách đang mượn.");
+        var quyDinh = await cauHinh.LayQuyDinhAsync(cancellationToken);
+        var homNay = clock.Today;
+
+        var dong = await db.ChiTietPhieuMuons.AsNoTracking()
+            .Where(c => c.PhieuMuon.TheThuVien.BanDoc.MaNguoiDung == maNguoiDung
+                        && (c.TrangThai == TrangThaiChiTietMuon.DangMuon || c.TrangThai == TrangThaiChiTietMuon.QuaHan))
+            .OrderBy(c => c.HanTra).ThenBy(c => c.MaChiTiet)
+            .Select(c => new
+            {
+                c.MaChiTiet, c.MaPhieuMuon, c.BanSao.MaCaBiet, c.BanSao.MaDauSach, c.BanSao.DauSach.TenSach, c.BanSao.DauSach.AnhBia,
+                c.PhieuMuon.NgayMuon, c.HanTra, c.SoLanGiaHan, c.TrangThai,
+                CoNguoiCho = db.DatTruocs.Any(d => d.MaDauSach == c.BanSao.MaDauSach && d.TrangThai == TrangThaiDatTruoc.DangCho),
+            })
+            .ToListAsync(cancellationToken);
+
+        return dong.Select(x =>
+        {
+            var lyDo = LyDoKhongGiaHan(x.TrangThai, x.HanTra, x.SoLanGiaHan, x.CoNguoiCho, quyDinh, homNay);
+            return new SachDangMuonDto(
+                x.MaChiTiet, x.MaPhieuMuon, x.MaCaBiet, x.MaDauSach, x.TenSach, x.AnhBia, x.NgayMuon, x.HanTra, x.SoLanGiaHan, x.TrangThai,
+                feeService.TinhSoNgayTre(x.HanTra, homNay), lyDo is null, lyDo);
+        }).ToList();
+    }
+
+    public Task<PagedResult<LichSuMuonDto>> ListMyHistoryAsync(PagingQuery query, CancellationToken cancellationToken = default)
+    {
+        var maNguoiDung = currentUser.UserId ?? throw new ForbiddenException("Cần đăng nhập để xem lịch sử mượn.");
+
+        return PagedResult<LichSuMuonDto>.CreateAsync(
+            db.ChiTietPhieuMuons.AsNoTracking()
+                .Where(c => c.PhieuMuon.TheThuVien.BanDoc.MaNguoiDung == maNguoiDung
+                            && (c.TrangThai == TrangThaiChiTietMuon.DaTra || c.TrangThai == TrangThaiChiTietMuon.Mat))
+                .OrderByDescending(c => c.PhieuMuon.NgayMuon).ThenByDescending(c => c.MaChiTiet)
+                .Select(c => new LichSuMuonDto(
+                    c.MaChiTiet, c.MaPhieuMuon, c.BanSao.MaCaBiet, c.BanSao.MaDauSach, c.BanSao.DauSach.TenSach, c.BanSao.DauSach.AnhBia,
+                    c.PhieuMuon.NgayMuon, c.HanTra, c.NgayTra, c.SoLanGiaHan, c.TrangThai, c.TinhTrangKhiTra)),
+            query, cancellationToken);
+    }
+
     // ---------------- Trả sách ----------------
 
     public async Task<ReturnPreviewDto> ReturnPreviewAsync(string maCaBiet, CancellationToken cancellationToken = default)
@@ -341,16 +385,10 @@ public class LoanService(
         if (!laNhanVien && chiTiet.PhieuMuon.TheThuVien.BanDoc.MaNguoiDung != nguoiThucHien)
             throw new ForbiddenException("Bạn chỉ được gia hạn sách của chính mình.");
 
-        if (chiTiet.TrangThai is TrangThaiChiTietMuon.DaTra or TrangThaiChiTietMuon.Mat)
-            throw new BusinessRuleException("Cuốn sách này đã được trả hoặc đã báo mất, không thể gia hạn.");
-        if (chiTiet.TrangThai == TrangThaiChiTietMuon.QuaHan || chiTiet.HanTra < homNay)
-            throw new BusinessRuleException("Sách đã quá hạn nên không thể gia hạn. Vui lòng trả sách.");
-        if (chiTiet.SoLanGiaHan >= quyDinh.SoLanGiaHanToiDa)
-            throw new BusinessRuleException($"Đã hết lượt gia hạn ({chiTiet.SoLanGiaHan}/{quyDinh.SoLanGiaHanToiDa} lần).");
-
         var maDauSach = chiTiet.BanSao.MaDauSach;
-        if (await db.DatTruocs.AnyAsync(d => d.MaDauSach == maDauSach && d.TrangThai == TrangThaiDatTruoc.DangCho, cancellationToken))
-            throw new BusinessRuleException("Đầu sách này đang có người đặt trước nên không thể gia hạn.");
+        var coNguoiCho = await db.DatTruocs.AnyAsync(d => d.MaDauSach == maDauSach && d.TrangThai == TrangThaiDatTruoc.DangCho, cancellationToken);
+        if (LyDoKhongGiaHan(chiTiet.TrangThai, chiTiet.HanTra, chiTiet.SoLanGiaHan, coNguoiCho, quyDinh, homNay) is { } lyDo)
+            throw new BusinessRuleException(lyDo);
 
         var cu = chiTiet.HanTra;
         chiTiet.HanTra = cu.AddDays(quyDinh.SoNgayGiaHan);
@@ -425,6 +463,21 @@ public class LoanService(
     }
 
     // ---------------- Hỗ trợ ----------------
+
+    /// <summary>QD04: trả lý do không được gia hạn, null nếu được. Dùng chung cho gia hạn thật và danh sách của bạn đọc.</summary>
+    private static string? LyDoKhongGiaHan(
+        TrangThaiChiTietMuon trangThai, DateOnly hanTra, byte soLanGiaHan, bool coNguoiCho, QuyDinh quyDinh, DateOnly homNay)
+    {
+        if (trangThai is TrangThaiChiTietMuon.DaTra or TrangThaiChiTietMuon.Mat)
+            return "Cuốn sách này đã được trả hoặc đã báo mất, không thể gia hạn.";
+        if (trangThai == TrangThaiChiTietMuon.QuaHan || hanTra < homNay)
+            return "Sách đã quá hạn nên không thể gia hạn. Vui lòng trả sách.";
+        if (soLanGiaHan >= quyDinh.SoLanGiaHanToiDa)
+            return $"Đã hết lượt gia hạn ({soLanGiaHan}/{quyDinh.SoLanGiaHanToiDa} lần).";
+        if (coNguoiCho)
+            return "Đầu sách này đang có người đặt trước nên không thể gia hạn.";
+        return null;
+    }
 
     /// <summary>"12.000 đ" – không phụ thuộc culture của máy chủ.</summary>
     private static string DinhDangTien(decimal soTien)
