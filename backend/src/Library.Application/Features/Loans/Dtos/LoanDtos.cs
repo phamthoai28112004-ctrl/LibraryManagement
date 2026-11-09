@@ -45,6 +45,9 @@ public record PhieuMuonDto(
     string? GhiChu,
     IReadOnlyList<ChiTietMuonDto> ChiTiets);
 
+/// <summary>Kết quả đánh giá QD08: danh sách rỗng nghĩa là đủ điều kiện.</summary>
+public record DanhGiaDieuKien(List<string> LyDo, int SoDangMuon);
+
 public record BanDocTomTatDto(int MaBanDoc, string HoTen, LoaiBanDoc LoaiBanDoc, string SoGiayTo);
 
 public record BanSaoDangGiuDto(int MaBanSao, string MaCaBiet, int MaDauSach, string TenSach, DateTime? HanGiu);

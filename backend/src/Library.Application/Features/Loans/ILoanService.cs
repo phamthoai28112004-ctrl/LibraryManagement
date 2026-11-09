@@ -1,5 +1,7 @@
 using Library.Application.Common;
+using Library.Application.Features.Admin;
 using Library.Application.Features.Loans.Dtos;
+using Library.Domain.Entities;
 
 namespace Library.Application.Features.Loans;
 
@@ -7,6 +9,9 @@ public interface ILoanService
 {
     /// <summary>QD08: kiểm tra điều kiện cho mượn theo số thẻ; không ném lỗi khi không đủ điều kiện, trả danh sách lý do.</summary>
     Task<EligibilityDto> CheckEligibilityAsync(string soThe, CancellationToken cancellationToken = default);
+
+    /// <summary>Đánh giá QD08 cho một thẻ đã nạp sẵn; dùng lại ở yêu cầu mượn trực tuyến.</summary>
+    Task<DanhGiaDieuKien> DanhGiaDieuKienAsync(TheThuVien the, QuyDinh quyDinh, CancellationToken cancellationToken = default);
 
     /// <summary>Lập phiếu mượn tại quầy (giao tác; kiểm tra lại điều kiện bên trong giao tác).</summary>
     Task<PhieuMuonDto> CreateLoanAsync(TaoPhieuMuonRequest request, CancellationToken cancellationToken = default);

@@ -27,7 +27,7 @@ public class LoanService(
     {
         var the = await TimTheAsync(soThe, asNoTracking: true, cancellationToken);
         var quyDinh = await cauHinh.LayQuyDinhAsync(cancellationToken);
-        var danhGia = await DanhGiaAsync(the, quyDinh, cancellationToken);
+        var danhGia = await DanhGiaDieuKienAsync(the, quyDinh, cancellationToken);
 
         var giuTheoDatTruoc = await db.DatTruocs.AsNoTracking()
             .Where(d => d.MaBanDoc == the.MaBanDoc && d.TrangThai == TrangThaiDatTruoc.DangGiuSach && d.MaBanSaoGiu != null)
@@ -49,9 +49,7 @@ public class LoanService(
             giuTheoDatTruoc.Concat(giuTheoYeuCau).OrderBy(x => x.MaCaBiet).ToList());
     }
 
-    private record DanhGia(List<string> LyDo, int SoDangMuon);
-
-    private async Task<DanhGia> DanhGiaAsync(TheThuVien the, QuyDinh quyDinh, CancellationToken cancellationToken)
+    public async Task<DanhGiaDieuKien> DanhGiaDieuKienAsync(TheThuVien the, QuyDinh quyDinh, CancellationToken cancellationToken = default)
     {
         var homNay = clock.Today;
         var lyDo = new List<string>();
@@ -82,7 +80,7 @@ public class LoanService(
 
         if (soDangMuon >= quyDinh.SoCuonToiDa) lyDo.Add($"Đã mượn đủ {quyDinh.SoCuonToiDa} cuốn, chưa thể mượn thêm.");
 
-        return new DanhGia(lyDo, soDangMuon);
+        return new DanhGiaDieuKien(lyDo, soDangMuon);
     }
 
     // ---------------- Lập phiếu mượn ----------------
@@ -102,7 +100,7 @@ public class LoanService(
 
         // Kiểm tra lại toàn bộ điều kiện bên trong giao tác.
         var the = await TimTheAsync(request.SoThe, asNoTracking: false, cancellationToken);
-        var danhGia = await DanhGiaAsync(the, quyDinh, cancellationToken);
+        var danhGia = await DanhGiaDieuKienAsync(the, quyDinh, cancellationToken);
         if (danhGia.LyDo.Count > 0)
             throw new BusinessRuleException("Bạn đọc không đủ điều kiện mượn sách.", danhGia.LyDo);
 

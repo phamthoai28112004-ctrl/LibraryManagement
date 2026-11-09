@@ -2,6 +2,7 @@
 using Library.Application.Common;
 using Library.Application.Features.Admin;
 using Library.Domain.Entities;
+using Library.Infrastructure.BackgroundJobs;
 using Library.Infrastructure.Identity;
 using Library.Infrastructure.Persistence;
 using Library.Infrastructure.Persistence.Seed;
@@ -66,7 +67,11 @@ public static class DependencyInjection
         services.AddScoped<CatalogSeeder>();
         services.AddScoped<ReaderSeeder>();
         services.AddScoped<LoanSeeder>();
+        services.AddScoped<ReservationSeeder>();
         services.AddScoped<DataSeeder>();
+
+        services.AddSingleton<DailyJobService>();
+        services.AddHostedService(sp => sp.GetRequiredService<DailyJobService>());
 
         return services;
     }

@@ -2,9 +2,11 @@
 using Library.Application.Features.Admin;
 using Library.Application.Features.Auth;
 using Library.Application.Features.Books;
+using Library.Application.Features.BorrowRequests;
 using Library.Application.Features.Catalog;
 using Library.Application.Features.Fees;
 using Library.Application.Features.Loans;
+using Library.Application.Features.Notifications;
 using Library.Application.Features.Readers;
 using Library.Application.Features.Reservations;
 using Microsoft.Extensions.DependencyInjection;
@@ -28,6 +30,8 @@ public static class DependencyInjection
         services.AddScoped<IFeeService, FeeService>();
         services.AddScoped<IReservationService, ReservationService>();
         services.AddScoped<ILoanService, LoanService>();
+        services.AddScoped<INotificationService, NotificationService>();
+        services.AddScoped<IBorrowRequestService, BorrowRequestService>();
         return services;
     }
 }

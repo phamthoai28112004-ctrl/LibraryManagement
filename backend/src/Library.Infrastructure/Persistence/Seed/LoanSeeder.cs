@@ -17,7 +17,7 @@ namespace Library.Infrastructure.Persistence.Seed;
 /// </summary>
 public class LoanSeeder(AppDbContext db, ICauHinhService cauHinh, IClock clock, ILogger<LoanSeeder> logger)
 {
-    private enum Kieu { TraDungHan, TraTreDaThu, TraTreChuaThu, TraTreMien, DangMuon, QuaHan }
+    private enum Kieu { TraDungHan, TraTreDaThu, TraTreChuaThu, TraTreMien, DangMuon, QuaHan, TraHuHong, MatSach }
 
     private sealed record Doc(int MaBanDoc, int MaThe, DateOnly NgayCap, string? TenDangNhap);
 
@@ -30,9 +30,12 @@ public class LoanSeeder(AppDbContext db, ICauHinhService cauHinh, IClock clock, 
         /// <summary>Số ngày tính lùi từ hôm nay đến ngày mượn (sẽ bị chặn bởi ngày cấp thẻ).</summary>
         public int LuiNgay { get; init; }
         public bool DaGiaHan { get; init; }
+        /// <summary>Phí hư hỏng / mất sách đã được thu.</summary>
+        public bool DaThu { get; init; }
     }
 
-    private const int SoPhieuTraDungHan = 45;
+    private const int SoPhieuTraDungHan = 42;
+    private const int PhanTramHuHongMau = 50;
     private static readonly string[] LyDoMien = ["Hoàn cảnh khó khăn", "Sách trả muộn do dịch bệnh"];
 
     public async Task SeedAsync(CancellationToken cancellationToken = default)
@@ -106,6 +109,11 @@ public class LoanSeeder(AppDbContext db, ICauHinhService cauHinh, IClock clock, 
         for (var i = 0; i < treDaThu.Length; i++)
             plans.Add(new() { Doc = docTreDaThu[i], Kieu = Kieu.TraTreDaThu, SoNgayTre = treDaThu[i], LuiNgay = rng.Next(30, 85), SoCuon = i % 5 == 4 ? 2 : 1 });
 
+        // --- Hư hỏng và mất sách: đủ các loại phí cho thống kê.
+        plans.Add(new() { Doc = khongTk[22], Kieu = Kieu.TraHuHong, LuiNgay = 40, DaThu = true });
+        plans.Add(new() { Doc = khongTk[23], Kieu = Kieu.TraHuHong, LuiNgay = 55 });
+        plans.Add(new() { Doc = khongTk[24], Kieu = Kieu.MatSach, SoNgayTre = 3, LuiNgay = 70 });
+
         // --- Trả đúng hạn: bạn đọc nào có thẻ cấp trước ngày mượn thì mượn được (luân phiên).
         var xoay = 0;
         for (var i = 0; i < SoPhieuTraDungHan; i++)
@@ -144,7 +152,13 @@ public class LoanSeeder(AppDbContext db, ICauHinhService cauHinh, IClock clock, 
             throw new InvalidOperationException("Không còn bản sao trống để seed phiếu mượn.");
         }
 
-        var thuTu = plans.OrderBy(p => p.Kieu is Kieu.DangMuon or Kieu.QuaHan ? 0 : 1).ToList(); // phiếu đang mở chọn bản sao trước
+        // Phiếu đang mở chọn bản sao trước; hư hỏng/mất chọn sau cùng vì trạng thái bản sao của chúng là trạng thái cuối.
+        var thuTu = plans.OrderBy(p => p.Kieu switch
+        {
+            Kieu.DangMuon or Kieu.QuaHan => 0,
+            Kieu.TraHuHong or Kieu.MatSach => 2,
+            _ => 1,
+        }).ToList();
         var soMotBanCanDung = 6;
         var phieus = 0;
         var phis = 0;
@@ -181,7 +195,8 @@ public class LoanSeeder(AppDbContext db, ICauHinhService cauHinh, IClock clock, 
             {
                 var uuTien = dangMo && p.Kieu == Kieu.DangMuon && soMotBanCanDung > 0 && k == 0;
                 if (uuTien) soMotBanCanDung--;
-                var banSao = ChonBanSao(ngayMuon, ngayTra ?? DateOnly.MaxValue, uuTien);
+                var khongDungLaiDuoc = p.Kieu is Kieu.TraHuHong or Kieu.MatSach;
+                var banSao = ChonBanSao(ngayMuon, khongDungLaiDuoc ? DateOnly.MaxValue : ngayTra ?? DateOnly.MaxValue, uuTien);
 
                 var chiTiet = new ChiTietPhieuMuon
                 {
@@ -194,13 +209,20 @@ public class LoanSeeder(AppDbContext db, ICauHinhService cauHinh, IClock clock, 
                     chiTiet.TrangThai = p.Kieu == Kieu.QuaHan ? TrangThaiChiTietMuon.QuaHan : TrangThaiChiTietMuon.DangMuon;
                     banSao.TrangThai = TrangThaiBanSao.DangMuon;
                 }
+                else if (p.Kieu == Kieu.MatSach)
+                {
+                    chiTiet.TrangThai = TrangThaiChiTietMuon.Mat;
+                    chiTiet.MaThuThuNhan = thuThuId;
+                    banSao.TrangThai = TrangThaiBanSao.Mat;
+                }
                 else
                 {
+                    var huHong = p.Kieu == Kieu.TraHuHong;
                     chiTiet.TrangThai = TrangThaiChiTietMuon.DaTra;
-                    chiTiet.TinhTrangKhiTra = TinhTrangKhiTra.BinhThuong;
+                    chiTiet.TinhTrangKhiTra = huHong ? TinhTrangKhiTra.HuHong : TinhTrangKhiTra.BinhThuong;
                     chiTiet.NgayTra = VnTime.DauNgayUtc(ngayTra!.Value) + gioMuon;
                     chiTiet.MaThuThuNhan = thuThuId;
-                    banSao.TrangThai = TrangThaiBanSao.SanSang;
+                    banSao.TrangThai = huHong ? TrangThaiBanSao.HuHong : TrangThaiBanSao.SanSang;
                 }
                 if (daGiaHan)
                 {
@@ -221,6 +243,23 @@ public class LoanSeeder(AppDbContext db, ICauHinhService cauHinh, IClock clock, 
                         phis++;
                     }
                 }
+                else if (p.Kieu == Kieu.TraHuHong)
+                {
+                    var boiThuong = Math.Round(banSao.DauSach.GiaBia * PhanTramHuHongMau / 100m, 0, MidpointRounding.AwayFromZero);
+                    db.KhoanPhis.Add(TaoPhiBoiThuong(p, chiTiet, LoaiPhi.HuHong, boiThuong, ngayTra!.Value, gioMuon, thuThuId.Value,
+                        $"Bồi thường hư hỏng {PhanTramHuHongMau}% giá bìa, sách {banSao.MaCaBiet}."));
+                    phis++;
+                }
+                else if (p.Kieu == Kieu.MatSach)
+                {
+                    // QD06: bồi thường 100% giá bìa và phí trễ hạn đến ngày báo mất là hai khoản riêng.
+                    var phiTre = Math.Min(p.SoNgayTre * quyDinh.PhiTreHanMoiNgay, banSao.DauSach.GiaBia);
+                    db.KhoanPhis.Add(TaoPhiBoiThuong(p, chiTiet, LoaiPhi.MatSach, banSao.DauSach.GiaBia, ngayTra!.Value, gioMuon, thuThuId.Value,
+                        $"Bồi thường mất sách {banSao.MaCaBiet} (100% giá bìa)."));
+                    db.KhoanPhis.Add(TaoPhiBoiThuong(p, chiTiet, LoaiPhi.TreHan, phiTre, ngayTra!.Value, gioMuon, thuThuId.Value,
+                        $"Trễ hạn {p.SoNgayTre} ngày đến ngày báo mất, sách {banSao.MaCaBiet}."));
+                    phis += 2;
+                }
             }
 
             db.PhieuMuons.Add(phieu);
@@ -229,6 +268,24 @@ public class LoanSeeder(AppDbContext db, ICauHinhService cauHinh, IClock clock, 
 
         await db.SaveChangesAsync(cancellationToken);
         logger.LogInformation("Seed: đã thêm {SoPhieu} phiếu mượn và {SoPhi} khoản phí.", phieus, phis);
+    }
+
+    private static KhoanPhi TaoPhiBoiThuong(
+        KeHoach p, ChiTietPhieuMuon chiTiet, LoaiPhi loai, decimal soTien, DateOnly ngayLap, TimeSpan gio, int thuThuId, string ghiChu)
+    {
+        var thoiDiem = VnTime.DauNgayUtc(ngayLap) + gio;
+        return new KhoanPhi
+        {
+            MaBanDoc = p.Doc.MaBanDoc,
+            ChiTiet = chiTiet,
+            LoaiPhi = loai,
+            SoTien = soTien,
+            NgayLap = thoiDiem,
+            TrangThai = p.DaThu ? TrangThaiPhi.DaThanhToan : TrangThaiPhi.ChuaThanhToan,
+            NgayThanhToan = p.DaThu ? thoiDiem : null,
+            MaThuThuThu = p.DaThu ? thuThuId : null,
+            GhiChu = ghiChu,
+        };
     }
 
     private static KhoanPhi TaoPhi(
