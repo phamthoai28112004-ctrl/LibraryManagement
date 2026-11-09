@@ -1,6 +1,7 @@
 import { lazy } from 'react';
-import { createBrowserRouter } from 'react-router';
+import { Navigate, createBrowserRouter } from 'react-router';
 import AccountLayout from '../layouts/AccountLayout';
+import AdminLayout from '../layouts/AdminLayout';
 import PublicLayout from '../layouts/PublicLayout';
 import NotFoundPage from '../pages/public/NotFoundPage';
 import { Role } from '../utils/enums';
@@ -22,7 +23,33 @@ const MyRequestsPage = lazy(() => import('../pages/account/MyRequestsPage'));
 const MyFeesPage = lazy(() => import('../pages/account/MyFeesPage'));
 const NotificationsPage = lazy(() => import('../pages/account/NotificationsPage'));
 
+const BorrowCounterPage = lazy(() => import('../pages/admin/BorrowCounterPage'));
+const ReturnCounterPage = lazy(() => import('../pages/admin/ReturnCounterPage'));
+const LoansPage = lazy(() => import('../pages/admin/LoansPage'));
+const BorrowRequestsPage = lazy(() => import('../pages/admin/BorrowRequestsPage'));
+const ReservationsPage = lazy(() => import('../pages/admin/ReservationsPage'));
+const FeesPage = lazy(() => import('../pages/admin/FeesPage'));
+
 export const router = createBrowserRouter([
+  {
+    path: 'admin',
+    element: <ProtectedRoute roles={[Role.Admin, Role.ThuThu]} />,
+    children: [
+      {
+        element: <AdminLayout />,
+        children: [
+          { index: true, element: <Navigate to="circulation/borrow" replace /> },
+          { path: 'circulation/borrow', element: <BorrowCounterPage /> },
+          { path: 'circulation/return', element: <ReturnCounterPage /> },
+          { path: 'loans', element: <LoansPage /> },
+          { path: 'borrow-requests', element: <BorrowRequestsPage /> },
+          { path: 'reservations', element: <ReservationsPage /> },
+          { path: 'fees', element: <FeesPage /> },
+          { path: '*', element: <NotFoundPage /> },
+        ],
+      },
+    ],
+  },
   {
     path: 'account',
     element: <ProtectedRoute roles={[Role.BanDoc]} />,

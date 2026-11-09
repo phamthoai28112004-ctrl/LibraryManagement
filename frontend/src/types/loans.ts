@@ -98,6 +98,8 @@ export interface Eligibility {
   soCuonDangMuon: number;
   soCuonConDuocMuon: number;
   banSaoDangGiu: BanSaoDangGiu[];
+  /** Hạn trả nếu lập phiếu hôm nay (QD03). */
+  hanTraDuKien: string;
 }
 
 export interface TaoPhieuMuonRequest {

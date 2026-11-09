@@ -88,7 +88,8 @@ public record EligibilityDto(
     TheThuVienDto The,
     int SoCuonDangMuon,
     int SoCuonConDuocMuon,
-    IReadOnlyList<BanSaoDangGiuDto> BanSaoDangGiu);
+    IReadOnlyList<BanSaoDangGiuDto> BanSaoDangGiu,
+    DateOnly HanTraDuKien);
 
 public record TaoPhieuMuonRequest(string SoThe, IReadOnlyList<string> MaCaBiet, string? GhiChu);
 

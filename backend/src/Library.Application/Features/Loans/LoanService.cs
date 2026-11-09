@@ -46,7 +46,8 @@ public class LoanService(
             the.ToDto(),
             danhGia.SoDangMuon,
             Math.Max(0, quyDinh.SoCuonToiDa - danhGia.SoDangMuon),
-            giuTheoDatTruoc.Concat(giuTheoYeuCau).OrderBy(x => x.MaCaBiet).ToList());
+            giuTheoDatTruoc.Concat(giuTheoYeuCau).OrderBy(x => x.MaCaBiet).ToList(),
+            clock.Today.AddDays(quyDinh.SoNgayMuon));
     }
 
     public async Task<DanhGiaDieuKien> DanhGiaDieuKienAsync(TheThuVien the, QuyDinh quyDinh, CancellationToken cancellationToken = default)
