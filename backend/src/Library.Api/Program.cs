@@ -36,6 +36,7 @@ builder.Services.AddScoped<ICurrentUser, CurrentUser>();
 
 builder.Services
     .AddControllers(options => options.Filters.Add<ValidationFilter>())
+    .AddJsonOptions(options => options.JsonSerializerOptions.Converters.Add(new UtcDateTimeJsonConverter()))
     .ConfigureApiBehaviorOptions(options =>
     {
         // Lỗi binding (JSON sai, kiểu dữ liệu sai...) cũng trả đúng định dạng ApiResponse.
