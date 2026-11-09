@@ -27,6 +27,9 @@ createRoot(document.getElementById('root')!).render(
           controlItemBgActiveHover: '#cdeae4',
           borderRadius: 8,
         },
+        components: {
+          Progress: { defaultColor: '#0f766e' },
+        },
       }}
     >
       <AntApp>

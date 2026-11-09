@@ -1,8 +1,9 @@
-import { Button, Card, Form, Input, Modal, Popconfirm, Select, Space, Table, Tag, type TableColumnsType } from 'antd';
+import { Button, Card, Form, Input, Popconfirm, Select, Space, Table, Tag, type TableColumnsType } from 'antd';
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { feesApi } from '../../api/feesApi';
 import ErrorNotice from '../../components/ErrorNotice';
+import FormModal from '../../components/FormModal';
 import MoneyText from '../../components/MoneyText';
 import PageHeader from '../../components/PageHeader';
 import StatusTag from '../../components/StatusTag';
@@ -30,38 +31,28 @@ function WaiveModal({ fee, onClose }: { fee: KhoanPhi | null; onClose: () => voi
   });
 
   return (
-    <Modal
+    <FormModal<{ lyDo: string }>
       open={fee !== null}
       title="Miễn khoản phí"
       okText="Xác nhận miễn"
-      cancelText="Đóng"
+      form={form}
       confirmLoading={waive.isPending}
-      onOk={() => form.submit()}
-      onCancel={onClose}
-      afterClose={() => setFormError(null)}
-      destroyOnHidden
-      modalRender={(node) => (
-        <Form
-          form={form}
-          layout="vertical"
-          requiredMark={false}
-          clearOnDestroy
-          onFinish={({ lyDo }) => {
-            if (!fee) return;
-            setFormError(null);
-            waive.mutate({ id: fee.maKhoanPhi, lyDo });
-          }}
-        >
-          {node}
-        </Form>
-      )}
+      error={formError}
+      onCancel={() => {
+        setFormError(null);
+        onClose();
+      }}
+      onFinish={({ lyDo }) => {
+        if (!fee) return;
+        setFormError(null);
+        waive.mutate({ id: fee.maKhoanPhi, lyDo });
+      }}
     >
       {fee && (
         <p>
           {fee.hoTenBanDoc} – {loaiPhiMeta[fee.loaiPhi].label}: <strong>{formatMoney(fee.soTien)}</strong>
         </p>
       )}
-      <ErrorNotice description={formError} />
       <Form.Item
         label="Lý do miễn phí"
         name="lyDo"
@@ -69,7 +60,7 @@ function WaiveModal({ fee, onClose }: { fee: KhoanPhi | null; onClose: () => voi
       >
         <Input.TextArea rows={3} autoFocus />
       </Form.Item>
-    </Modal>
+    </FormModal>
   );
 }
 

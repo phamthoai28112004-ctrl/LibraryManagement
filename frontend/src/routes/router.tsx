@@ -1,5 +1,5 @@
 import { lazy } from 'react';
-import { Navigate, createBrowserRouter } from 'react-router';
+import { createBrowserRouter } from 'react-router';
 import AccountLayout from '../layouts/AccountLayout';
 import AdminLayout from '../layouts/AdminLayout';
 import PublicLayout from '../layouts/PublicLayout';
@@ -29,6 +29,18 @@ const LoansPage = lazy(() => import('../pages/admin/LoansPage'));
 const BorrowRequestsPage = lazy(() => import('../pages/admin/BorrowRequestsPage'));
 const ReservationsPage = lazy(() => import('../pages/admin/ReservationsPage'));
 const FeesPage = lazy(() => import('../pages/admin/FeesPage'));
+const DashboardPage = lazy(() => import('../pages/admin/DashboardPage'));
+const BooksAdminPage = lazy(() => import('../pages/admin/BooksAdminPage'));
+const BookNewPage = lazy(() => import('../pages/admin/BookNewPage'));
+const BookEditPage = lazy(() => import('../pages/admin/BookEditPage'));
+const CatalogPage = lazy(() => import('../pages/admin/CatalogPage'));
+const ReadersPage = lazy(() => import('../pages/admin/ReadersPage'));
+const ReaderDetailPage = lazy(() => import('../pages/admin/ReaderDetailPage'));
+const InventoriesPage = lazy(() => import('../pages/admin/InventoriesPage'));
+const InventoryDetailPage = lazy(() => import('../pages/admin/InventoryDetailPage'));
+const ReportsPage = lazy(() => import('../pages/admin/ReportsPage'));
+const UsersPage = lazy(() => import('../pages/admin/UsersPage'));
+const SettingsPage = lazy(() => import('../pages/admin/SettingsPage'));
 
 export const router = createBrowserRouter([
   {
@@ -38,13 +50,29 @@ export const router = createBrowserRouter([
       {
         element: <AdminLayout />,
         children: [
-          { index: true, element: <Navigate to="circulation/borrow" replace /> },
+          { index: true, element: <DashboardPage /> },
           { path: 'circulation/borrow', element: <BorrowCounterPage /> },
           { path: 'circulation/return', element: <ReturnCounterPage /> },
           { path: 'loans', element: <LoansPage /> },
           { path: 'borrow-requests', element: <BorrowRequestsPage /> },
           { path: 'reservations', element: <ReservationsPage /> },
           { path: 'fees', element: <FeesPage /> },
+          { path: 'books', element: <BooksAdminPage /> },
+          { path: 'books/new', element: <BookNewPage /> },
+          { path: 'books/:id', element: <BookEditPage /> },
+          { path: 'catalog', element: <CatalogPage /> },
+          { path: 'readers', element: <ReadersPage /> },
+          { path: 'readers/:id', element: <ReaderDetailPage /> },
+          { path: 'inventories', element: <InventoriesPage /> },
+          { path: 'inventories/:id', element: <InventoryDetailPage /> },
+          { path: 'reports', element: <ReportsPage /> },
+          {
+            element: <ProtectedRoute roles={[Role.Admin]} />,
+            children: [
+              { path: 'users', element: <UsersPage /> },
+              { path: 'settings', element: <SettingsPage /> },
+            ],
+          },
           { path: '*', element: <NotFoundPage /> },
         ],
       },

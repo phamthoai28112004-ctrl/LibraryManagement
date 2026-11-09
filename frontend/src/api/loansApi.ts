@@ -16,7 +16,6 @@ export const loansApi = {
   eligibility: (soThe: string) => http.get<Eligibility>(`/loans/eligibility/${encodeURIComponent(soThe)}`),
   create: (body: TaoPhieuMuonRequest) => http.post<PhieuMuon>('/loans', body),
   list: (params: LoanParams) => http.get<PagedResult<PhieuMuon>>('/loans', { params }),
-  get: (id: number) => http.get<PhieuMuon>(`/loans/${id}`),
   returnPreview: (maCaBiet: string) =>
     http.get<ReturnPreview>(`/loans/return-preview/${encodeURIComponent(maCaBiet)}`),
   returnBook: (body: TraSachRequest) => http.post<KetQuaTraSach>('/loans/return', body),
