@@ -15,7 +15,20 @@ dayjs.locale('vi');
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <ConfigProvider locale={viVN} theme={{ token: { colorPrimary: '#0f766e', borderRadius: 8 } }}>
+    <ConfigProvider
+      locale={viVN}
+      theme={{
+        token: {
+          colorPrimary: '#0f766e',
+          // Dải màu antd tự sinh từ teal đậm cho nền chọn quá tối, đặt lại cho dễ đọc.
+          colorPrimaryBg: '#e6f4f1',
+          colorPrimaryBgHover: '#cdeae4',
+          controlItemBgActive: '#e6f4f1',
+          controlItemBgActiveHover: '#cdeae4',
+          borderRadius: 8,
+        },
+      }}
+    >
       <AntApp>
         <QueryClientProvider client={queryClient}>
           <AuthProvider>

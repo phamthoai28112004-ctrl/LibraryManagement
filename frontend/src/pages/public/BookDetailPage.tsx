@@ -1,21 +1,23 @@
 import { LeftOutlined } from '@ant-design/icons';
 import { Alert, Button, Card, Col, Descriptions, Row, Space, Tag, Typography } from 'antd';
-import { Link, useLocation, useNavigate, useParams } from 'react-router';
+import { Link, useParams } from 'react-router';
 import BookCover from '../../components/BookCover';
 import ErrorNotice from '../../components/ErrorNotice';
 import MoneyText from '../../components/MoneyText';
 import PageSpin from '../../components/PageSpin';
 import { useAuth } from '../../hooks/useAuth';
 import { useBook } from '../../hooks/useBooks';
+import BookActions from './BookActions';
+import NotFoundPage from './NotFoundPage';
 
 export default function BookDetailPage() {
   const { id } = useParams();
   const bookId = Number(id);
-  const book = useBook(Number.isInteger(bookId) && bookId > 0 ? bookId : undefined);
-  const { isAuthenticated, isStaff } = useAuth();
-  const navigate = useNavigate();
-  const location = useLocation();
+  const validId = Number.isInteger(bookId) && bookId > 0;
+  const book = useBook(validId ? bookId : undefined);
+  const { isStaff } = useAuth();
 
+  if (!validId) return <NotFoundPage />;
   if (book.isPending) return <PageSpin />;
   if (book.isError) {
     return (
@@ -30,7 +32,6 @@ export default function BookDetailPage() {
 
   const data = book.data;
   const available = data.soBanSanSang > 0;
-  const goLogin = () => void navigate('/login', { state: { from: location.pathname } });
 
   return (
     <div className="page-container">
@@ -85,15 +86,9 @@ export default function BookDetailPage() {
               </Descriptions.Item>
             </Descriptions>
 
-            {!isStaff && (
-              <div style={{ marginTop: 20 }}>
-                {!isAuthenticated && (
-                  <Button type="primary" size="large" onClick={goLogin}>
-                    {available ? 'Đăng ký mượn' : 'Đặt trước'}
-                  </Button>
-                )}
-              </div>
-            )}
+            <div style={{ marginTop: 20 }}>
+              <BookActions book={data} />
+            </div>
             {isStaff && (
               <Alert
                 style={{ marginTop: 20 }}

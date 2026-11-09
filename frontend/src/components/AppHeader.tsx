@@ -2,6 +2,7 @@ import { BookOutlined } from '@ant-design/icons';
 import { Button, Menu, type MenuProps } from 'antd';
 import { Link, useLocation } from 'react-router';
 import { useAuth } from '../hooks/useAuth';
+import NotificationBell from './NotificationBell';
 import UserMenu from './UserMenu';
 
 const NAV_ITEMS: MenuProps['items'] = [
@@ -23,7 +24,10 @@ export default function AppHeader() {
         <Menu mode="horizontal" items={NAV_ITEMS} selectedKeys={[selected]} className="app-header__menu" />
         <div className="app-header__actions">
           {isAuthenticated ? (
-            <UserMenu />
+            <>
+              <NotificationBell />
+              <UserMenu />
+            </>
           ) : (
             <>
               <Link to="/login">
