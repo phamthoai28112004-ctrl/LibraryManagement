@@ -10,7 +10,8 @@ publish/
 # Logs & uploads
 logs/
 *.log
-backend/src/Library.Api/wwwroot/uploads/
+backend/src/Library.Api/wwwroot/*
+!backend/src/Library.Api/wwwroot/.gitkeep
 
 # Frontend
 node_modules/

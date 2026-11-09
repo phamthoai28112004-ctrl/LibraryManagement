@@ -475,8 +475,14 @@ a {
 }
 
 @media print {
+  body {
+    background: #fff !important;
+  }
+
+  /* Tắt transition: antd chuyển dần visibility nên phần bị ẩn có thể vẫn lọt vào bản in. */
   body * {
     visibility: hidden !important;
+    transition: none !important;
   }
 
   .print-area,

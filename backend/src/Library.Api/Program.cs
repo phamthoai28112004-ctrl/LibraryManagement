@@ -155,6 +155,7 @@ var app = builder.Build();
 
 // ---- Pipeline ----
 app.UseMiddleware<ExceptionHandlingMiddleware>();
+if (!app.Environment.IsDevelopment()) app.UseMiddleware<SecurityHeadersMiddleware>();
 app.UseSerilogRequestLogging();
 app.UseHttpsRedirection();
 app.UseStaticFiles();

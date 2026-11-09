@@ -79,9 +79,19 @@ export default function BookEditPage() {
       <div style={{ marginTop: 8 }}>
         <PageHeader
           title={data.tenSach}
-          subtitle={`${data.soBanSanSang}/${data.tongSoBan} bản sẵn sàng${
-            data.soNguoiDangCho > 0 ? ` · ${data.soNguoiDangCho} người đang chờ` : ''
-          }`}
+          subtitle={
+            <>
+              {data.soBanSanSang}/{data.tongSoBan} bản sẵn sàng
+              {data.soNguoiDangCho > 0 && (
+                <>
+                  {' · '}
+                  <Link to={`/admin/reservations?maDauSach=${data.maDauSach}`} style={{ color: 'var(--app-primary)' }}>
+                    {data.soNguoiDangCho} người đang chờ
+                  </Link>
+                </>
+              )}
+            </>
+          }
           extra={
             <Space wrap>
               <Link to={`/books/${data.maDauSach}`}>

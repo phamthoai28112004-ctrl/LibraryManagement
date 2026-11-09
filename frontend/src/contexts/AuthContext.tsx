@@ -20,9 +20,9 @@ export function AuthProvider({ children }: PropsWithChildren) {
 
   const logout = useCallback(() => {
     clearSession();
-    queryClient.clear();
-    setSession(null);
-  }, [queryClient]);
+    // Tải lại trang thay vì đổi state: xóa sạch dữ liệu phiên cũ và ProtectedRoute không kịp chuyển sang /login.
+    window.location.assign('/');
+  }, []);
 
   const updateDisplayName = useCallback((hoTen: string) => {
     const current = loadSession();

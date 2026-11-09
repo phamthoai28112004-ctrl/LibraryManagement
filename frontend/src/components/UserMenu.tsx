@@ -20,14 +20,9 @@ export default function UserMenu() {
     { key: 'logout', icon: <LogoutOutlined />, danger: true, label: 'Đăng xuất' },
   ];
 
-  const onClick: MenuProps['onClick'] = async ({ key }) => {
-    if (key === 'logout') {
-      // Rời trang được bảo vệ trước, nếu không ProtectedRoute sẽ chuyển sang /login.
-      await navigate('/');
-      logout();
-    } else {
-      await navigate(key);
-    }
+  const onClick: MenuProps['onClick'] = ({ key }) => {
+    if (key === 'logout') logout();
+    else void navigate(key);
   };
 
   return (
