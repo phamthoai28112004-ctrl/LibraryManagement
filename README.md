@@ -79,6 +79,19 @@ Mở <http://localhost:5080>. Nếu máy dùng instance SQL Server khác, đặt
 
 Bản demo tắt Swagger, không nạp dữ liệu mẫu và gửi header Content-Security-Policy. Muốn dùng chức năng quên mật khẩu, cấu hình mục `Smtp` qua biến môi trường (`Smtp__Host`, `Smtp__User`, `Smtp__Password`, `Smtp__From`).
 
+## Ảnh bìa mẫu
+
+Dữ liệu mẫu có sẵn ảnh bìa cho 80/150 đầu sách (nguồn: [Open Library](https://openlibrary.org), dùng để minh họa). Ảnh nằm trong `backend/src/Library.Infrastructure/Persistence/Seed/covers/`, được nhúng vào assembly và phục vụ tại `/seed-covers/...`; trường `anhBia` trong `Seed/data/dau-sach.json` chỉ ra tệp của từng sách. Sách chưa có ảnh hiển thị bìa màu tự sinh.
+
+Khi chạy ở Development, seeder gán ảnh mẫu cho các đầu sách còn trống ảnh (kể cả CSDL đã seed từ trước) và không ghi đè ảnh do thủ thư tải lên. Ảnh tải lên qua giao diện vẫn lưu ở `wwwroot/uploads/covers`.
+
+```powershell
+# Tìm và tải ảnh cho sách mới thêm vào dau-sach.json (cần Python 3.10+ và Pillow)
+python scripts/fetch-covers.py
+```
+
+Nên xem lại ảnh sau khi tải vì tìm theo tên đôi khi lấy nhầm bìa. Ảnh sai thì xóa tệp và đặt `"anhBia": ""` để script bỏ qua; muốn dùng ảnh tự chọn thì chép tệp `.jpg` vào thư mục trên và ghi tên tệp vào `anhBia`.
+
 ## Tài khoản mẫu
 
 | Tên đăng nhập | Mật khẩu | Vai trò | Ghi chú |
@@ -112,5 +125,6 @@ frontend/
     components/              Thành phần dùng chung
     utils/                   Định dạng, enum, kiểm tra dữ liệu
 scripts/build-demo.ps1       Đóng gói bản demo
+scripts/fetch-covers.py      Tải ảnh bìa cho dữ liệu mẫu
 docs/SPEC.md                 Đặc tả nghiệp vụ, CSDL, API, màn hình
 ```

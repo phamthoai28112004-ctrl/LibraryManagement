@@ -12,7 +12,8 @@
     "giaBia": 240000,
     "moTa": "Nguyên tắc và ví dụ thực tế để viết mã nguồn dễ đọc, dễ bảo trì.",
     "soBanSao": 4,
-    "viTriKe": "LT-01"
+    "viTriKe": "LT-01",
+    "anhBia": "clean-code.jpg"
   },
   {
     "ten": "The Clean Coder",
@@ -27,7 +28,8 @@
     "giaBia": 240000,
     "moTa": "Chuẩn mực nghề nghiệp, cách ước lượng và quản lý thời gian của lập trình viên chuyên nghiệp.",
     "soBanSao": 2,
-    "viTriKe": "LT-01"
+    "viTriKe": "LT-01",
+    "anhBia": "the-clean-coder.jpg"
   },
   {
     "ten": "The C Programming Language",
@@ -42,7 +44,8 @@
     "giaBia": 235000,
     "moTa": "Giáo trình kinh điển về ngôn ngữ C do chính những người thiết kế ra nó biên soạn.",
     "soBanSao": 4,
-    "viTriKe": "LT-01"
+    "viTriKe": "LT-01",
+    "anhBia": "the-c-programming-language.jpg"
   },
   {
     "ten": "The Practice of Programming",
@@ -57,7 +60,8 @@
     "giaBia": 285000,
     "moTa": "Phong cách lập trình, thiết kế, gỡ lỗi, kiểm thử và tối ưu hiệu năng.",
     "soBanSao": 2,
-    "viTriKe": "LT-01"
+    "viTriKe": "LT-01",
+    "anhBia": "the-practice-of-programming.jpg"
   },
   {
     "ten": "The Go Programming Language",
@@ -72,7 +76,8 @@
     "giaBia": 245000,
     "moTa": "Giáo trình ngôn ngữ Go với nhiều ví dụ về lập trình đồng thời.",
     "soBanSao": 2,
-    "viTriKe": "LT-01"
+    "viTriKe": "LT-01",
+    "anhBia": "the-go-programming-language.jpg"
   },
   {
     "ten": "The C++ Programming Language",
@@ -87,7 +92,8 @@
     "giaBia": 285000,
     "moTa": "Tài liệu tham khảo toàn diện về C++ của người tạo ra ngôn ngữ.",
     "soBanSao": 3,
-    "viTriKe": "LT-01"
+    "viTriKe": "LT-01",
+    "anhBia": "the-cpp-programming-language.jpg"
   },
   {
     "ten": "A Tour of C++",
@@ -102,7 +108,8 @@
     "giaBia": 265000,
     "moTa": "Giới thiệu ngắn gọn các tính năng cốt lõi của C++ hiện đại.",
     "soBanSao": 2,
-    "viTriKe": "LT-02"
+    "viTriKe": "LT-02",
+    "anhBia": "a-tour-of-c.jpg"
   },
   {
     "ten": "Programming: Principles and Practice Using C++",
@@ -117,7 +124,8 @@
     "giaBia": 245000,
     "moTa": "Giáo trình nhập môn lập trình dùng C++ cho sinh viên.",
     "soBanSao": 3,
-    "viTriKe": "LT-02"
+    "viTriKe": "LT-02",
+    "anhBia": "programming-principles-and-practice-using-c.jpg"
   },
   {
     "ten": "The Design and Evolution of C++",
@@ -132,7 +140,8 @@
     "giaBia": 290000,
     "moTa": "Lịch sử hình thành và các quyết định thiết kế của ngôn ngữ C++.",
     "soBanSao": 1,
-    "viTriKe": "LT-02"
+    "viTriKe": "LT-02",
+    "anhBia": "the-design-and-evolution-of-c.jpg"
   },
   {
     "ten": "Java: The Complete Reference",
@@ -147,7 +156,8 @@
     "giaBia": 270000,
     "moTa": "Tài liệu tham khảo đầy đủ về ngôn ngữ và thư viện Java.",
     "soBanSao": 3,
-    "viTriKe": "LT-02"
+    "viTriKe": "LT-02",
+    "anhBia": "java-the-complete-reference.jpg"
   },
   {
     "ten": "C++: The Complete Reference",
@@ -162,7 +172,8 @@
     "giaBia": 245000,
     "moTa": "Tài liệu tham khảo đầy đủ về ngôn ngữ C++.",
     "soBanSao": 2,
-    "viTriKe": "LT-02"
+    "viTriKe": "LT-02",
+    "anhBia": "cpp-the-complete-reference.jpg"
   },
   {
     "ten": "C: The Complete Reference",
@@ -177,7 +188,8 @@
     "giaBia": 245000,
     "moTa": "Tài liệu tham khảo đầy đủ về ngôn ngữ C.",
     "soBanSao": 2,
-    "viTriKe": "LT-02"
+    "viTriKe": "LT-02",
+    "anhBia": ""
   },
   {
     "ten": "C#: The Complete Reference",
@@ -192,7 +204,8 @@
     "giaBia": 220000,
     "moTa": "Tài liệu tham khảo đầy đủ về ngôn ngữ C#.",
     "soBanSao": 2,
-    "viTriKe": "LT-03"
+    "viTriKe": "LT-03",
+    "anhBia": "csharp-the-complete-reference.jpg"
   },
   {
     "ten": "Java: A Beginner's Guide",
@@ -207,7 +220,8 @@
     "giaBia": 265000,
     "moTa": "Hướng dẫn nhập môn Java từng bước cho người mới học.",
     "soBanSao": 2,
-    "viTriKe": "LT-03"
+    "viTriKe": "LT-03",
+    "anhBia": "java-a-beginner-s-guide.jpg"
   },
   {
     "ten": "C++: A Beginner's Guide",
@@ -237,7 +251,8 @@
     "giaBia": 270000,
     "moTa": "Giáo trình Python chi tiết từ cơ bản đến các tính năng nâng cao.",
     "soBanSao": 3,
-    "viTriKe": "LT-03"
+    "viTriKe": "LT-03",
+    "anhBia": "learning-python.jpg"
   },
   {
     "ten": "Programming Python",
@@ -252,7 +267,8 @@
     "giaBia": 225000,
     "moTa": "Xây dựng ứng dụng thực tế với Python: giao diện, mạng, cơ sở dữ liệu.",
     "soBanSao": 2,
-    "viTriKe": "LT-03"
+    "viTriKe": "LT-03",
+    "anhBia": "programming-python.jpg"
   },
   {
     "ten": "The Art of Computer Programming, Volume 1: Fundamental Algorithms",
@@ -267,7 +283,8 @@
     "giaBia": 295000,
     "moTa": "Tập 1 bộ sách kinh điển: khái niệm cơ bản, cấu trúc thông tin.",
     "soBanSao": 2,
-    "viTriKe": "TT-01"
+    "viTriKe": "TT-01",
+    "anhBia": ""
   },
   {
     "ten": "The Art of Computer Programming, Volume 2: Seminumerical Algorithms",
@@ -282,7 +299,8 @@
     "giaBia": 230000,
     "moTa": "Tập 2: số ngẫu nhiên và số học trên máy tính.",
     "soBanSao": 2,
-    "viTriKe": "TT-01"
+    "viTriKe": "TT-01",
+    "anhBia": "the-art-of-computer-programming-volume-2-seminumerical-algorithms.jpg"
   },
   {
     "ten": "The Art of Computer Programming, Volume 3: Sorting and Searching",
@@ -297,7 +315,8 @@
     "giaBia": 295000,
     "moTa": "Tập 3: các giải thuật sắp xếp và tìm kiếm.",
     "soBanSao": 2,
-    "viTriKe": "TT-01"
+    "viTriKe": "TT-01",
+    "anhBia": "the-art-of-computer-programming-volume-3-sorting-and-searching.jpg"
   },
   {
     "ten": "The Art of Computer Programming, Volume 4A: Combinatorial Algorithms, Part 1",
@@ -312,7 +331,8 @@
     "giaBia": 245000,
     "moTa": "Tập 4A: các giải thuật tổ hợp.",
     "soBanSao": 1,
-    "viTriKe": "TT-01"
+    "viTriKe": "TT-01",
+    "anhBia": "the-art-of-computer-programming-volume-4a-combinatorial-algorithms-part-1.jpg"
   },
   {
     "ten": "The TeXbook",
@@ -327,7 +347,8 @@
     "giaBia": 295000,
     "moTa": "Sách hướng dẫn hệ soạn thảo văn bản TeX do chính tác giả viết.",
     "soBanSao": 1,
-    "viTriKe": "TT-01"
+    "viTriKe": "TT-01",
+    "anhBia": "the-texbook.jpg"
   },
   {
     "ten": "Literate Programming",
@@ -342,7 +363,8 @@
     "giaBia": 245000,
     "moTa": "Tuyển tập bài viết về phương pháp lập trình văn học.",
     "soBanSao": 1,
-    "viTriKe": "TT-01"
+    "viTriKe": "TT-01",
+    "anhBia": ""
   },
   {
     "ten": "Introduction to Algorithms",
@@ -357,7 +379,8 @@
     "giaBia": 280000,
     "moTa": "Giáo trình giải thuật toàn diện, được dùng rộng rãi trong các trường đại học.",
     "soBanSao": 5,
-    "viTriKe": "TT-02"
+    "viTriKe": "TT-02",
+    "anhBia": "introduction-to-algorithms.jpg"
   },
   {
     "ten": "Algorithms Unlocked",
@@ -372,7 +395,8 @@
     "giaBia": 235000,
     "moTa": "Giới thiệu các giải thuật cốt lõi bằng ngôn ngữ dễ tiếp cận.",
     "soBanSao": 2,
-    "viTriKe": "TT-02"
+    "viTriKe": "TT-02",
+    "anhBia": "algorithms-unlocked.jpg"
   },
   {
     "ten": "Cấu trúc dữ liệu và giải thuật",
@@ -417,7 +441,8 @@
     "giaBia": 285000,
     "moTa": "Giáo trình hệ điều hành hiện đại với nhiều ví dụ thực tế.",
     "soBanSao": 3,
-    "viTriKe": "HT-01"
+    "viTriKe": "HT-01",
+    "anhBia": "modern-operating-systems.jpg"
   },
   {
     "ten": "Computer Networks",
@@ -432,7 +457,8 @@
     "giaBia": 225000,
     "moTa": "Giáo trình mạng máy tính từ tầng vật lý đến tầng ứng dụng.",
     "soBanSao": 3,
-    "viTriKe": "HT-01"
+    "viTriKe": "HT-01",
+    "anhBia": "computer-networks.jpg"
   },
   {
     "ten": "Structured Computer Organization",
@@ -447,7 +473,8 @@
     "giaBia": 300000,
     "moTa": "Tổ chức máy tính theo cách tiếp cận phân tầng.",
     "soBanSao": 2,
-    "viTriKe": "HT-01"
+    "viTriKe": "HT-01",
+    "anhBia": "structured-computer-organization.jpg"
   },
   {
     "ten": "Operating Systems: Design and Implementation",
@@ -462,7 +489,8 @@
     "giaBia": 295000,
     "moTa": "Thiết kế và cài đặt hệ điều hành qua mã nguồn MINIX.",
     "soBanSao": 1,
-    "viTriKe": "HT-01"
+    "viTriKe": "HT-01",
+    "anhBia": "operating-systems-design-and-implementation.jpg"
   },
   {
     "ten": "Operating System Concepts",
@@ -477,7 +505,8 @@
     "giaBia": 225000,
     "moTa": "Giáo trình khái niệm hệ điều hành, thường gọi là \"sách khủng long\".",
     "soBanSao": 4,
-    "viTriKe": "HT-01"
+    "viTriKe": "HT-01",
+    "anhBia": "operating-system-concepts.jpg"
   },
   {
     "ten": "Database System Concepts",
@@ -492,7 +521,8 @@
     "giaBia": 295000,
     "moTa": "Giáo trình cơ sở dữ liệu: mô hình quan hệ, SQL, giao tác, lưu trữ.",
     "soBanSao": 4,
-    "viTriKe": "HT-01"
+    "viTriKe": "HT-01",
+    "anhBia": "database-system-concepts.jpg"
   },
   {
     "ten": "The Unix Programming Environment",
@@ -507,7 +537,8 @@
     "giaBia": 290000,
     "moTa": "Giới thiệu môi trường lập trình UNIX: shell, công cụ và lập trình hệ thống.",
     "soBanSao": 1,
-    "viTriKe": "HT-02"
+    "viTriKe": "HT-02",
+    "anhBia": "the-unix-programming-environment.jpg"
   },
   {
     "ten": "Computer Organization and Architecture",
@@ -522,7 +553,8 @@
     "giaBia": 285000,
     "moTa": "Tổ chức và kiến trúc máy tính: bộ xử lý, bộ nhớ, vào ra.",
     "soBanSao": 2,
-    "viTriKe": "HT-02"
+    "viTriKe": "HT-02",
+    "anhBia": "computer-organization-and-architecture.jpg"
   },
   {
     "ten": "Cryptography and Network Security",
@@ -537,7 +569,8 @@
     "giaBia": 275000,
     "moTa": "Nguyên lý và thực hành mật mã học và an ninh mạng.",
     "soBanSao": 3,
-    "viTriKe": "HT-02"
+    "viTriKe": "HT-02",
+    "anhBia": "cryptography-and-network-security.jpg"
   },
   {
     "ten": "Operating Systems: Internals and Design Principles",
@@ -552,7 +585,8 @@
     "giaBia": 240000,
     "moTa": "Nguyên lý thiết kế và cấu trúc bên trong của hệ điều hành.",
     "soBanSao": 2,
-    "viTriKe": "HT-02"
+    "viTriKe": "HT-02",
+    "anhBia": "operating-systems-internals-and-design-principles.jpg"
   },
   {
     "ten": "Data and Computer Communications",
@@ -567,7 +601,8 @@
     "giaBia": 255000,
     "moTa": "Truyền thông dữ liệu và mạng máy tính.",
     "soBanSao": 2,
-    "viTriKe": "HT-02"
+    "viTriKe": "HT-02",
+    "anhBia": "data-and-computer-communications.jpg"
   },
   {
     "ten": "Network Security Essentials",
@@ -582,7 +617,8 @@
     "giaBia": 235000,
     "moTa": "Những kiến thức thiết yếu về an ninh mạng.",
     "soBanSao": 2,
-    "viTriKe": "HT-02"
+    "viTriKe": "HT-02",
+    "anhBia": "network-security-essentials.jpg"
   },
   {
     "ten": "Clean Architecture",
@@ -597,7 +633,8 @@
     "giaBia": 255000,
     "moTa": "Nguyên tắc kiến trúc phần mềm sạch, độc lập với framework và cơ sở dữ liệu.",
     "soBanSao": 3,
-    "viTriKe": "PM-01"
+    "viTriKe": "PM-01",
+    "anhBia": "clean-architecture.jpg"
   },
   {
     "ten": "Agile Software Development, Principles, Patterns, and Practices",
@@ -612,7 +649,8 @@
     "giaBia": 220000,
     "moTa": "Nguyên lý SOLID, mẫu thiết kế và thực hành phát triển linh hoạt.",
     "soBanSao": 2,
-    "viTriKe": "PM-01"
+    "viTriKe": "PM-01",
+    "anhBia": "agile-software-development-principles-patterns-and-practices.jpg"
   },
   {
     "ten": "Clean Agile",
@@ -627,7 +665,8 @@
     "giaBia": 300000,
     "moTa": "Trở lại những giá trị gốc của phương pháp phát triển linh hoạt.",
     "soBanSao": 1,
-    "viTriKe": "PM-01"
+    "viTriKe": "PM-01",
+    "anhBia": "clean-agile.jpg"
   },
   {
     "ten": "Refactoring: Improving the Design of Existing Code",
@@ -642,7 +681,8 @@
     "giaBia": 225000,
     "moTa": "Danh mục các kỹ thuật tái cấu trúc mã nguồn có sẵn một cách an toàn.",
     "soBanSao": 3,
-    "viTriKe": "PM-01"
+    "viTriKe": "PM-01",
+    "anhBia": "refactoring-improving-the-design-of-existing-code.jpg"
   },
   {
     "ten": "Patterns of Enterprise Application Architecture",
@@ -657,7 +697,8 @@
     "giaBia": 250000,
     "moTa": "Các mẫu kiến trúc cho ứng dụng doanh nghiệp.",
     "soBanSao": 2,
-    "viTriKe": "PM-01"
+    "viTriKe": "PM-01",
+    "anhBia": "patterns-of-enterprise-application-architecture.jpg"
   },
   {
     "ten": "UML Distilled",
@@ -672,7 +713,8 @@
     "giaBia": 300000,
     "moTa": "Hướng dẫn ngắn gọn về ngôn ngữ mô hình hóa UML.",
     "soBanSao": 2,
-    "viTriKe": "PM-01"
+    "viTriKe": "PM-01",
+    "anhBia": "uml-distilled.jpg"
   },
   {
     "ten": "Analysis Patterns: Reusable Object Models",
@@ -687,7 +729,8 @@
     "giaBia": 230000,
     "moTa": "Các mẫu phân tích tái sử dụng trong mô hình hóa nghiệp vụ.",
     "soBanSao": 1,
-    "viTriKe": "PM-02"
+    "viTriKe": "PM-02",
+    "anhBia": "analysis-patterns-reusable-object-models.jpg"
   },
   {
     "ten": "Software Engineering",
@@ -702,7 +745,8 @@
     "giaBia": 280000,
     "moTa": "Giáo trình kỹ thuật phần mềm: quy trình, yêu cầu, thiết kế, kiểm thử.",
     "soBanSao": 4,
-    "viTriKe": "PM-02"
+    "viTriKe": "PM-02",
+    "anhBia": "software-engineering.jpg"
   },
   {
     "ten": "Engineering Software Products",
@@ -717,7 +761,8 @@
     "giaBia": 265000,
     "moTa": "Kỹ thuật phần mềm hiện đại cho sản phẩm phần mềm.",
     "soBanSao": 2,
-    "viTriKe": "PM-02"
+    "viTriKe": "PM-02",
+    "anhBia": "engineering-software-products.jpg"
   },
   {
     "ten": "Code Complete",
@@ -732,7 +777,8 @@
     "giaBia": 280000,
     "moTa": "Cẩm nang thực hành xây dựng phần mềm chất lượng cao.",
     "soBanSao": 3,
-    "viTriKe": "PM-02"
+    "viTriKe": "PM-02",
+    "anhBia": "code-complete.jpg"
   },
   {
     "ten": "Rapid Development",
@@ -747,7 +793,8 @@
     "giaBia": 225000,
     "moTa": "Chiến lược rút ngắn thời gian phát triển phần mềm.",
     "soBanSao": 1,
-    "viTriKe": "PM-02"
+    "viTriKe": "PM-02",
+    "anhBia": "rapid-development.jpg"
   },
   {
     "ten": "Software Estimation: Demystifying the Black Art",
@@ -762,7 +809,8 @@
     "giaBia": 240000,
     "moTa": "Các kỹ thuật ước lượng thời gian và chi phí phần mềm.",
     "soBanSao": 1,
-    "viTriKe": "PM-02"
+    "viTriKe": "PM-02",
+    "anhBia": "software-estimation-demystifying-the-black-art.jpg"
   },
   {
     "ten": "Test Driven Development: By Example",
@@ -777,7 +825,8 @@
     "giaBia": 290000,
     "moTa": "Phát triển hướng kiểm thử qua ví dụ từng bước.",
     "soBanSao": 2,
-    "viTriKe": "PM-03"
+    "viTriKe": "PM-03",
+    "anhBia": "test-driven-development-by-example.jpg"
   },
   {
     "ten": "Extreme Programming Explained",
@@ -792,7 +841,8 @@
     "giaBia": 260000,
     "moTa": "Giải thích các giá trị và thực hành của Extreme Programming.",
     "soBanSao": 2,
-    "viTriKe": "PM-03"
+    "viTriKe": "PM-03",
+    "anhBia": "extreme-programming-explained.jpg"
   },
   {
     "ten": "Implementation Patterns",
@@ -807,7 +857,8 @@
     "giaBia": 300000,
     "moTa": "Các mẫu viết mã ở mức chi tiết để mã dễ hiểu, dễ thay đổi.",
     "soBanSao": 1,
-    "viTriKe": "PM-03"
+    "viTriKe": "PM-03",
+    "anhBia": "implementation-patterns.jpg"
   },
   {
     "ten": "Smalltalk Best Practice Patterns",
@@ -822,7 +873,8 @@
     "giaBia": 260000,
     "moTa": "Các mẫu lập trình hướng đối tượng rút ra từ cộng đồng Smalltalk.",
     "soBanSao": 1,
-    "viTriKe": "PM-03"
+    "viTriKe": "PM-03",
+    "anhBia": "smalltalk-best-practice-patterns.jpg"
   },
   {
     "ten": "Toán rời rạc",
@@ -897,7 +949,8 @@
     "giaBia": 210000,
     "moTa": "Giáo trình nguyên lý kinh tế học nhập môn.",
     "soBanSao": 3,
-    "viTriKe": "KT-01"
+    "viTriKe": "KT-01",
+    "anhBia": "principles-of-economics.jpg"
   },
   {
     "ten": "Macroeconomics",
@@ -912,7 +965,8 @@
     "giaBia": 190000,
     "moTa": "Giáo trình kinh tế học vĩ mô trung cấp.",
     "soBanSao": 2,
-    "viTriKe": "KT-01"
+    "viTriKe": "KT-01",
+    "anhBia": "macroeconomics.jpg"
   },
   {
     "ten": "Essentials of Economics",
@@ -927,7 +981,8 @@
     "giaBia": 250000,
     "moTa": "Phiên bản rút gọn của Principles of Economics.",
     "soBanSao": 1,
-    "viTriKe": "KT-01"
+    "viTriKe": "KT-01",
+    "anhBia": "essentials-of-economics.jpg"
   },
   {
     "ten": "The Return of Depression Economics and the Crisis of 2008",
@@ -957,7 +1012,8 @@
     "giaBia": 160000,
     "moTa": "Bất bình đẳng thu nhập và chính trị kinh tế nước Mỹ.",
     "soBanSao": 1,
-    "viTriKe": "KT-02"
+    "viTriKe": "KT-02",
+    "anhBia": "the-conscience-of-a-liberal.jpg"
   },
   {
     "ten": "End This Depression Now!",
@@ -972,7 +1028,8 @@
     "giaBia": 250000,
     "moTa": "Đề xuất giải pháp thoát khỏi suy thoái kinh tế.",
     "soBanSao": 1,
-    "viTriKe": "KT-02"
+    "viTriKe": "KT-02",
+    "anhBia": "end-this-depression-now.jpg"
   },
   {
     "ten": "The Age of Diminished Expectations",
@@ -987,7 +1044,8 @@
     "giaBia": 280000,
     "moTa": "Nhập môn các vấn đề kinh tế Mỹ hiện đại.",
     "soBanSao": 1,
-    "viTriKe": "KT-02"
+    "viTriKe": "KT-02",
+    "anhBia": ""
   },
   {
     "ten": "The Wealth of Nations",
@@ -1002,7 +1060,8 @@
     "giaBia": 245000,
     "moTa": "Tác phẩm nền tảng của kinh tế học cổ điển.",
     "soBanSao": 2,
-    "viTriKe": "KT-02"
+    "viTriKe": "KT-02",
+    "anhBia": "the-wealth-of-nations.jpg"
   },
   {
     "ten": "The Theory of Moral Sentiments",
@@ -1017,7 +1076,8 @@
     "giaBia": 245000,
     "moTa": "Tác phẩm về đạo đức học và bản chất con người của Adam Smith.",
     "soBanSao": 1,
-    "viTriKe": "KT-02"
+    "viTriKe": "KT-02",
+    "anhBia": "the-theory-of-moral-sentiments.jpg"
   },
   {
     "ten": "Marketing Management",
@@ -1032,7 +1092,8 @@
     "giaBia": 260000,
     "moTa": "Giáo trình quản trị marketing kinh điển.",
     "soBanSao": 3,
-    "viTriKe": "QT-01"
+    "viTriKe": "QT-01",
+    "anhBia": "marketing-management.jpg"
   },
   {
     "ten": "Principles of Marketing",
@@ -1047,7 +1108,8 @@
     "giaBia": 180000,
     "moTa": "Giáo trình nguyên lý marketing căn bản.",
     "soBanSao": 3,
-    "viTriKe": "QT-01"
+    "viTriKe": "QT-01",
+    "anhBia": "principles-of-marketing.jpg"
   },
   {
     "ten": "Marketing 4.0: Dịch chuyển từ truyền thống sang công nghệ số",
@@ -1077,7 +1139,8 @@
     "giaBia": 160000,
     "moTa": "Marketing hướng tới giá trị và con người.",
     "soBanSao": 1,
-    "viTriKe": "QT-01"
+    "viTriKe": "QT-01",
+    "anhBia": "marketing-3-0.jpg"
   },
   {
     "ten": "Kotler on Marketing",
@@ -1092,7 +1155,8 @@
     "giaBia": 215000,
     "moTa": "Tuyển tập tư tưởng và lời khuyên về marketing.",
     "soBanSao": 1,
-    "viTriKe": "QT-01"
+    "viTriKe": "QT-01",
+    "anhBia": "kotler-on-marketing.jpg"
   },
   {
     "ten": "The Effective Executive",
@@ -1122,7 +1186,8 @@
     "giaBia": 185000,
     "moTa": "Nền tảng của quản trị học hiện đại.",
     "soBanSao": 2,
-    "viTriKe": "QT-02"
+    "viTriKe": "QT-02",
+    "anhBia": "the-practice-of-management.jpg"
   },
   {
     "ten": "Management: Tasks, Responsibilities, Practices",
@@ -1137,7 +1202,8 @@
     "giaBia": 170000,
     "moTa": "Tổng quan toàn diện về nhiệm vụ và trách nhiệm của quản trị.",
     "soBanSao": 1,
-    "viTriKe": "QT-02"
+    "viTriKe": "QT-02",
+    "anhBia": "management-tasks-responsibilities-practices.jpg"
   },
   {
     "ten": "Innovation and Entrepreneurship",
@@ -1152,7 +1218,8 @@
     "giaBia": 160000,
     "moTa": "Thực hành đổi mới sáng tạo và tinh thần khởi nghiệp.",
     "soBanSao": 2,
-    "viTriKe": "QT-02"
+    "viTriKe": "QT-02",
+    "anhBia": "innovation-and-entrepreneurship.jpg"
   },
   {
     "ten": "The Essential Drucker",
@@ -1167,7 +1234,8 @@
     "giaBia": 240000,
     "moTa": "Tuyển chọn những tư tưởng cốt lõi của Peter Drucker.",
     "soBanSao": 1,
-    "viTriKe": "QT-02"
+    "viTriKe": "QT-02",
+    "anhBia": "the-essential-drucker.jpg"
   },
   {
     "ten": "Competitive Strategy",
@@ -1182,7 +1250,8 @@
     "giaBia": 190000,
     "moTa": "Kỹ thuật phân tích ngành và đối thủ cạnh tranh.",
     "soBanSao": 2,
-    "viTriKe": "QT-02"
+    "viTriKe": "QT-02",
+    "anhBia": "competitive-strategy.jpg"
   },
   {
     "ten": "Competitive Advantage",
@@ -1197,7 +1266,8 @@
     "giaBia": 220000,
     "moTa": "Xây dựng và duy trì lợi thế cạnh tranh, chuỗi giá trị.",
     "soBanSao": 2,
-    "viTriKe": "QT-02"
+    "viTriKe": "QT-02",
+    "anhBia": "competitive-advantage.jpg"
   },
   {
     "ten": "On Competition",
@@ -1212,7 +1282,8 @@
     "giaBia": 200000,
     "moTa": "Tuyển tập các bài viết về cạnh tranh và chiến lược.",
     "soBanSao": 1,
-    "viTriKe": "QT-03"
+    "viTriKe": "QT-03",
+    "anhBia": "on-competition.jpg"
   },
   {
     "ten": "The Intelligent Investor",
@@ -1227,7 +1298,8 @@
     "giaBia": 170000,
     "moTa": "Cẩm nang kinh điển về đầu tư giá trị.",
     "soBanSao": 3,
-    "viTriKe": "TC-01"
+    "viTriKe": "TC-01",
+    "anhBia": "the-intelligent-investor.jpg"
   },
   {
     "ten": "Security Analysis",
@@ -1242,7 +1314,8 @@
     "giaBia": 215000,
     "moTa": "Nền tảng phân tích chứng khoán và đầu tư giá trị.",
     "soBanSao": 1,
-    "viTriKe": "TC-01"
+    "viTriKe": "TC-01",
+    "anhBia": "security-analysis.jpg"
   },
   {
     "ten": "The Interpretation of Financial Statements",
@@ -1257,7 +1330,8 @@
     "giaBia": 195000,
     "moTa": "Hướng dẫn đọc hiểu báo cáo tài chính doanh nghiệp.",
     "soBanSao": 1,
-    "viTriKe": "TC-01"
+    "viTriKe": "TC-01",
+    "anhBia": "the-interpretation-of-financial-statements.jpg"
   },
   {
     "ten": "Cho tôi xin một vé đi tuổi thơ",
@@ -1287,7 +1361,8 @@
     "giaBia": 65000,
     "moTa": "Chuyện tình đơn phương của Ngạn dành cho Hà Lan ở làng Đo Đo.",
     "soBanSao": 1,
-    "viTriKe": "VN-01"
+    "viTriKe": "VN-01",
+    "anhBia": "mat-biec.jpg"
   },
   {
     "ten": "Tôi thấy hoa vàng trên cỏ xanh",
@@ -1302,7 +1377,8 @@
     "giaBia": 75000,
     "moTa": "Tuổi thơ ở một làng quê nghèo qua đôi mắt của cậu bé Thiều.",
     "soBanSao": 3,
-    "viTriKe": "VN-01"
+    "viTriKe": "VN-01",
+    "anhBia": "toi-thay-hoa-vang-tren-co-xanh.jpg"
   },
   {
     "ten": "Cô gái đến từ hôm qua",
@@ -1347,7 +1423,8 @@
     "giaBia": 60000,
     "moTa": "Câu chuyện về tình yêu và sự tử tế ở xứ sở những người biết khóc.",
     "soBanSao": 2,
-    "viTriKe": "VN-01"
+    "viTriKe": "VN-01",
+    "anhBia": "ngoi-khoc-tren-cay.jpg"
   },
   {
     "ten": "Tôi là Bêtô",
@@ -1452,7 +1529,8 @@
     "giaBia": 70000,
     "moTa": "Tác phẩm tiêu biểu của văn học hiện thực Việt Nam về bi kịch người nông dân bị tha hóa.",
     "soBanSao": 3,
-    "viTriKe": "VN-03"
+    "viTriKe": "VN-03",
+    "anhBia": "chi-pheo.jpg"
   },
   {
     "ten": "Lão Hạc",
@@ -1527,7 +1605,8 @@
     "giaBia": 55000,
     "moTa": "Cuộc phiêu lưu của chú Dế Mèn qua thế giới loài vật.",
     "soBanSao": 4,
-    "viTriKe": "VN-03"
+    "viTriKe": "VN-03",
+    "anhBia": "de-men-phieu-luu-ky.jpg"
   },
   {
     "ten": "Vợ chồng A Phủ",
@@ -1632,7 +1711,8 @@
     "giaBia": 120000,
     "moTa": "Tiểu thuyết về thân phận người phụ nữ trong xã hội cũ.",
     "soBanSao": 1,
-    "viTriKe": "VN-05"
+    "viTriKe": "VN-05",
+    "anhBia": "lam-di.jpg"
   },
   {
     "ten": "Tắt đèn",
@@ -1707,7 +1787,8 @@
     "giaBia": 135000,
     "moTa": "Tiểu thuyết ba tập về hai nhân vật bước vào một thế giới song song.",
     "soBanSao": 2,
-    "viTriKe": "NN-01"
+    "viTriKe": "NN-01",
+    "anhBia": "1q84.jpg"
   },
   {
     "ten": "Biên niên ký chim vặn dây cót",
@@ -1872,7 +1953,8 @@
     "giaBia": 90000,
     "moTa": "Tiểu thuyết tâm lý về tội ác và sự dằn vặt lương tâm của Raskolnikov.",
     "soBanSao": 3,
-    "viTriKe": "NN-03"
+    "viTriKe": "NN-03",
+    "anhBia": ""
   },
   {
     "ten": "Anh em nhà Karamazov",
@@ -1962,7 +2044,8 @@
     "giaBia": 165000,
     "moTa": "Tiểu thuyết phản địa đàng về xã hội bị giám sát toàn diện.",
     "soBanSao": 3,
-    "viTriKe": "NN-04"
+    "viTriKe": "NN-04",
+    "anhBia": "1984.jpg"
   },
   {
     "ten": "Trại súc vật",
@@ -1992,7 +2075,8 @@
     "giaBia": 140000,
     "moTa": "Hành trình theo đuổi vận mệnh của cậu bé chăn cừu Santiago.",
     "soBanSao": 1,
-    "viTriKe": "NN-04"
+    "viTriKe": "NN-04",
+    "anhBia": "nha-gia-kim.jpg"
   },
   {
     "ten": "Veronika quyết chết",
@@ -2082,7 +2166,8 @@
     "giaBia": 150000,
     "moTa": "Nghệ thuật nói trước công chúng.",
     "soBanSao": 1,
-    "viTriKe": "KS-01"
+    "viTriKe": "KS-01",
+    "anhBia": "the-art-of-public-speaking.jpg"
   },
   {
     "ten": "The Quick and Easy Way to Effective Speaking",

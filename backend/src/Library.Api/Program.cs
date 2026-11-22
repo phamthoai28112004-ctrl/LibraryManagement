@@ -159,6 +159,7 @@ if (!app.Environment.IsDevelopment()) app.UseMiddleware<SecurityHeadersMiddlewar
 app.UseSerilogRequestLogging();
 app.UseHttpsRedirection();
 app.UseStaticFiles();
+app.UseSeedCovers();
 if (corsOrigins.Length > 0) app.UseCors();
 app.UseRateLimiter();
 app.UseAuthentication();

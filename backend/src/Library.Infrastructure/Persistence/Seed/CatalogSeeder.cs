@@ -21,12 +21,13 @@ public class CatalogSeeder(AppDbContext db, IClock clock, ILogger<CatalogSeeder>
     private record TacGiaSeed(string Ten, short? NamSinh, string? QuocTich, string? TieuSu);
     private record DauSachSeed(
         string Ten, string? Isbn, string TheLoai, List<string> TacGia, string? Nxb, short? NamXuatBan,
-        string? NgonNgu, decimal GiaBia, string? MoTa, int SoBanSao, string? ViTriKe);
+        string? NgonNgu, decimal GiaBia, string? MoTa, int SoBanSao, string? ViTriKe, string? AnhBia);
 
     public async Task SeedAsync(CancellationToken cancellationToken = default)
     {
         await SeedDanhMucAsync(cancellationToken);
         await SeedDauSachAsync(cancellationToken);
+        await SeedAnhBiaAsync(cancellationToken);
     }
 
     private async Task SeedDanhMucAsync(CancellationToken cancellationToken)
@@ -117,6 +118,32 @@ public class CatalogSeeder(AppDbContext db, IClock clock, ILogger<CatalogSeeder>
 
         await db.SaveChangesAsync(cancellationToken);
         logger.LogInformation("Seed: đã thêm {SoDauSach} đầu sách và {SoBanSao} bản sao.", soDauSach, soBanSao);
+    }
+
+    /// <summary>
+    /// Gán ảnh bìa mẫu cho đầu sách (khớp theo tên) đang chưa có ảnh. Chạy cả khi DB đã seed từ trước nên
+    /// ảnh mới thêm vào dau-sach.json cũng được bổ sung; không bao giờ ghi đè ảnh do thủ thư tải lên.
+    /// </summary>
+    private async Task SeedAnhBiaAsync(CancellationToken cancellationToken)
+    {
+        var anhTheoTen = new Dictionary<string, string>(StringComparer.Ordinal);
+        foreach (var s in Doc<DauSachSeed>("dau-sach"))
+        {
+            if (string.IsNullOrEmpty(s.AnhBia)) continue;
+            if (SeedCovers.Exists(s.AnhBia)) anhTheoTen[s.Ten] = s.AnhBia;
+            else logger.LogWarning("Seed: thiếu tệp ảnh bìa \"{AnhBia}\" của \"{Ten}\".", s.AnhBia, s.Ten);
+        }
+        if (anhTheoTen.Count == 0) return;
+
+        var tenSach = anhTheoTen.Keys.ToList();
+        var books = await db.DauSachs.Where(x => x.AnhBia == null && tenSach.Contains(x.TenSach)).ToListAsync(cancellationToken);
+        if (books.Count == 0) return;
+
+        foreach (var book in books)
+            book.AnhBia = SeedCovers.UrlFor(anhTheoTen[book.TenSach]);
+
+        await db.SaveChangesAsync(cancellationToken);
+        logger.LogInformation("Seed: đã gán ảnh bìa mẫu cho {SoDauSach} đầu sách.", books.Count);
     }
 
     private static List<T> Doc<T>(string ten)

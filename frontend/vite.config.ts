@@ -10,6 +10,7 @@ export default defineConfig({
     proxy: {
       '/api': 'http://localhost:5080',
       '/uploads': 'http://localhost:5080',
+      '/seed-covers': 'http://localhost:5080',
     },
   },
 })

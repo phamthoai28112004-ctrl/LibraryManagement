@@ -71,6 +71,42 @@ public class SeedTests : IDisposable
     }
 
     [Fact]
+    public async Task Seed_GanAnhBiaMau_BoSungChoSachThieu_KhongGhiDeAnhDaTaiLen()
+    {
+        await _host.SeedAsync();
+
+        int maDaTaiLen, maBiXoaAnh;
+        string anhCu;
+        await using (var scope = _host.NewScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+            var coAnh = await db.DauSachs.Where(x => x.AnhBia != null).OrderBy(x => x.MaDauSach).ToListAsync();
+
+            Assert.NotEmpty(coAnh);
+            Assert.All(coAnh, x =>
+            {
+                Assert.StartsWith(SeedCovers.RequestPath + "/", x.AnhBia);
+                Assert.True(SeedCovers.Exists(x.AnhBia![(SeedCovers.RequestPath.Length + 1)..]), $"Thiếu tệp nhúng cho {x.AnhBia}");
+            });
+
+            // Một cuốn được thủ thư thay ảnh, một cuốn mất ảnh (vd. DB seed trước khi có ảnh mẫu).
+            maDaTaiLen = coAnh[0].MaDauSach;
+            coAnh[0].AnhBia = "/uploads/covers/tu-tai.jpg";
+            maBiXoaAnh = coAnh[1].MaDauSach;
+            anhCu = coAnh[1].AnhBia!;
+            coAnh[1].AnhBia = null;
+            await db.SaveChangesAsync();
+        }
+
+        await _host.SeedAsync();
+
+        await using var scope2 = _host.NewScope();
+        var db2 = scope2.ServiceProvider.GetRequiredService<AppDbContext>();
+        Assert.Equal("/uploads/covers/tu-tai.jpg", (await db2.DauSachs.FindAsync(maDaTaiLen))!.AnhBia);
+        Assert.Equal(anhCu, (await db2.DauSachs.FindAsync(maBiXoaAnh))!.AnhBia);
+    }
+
+    [Fact]
     public async Task Seed_BangDauSachDaCoDuLieu_KhongSeedLaiSachVaKhongDungMaCu()
     {
         await using (var scope = _host.NewScope())

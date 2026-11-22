@@ -18,11 +18,15 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <!-- Phải trùng SeedCovers.ResourceNamespace. -->
+    <SeedCoversNamespace>seed.covers</SeedCoversNamespace>
   </PropertyGroup>
 
   <ItemGroup>
     <!-- Dữ liệu seed nhúng vào assembly để chạy được ở mọi nơi (publish, test) mà không phụ thuộc đường dẫn. -->
     <EmbeddedResource Include="Persistence\Seed\data\*.json" LogicalName="seed/%(Filename)%(Extension)" />
+    <!-- Ảnh bìa mẫu (tải bằng scripts/fetch-covers.py), phục vụ thẳng từ assembly tại /seed-covers (xem SeedCovers). -->
+    <EmbeddedResource Include="Persistence\Seed\covers\*.jpg" LogicalName="$(SeedCoversNamespace).%(Filename)%(Extension)" />
   </ItemGroup>
 
   <ItemGroup>
