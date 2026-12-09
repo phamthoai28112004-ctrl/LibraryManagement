@@ -17,26 +17,28 @@
 
 - [.NET 10 SDK](https://dotnet.microsoft.com/download) (phiên bản ghi trong `global.json`)
 - [Node.js LTS](https://nodejs.org) (22.12 trở lên)
-- SQL Server 2025 Express và SSMS
+- SQL Server Express (2019 trở lên) và SSMS
 - Git
 
 ## Chạy môi trường phát triển
 
-Thực hiện một lần ở thư mục gốc:
+> **Tải về và chạy thử nhanh:** xem [HUONG-DAN-CAI-DAT.md](HUONG-DAN-CAI-DAT.md). Cài phần mềm ở trên, nhấp đúp `run.bat` là xong, không cần chạy script SQL.
+
+Cấu hình mặc định dùng `localhost\SQLEXPRESS` và khóa JWT riêng cho Development trong `appsettings.Development.json`. Máy dùng instance SQL Server khác thì sửa `appsettings.json`, hoặc ghi đè bằng user-secrets để không phải sửa file:
 
 ```powershell
-# Khóa ký JWT: chuỗi ngẫu nhiên, ít nhất 32 ký tự. Không commit.
-dotnet user-secrets set "Jwt:Key" "<chuoi-ngau-nhien-it-nhat-32-ky-tu>" --project backend/src/Library.Api
+dotnet user-secrets set "ConnectionStrings:Default" "Server=TEN-MAY\TEN-INSTANCE;Database=LibraryDb;Trusted_Connection=True;TrustServerCertificate=True" --project backend/src/Library.Api
+```
 
-# Chuỗi kết nối, nếu máy bạn dùng instance khác với appsettings.json
-dotnet user-secrets set "ConnectionStrings:Default" "Server=localhost\SQLEXPRESS;Database=LibraryDb;Trusted_Connection=True;TrustServerCertificate=True" --project backend/src/Library.Api
+Cài thư viện giao diện một lần:
 
+```powershell
 cd frontend
 npm install
 cd ..
 ```
 
-Mở hai terminal:
+Chạy `run.bat`, hoặc mở hai terminal:
 
 ```powershell
 # Terminal 1 – API tại http://localhost:5080, Swagger tại /swagger
