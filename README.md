@@ -81,7 +81,7 @@ Bản demo tắt Swagger, không nạp dữ liệu mẫu và gửi header Conten
 
 ## Ảnh bìa mẫu
 
-Dữ liệu mẫu có sẵn ảnh bìa cho 80/150 đầu sách (nguồn: [Open Library](https://openlibrary.org), dùng để minh họa). Ảnh nằm trong `backend/src/Library.Infrastructure/Persistence/Seed/covers/`, được nhúng vào assembly và phục vụ tại `/seed-covers/...`; trường `anhBia` trong `Seed/data/dau-sach.json` chỉ ra tệp của từng sách. Sách chưa có ảnh hiển thị bìa màu tự sinh.
+Dữ liệu mẫu có sẵn ảnh bìa cho 109/150 đầu sách (nguồn: [Open Library](https://openlibrary.org), dùng để minh họa). Ảnh nằm trong `backend/src/Library.Infrastructure/Persistence/Seed/covers/`, được nhúng vào assembly và phục vụ tại `/seed-covers/...`; trường `anhBia` trong `Seed/data/dau-sach.json` chỉ ra tệp của từng sách. Sách chưa có ảnh hiển thị bìa màu tự sinh.
 
 Khi chạy ở Development, seeder gán ảnh mẫu cho các đầu sách còn trống ảnh (kể cả CSDL đã seed từ trước) và không ghi đè ảnh do thủ thư tải lên. Ảnh tải lên qua giao diện vẫn lưu ở `wwwroot/uploads/covers`.
 

@@ -10,6 +10,7 @@ Chay (can Python 3.10+ va Pillow):
 
 Muon dung anh tu chon: dat tep .jpg vao thu muc covers roi sua "anhBia" bang tay, script se khong ghi de
 (tru khi dung --force / --only).
+Sach dich: them truong "tenGoc" (ten ban goc) de tim theo ten goc.
 Anh tai ve bi sai: xoa tep va dat "anhBia": "" -> script bo qua cuon do, web dung bia mau tu dong.
 Nen xem lai anh sau khi tai: tim theo ten sach doi khi lay nham bia.
 """
@@ -42,7 +43,11 @@ JPEG_QUALITY = 82
 USER_AGENT = "LibraryManagement-seed-script/1.0"
 
 
+google_disabled = False  # Google Books het han muc trong ngay (429) -> bo qua cho het lan chay
+
+
 def http_get(url: str, timeout: int = 20) -> bytes | None:
+    global google_disabled
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     for attempt in range(3):
         try:
@@ -52,6 +57,10 @@ def http_get(url: str, timeout: int = 20) -> bytes | None:
             if e.code in (404, 400):
                 return None
             if e.code == 429:
+                if "googleapis.com" in url:
+                    google_disabled = True
+                    print("  !  Google Books het han muc, bo qua nguon nay.")
+                    return None
                 time.sleep(3 * (attempt + 1))
                 continue
             return None
@@ -131,20 +140,27 @@ def google_image(item: dict) -> bytes | None:
     return http_get(url + "&fife=w480") or http_get(url)
 
 
+def titles(book: dict) -> list[str]:
+    """Ten sach va ten goc (truong "tenGoc", dung cho sach dich) de tim kiem."""
+    return [t for t in (book["ten"], book.get("tenGoc")) if t]
+
+
 def from_google(book: dict) -> bytes | None:
     isbn = (book.get("isbn") or "").replace("-", "")
+    author = book["tacGia"][0] if book.get("tacGia") else ""
     queries = []
     if isbn:
-        queries.append((f"isbn:{isbn}", False))
-    author = book["tacGia"][0] if book.get("tacGia") else ""
-    q = f'intitle:"{book["ten"]}"' + (f' inauthor:"{author}"' if author else "")
-    queries.append((q, True))
-    queries.append((f'intitle:"{book["ten"]}"', True))
+        queries.append((f"isbn:{isbn}", None))
+    for title in titles(book):
+        queries.append((f'intitle:"{title}"' + (f' inauthor:"{author}"' if author else ""), title))
+        queries.append((f'intitle:"{title}"', title))
 
-    for q, check_title in queries:
+    for q, title in queries:
+        if google_disabled:
+            return None
         data = http_json("https://www.googleapis.com/books/v1/volumes?maxResults=5&q=" + urllib.parse.quote(q))
         for item in (data or {}).get("items", []):
-            if check_title and not title_matches(book["ten"], item.get("volumeInfo", {}).get("title")):
+            if title and not title_matches(title, item.get("volumeInfo", {}).get("title")):
                 continue
             raw = google_image(item)
             if raw:
@@ -153,15 +169,22 @@ def from_google(book: dict) -> bytes | None:
 
 
 def from_openlibrary_search(book: dict) -> bytes | None:
-    params = {"title": book["ten"], "limit": "5", "fields": "title,cover_i"}
-    if book.get("tacGia"):
-        params["author"] = book["tacGia"][0]
-    data = http_json("https://openlibrary.org/search.json?" + urllib.parse.urlencode(params))
-    for doc in (data or {}).get("docs", []):
-        if doc.get("cover_i") and title_matches(book["ten"], doc.get("title")):
-            raw = http_get(f"https://covers.openlibrary.org/b/id/{doc['cover_i']}-L.jpg?default=false")
-            if raw:
-                return raw
+    author = book["tacGia"][0] if book.get("tacGia") else None
+    for title in titles(book):
+        attempts = [author] if author else []
+        # Bo tac gia khi ten du dai (it nham) - ten tac gia tren Open Library doi khi viet khac.
+        if len(normalize(title).split()) >= 3 or not author:
+            attempts.append(None)
+        for who in attempts:
+            params = {"title": title, "limit": "5", "fields": "title,cover_i"}
+            if who:
+                params["author"] = who
+            data = http_json("https://openlibrary.org/search.json?" + urllib.parse.urlencode(params))
+            for doc in (data or {}).get("docs", []):
+                if doc.get("cover_i") and title_matches(title, doc.get("title")):
+                    raw = http_get(f"https://covers.openlibrary.org/b/id/{doc['cover_i']}-L.jpg?default=false")
+                    if raw:
+                        return raw
     return None
 
 

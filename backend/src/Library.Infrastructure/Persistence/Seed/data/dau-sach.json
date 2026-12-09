@@ -908,6 +908,7 @@
   },
   {
     "ten": "Nguyên lý kinh tế học – Tập 1: Kinh tế học vi mô",
+    "tenGoc": "Principles of Microeconomics",
     "isbn": null,
     "theLoai": "Kinh tế học",
     "tacGia": [
@@ -919,10 +920,12 @@
     "giaBia": 195000,
     "moTa": "Giáo trình nhập môn kinh tế học vi mô.",
     "soBanSao": 4,
-    "viTriKe": "KT-01"
+    "viTriKe": "KT-01",
+    "anhBia": "nguyen-ly-kinh-te-hoc-tap-1-kinh-te-hoc-vi-mo.jpg"
   },
   {
     "ten": "Nguyên lý kinh tế học – Tập 2: Kinh tế học vĩ mô",
+    "tenGoc": "Principles of Macroeconomics",
     "isbn": null,
     "theLoai": "Kinh tế học",
     "tacGia": [
@@ -934,7 +937,8 @@
     "giaBia": 130000,
     "moTa": "Giáo trình nhập môn kinh tế học vĩ mô.",
     "soBanSao": 4,
-    "viTriKe": "KT-01"
+    "viTriKe": "KT-01",
+    "anhBia": "nguyen-ly-kinh-te-hoc-tap-2-kinh-te-hoc-vi-mo.jpg"
   },
   {
     "ten": "Principles of Economics",
@@ -1113,6 +1117,7 @@
   },
   {
     "ten": "Marketing 4.0: Dịch chuyển từ truyền thống sang công nghệ số",
+    "tenGoc": "Marketing 4.0: Moving from Traditional to Digital",
     "isbn": null,
     "theLoai": "Quản trị & Marketing",
     "tacGia": [
@@ -1171,7 +1176,8 @@
     "giaBia": 155000,
     "moTa": "Năm thói quen giúp nhà quản lý làm việc hiệu quả.",
     "soBanSao": 3,
-    "viTriKe": "QT-01"
+    "viTriKe": "QT-01",
+    "anhBia": "the-effective-executive.jpg"
   },
   {
     "ten": "The Practice of Management",
@@ -1335,6 +1341,7 @@
   },
   {
     "ten": "Cho tôi xin một vé đi tuổi thơ",
+    "tenGoc": "Ticket to Childhood",
     "isbn": null,
     "theLoai": "Văn học Việt Nam",
     "tacGia": [
@@ -1346,7 +1353,8 @@
     "giaBia": 60000,
     "moTa": "Những ký ức tuổi thơ tinh nghịch, trong trẻo của một thế hệ.",
     "soBanSao": 3,
-    "viTriKe": "VN-01"
+    "viTriKe": "VN-01",
+    "anhBia": "cho-toi-xin-mot-ve-di-tuoi-tho.jpg"
   },
   {
     "ten": "Mắt biếc",
@@ -1579,6 +1587,7 @@
   },
   {
     "ten": "Truyện Kiều",
+    "tenGoc": "The Tale of Kieu",
     "isbn": null,
     "theLoai": "Văn học Việt Nam",
     "tacGia": [
@@ -1590,7 +1599,8 @@
     "giaBia": 65000,
     "moTa": "Truyện thơ Nôm kiệt tác của văn học Việt Nam.",
     "soBanSao": 4,
-    "viTriKe": "VN-03"
+    "viTriKe": "VN-03",
+    "anhBia": "truyen-kieu.jpg"
   },
   {
     "ten": "Dế Mèn phiêu lưu ký",
@@ -1655,6 +1665,7 @@
   },
   {
     "ten": "Số đỏ",
+    "tenGoc": "Dumb Luck",
     "isbn": null,
     "theLoai": "Văn học Việt Nam",
     "tacGia": [
@@ -1666,7 +1677,8 @@
     "giaBia": 125000,
     "moTa": "Tiểu thuyết trào phúng về xã hội thành thị Việt Nam đầu thế kỷ XX.",
     "soBanSao": 3,
-    "viTriKe": "VN-04"
+    "viTriKe": "VN-04",
+    "anhBia": "so-do.jpg"
   },
   {
     "ten": "Giông tố",
@@ -1746,6 +1758,7 @@
   },
   {
     "ten": "Rừng Na Uy",
+    "tenGoc": "Norwegian Wood",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1757,10 +1770,12 @@
     "giaBia": 175000,
     "moTa": "Câu chuyện tình yêu và mất mát của chàng sinh viên Toru Watanabe.",
     "soBanSao": 1,
-    "viTriKe": "NN-01"
+    "viTriKe": "NN-01",
+    "anhBia": "rung-na-uy.jpg"
   },
   {
     "ten": "Kafka bên bờ biển",
+    "tenGoc": "Kafka on the Shore",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1792,6 +1807,7 @@
   },
   {
     "ten": "Biên niên ký chim vặn dây cót",
+    "tenGoc": "The Wind-Up Bird Chronicle",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1803,10 +1819,12 @@
     "giaBia": 130000,
     "moTa": "Tiểu thuyết về cuộc tìm kiếm người vợ mất tích của Toru Okada.",
     "soBanSao": 1,
-    "viTriKe": "NN-01"
+    "viTriKe": "NN-01",
+    "anhBia": ""
   },
   {
     "ten": "Xứ sở diệu kỳ tàn bạo và chốn tận cùng thế giới",
+    "tenGoc": "Hard-Boiled Wonderland and the End of the World",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1818,10 +1836,12 @@
     "giaBia": 175000,
     "moTa": "Hai thế giới đan xen: một thế giới tương lai và một thị trấn bí ẩn.",
     "soBanSao": 1,
-    "viTriKe": "NN-01"
+    "viTriKe": "NN-01",
+    "anhBia": "xu-so-dieu-ky-tan-bao-va-chon-tan-cung-the-gioi.jpg"
   },
   {
     "ten": "Tazaki Tsukuru không màu và những năm tháng hành hương",
+    "tenGoc": "Colorless Tsukuru Tazaki and His Years of Pilgrimage",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1837,6 +1857,7 @@
   },
   {
     "ten": "Harry Potter và Hòn đá Phù thủy",
+    "tenGoc": "Harry Potter and the Philosopher's Stone",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1848,10 +1869,12 @@
     "giaBia": 120000,
     "moTa": "Tập 1: cậu bé Harry Potter khám phá thế giới phù thủy.",
     "soBanSao": 1,
-    "viTriKe": "NN-02"
+    "viTriKe": "NN-02",
+    "anhBia": "harry-potter-va-hon-da-phu-thuy.jpg"
   },
   {
     "ten": "Harry Potter và Phòng chứa Bí mật",
+    "tenGoc": "Harry Potter and the Chamber of Secrets",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1863,10 +1886,12 @@
     "giaBia": 185000,
     "moTa": "Tập 2: Harry trở lại Hogwarts và đối mặt Phòng chứa Bí mật.",
     "soBanSao": 3,
-    "viTriKe": "NN-02"
+    "viTriKe": "NN-02",
+    "anhBia": "harry-potter-va-phong-chua-bi-mat.jpg"
   },
   {
     "ten": "Harry Potter và Tên tù nhân ngục Azkaban",
+    "tenGoc": "Harry Potter and the Prisoner of Azkaban",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1878,10 +1903,12 @@
     "giaBia": 125000,
     "moTa": "Tập 3: Sirius Black trốn thoát khỏi nhà tù Azkaban.",
     "soBanSao": 3,
-    "viTriKe": "NN-02"
+    "viTriKe": "NN-02",
+    "anhBia": "harry-potter-va-ten-tu-nhan-nguc-azkaban.jpg"
   },
   {
     "ten": "Harry Potter và Chiếc cốc lửa",
+    "tenGoc": "Harry Potter and the Goblet of Fire",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1893,10 +1920,12 @@
     "giaBia": 80000,
     "moTa": "Tập 4: Harry bị buộc tham gia Giải đấu Tam Pháp thuật.",
     "soBanSao": 3,
-    "viTriKe": "NN-02"
+    "viTriKe": "NN-02",
+    "anhBia": "harry-potter-va-chiec-coc-lua.jpg"
   },
   {
     "ten": "Harry Potter và Hội Phượng hoàng",
+    "tenGoc": "Harry Potter and the Order of the Phoenix",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1908,10 +1937,12 @@
     "giaBia": 75000,
     "moTa": "Tập 5: Hội Phượng hoàng chống lại thế lực của Voldemort.",
     "soBanSao": 2,
-    "viTriKe": "NN-02"
+    "viTriKe": "NN-02",
+    "anhBia": "harry-potter-va-hoi-phuong-hoang.jpg"
   },
   {
     "ten": "Harry Potter và Hoàng tử lai",
+    "tenGoc": "Harry Potter and the Half-Blood Prince",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1923,10 +1954,12 @@
     "giaBia": 75000,
     "moTa": "Tập 6: Harry tìm hiểu quá khứ của Voldemort.",
     "soBanSao": 2,
-    "viTriKe": "NN-02"
+    "viTriKe": "NN-02",
+    "anhBia": "harry-potter-va-hoang-tu-lai.jpg"
   },
   {
     "ten": "Harry Potter và Bảo bối Tử thần",
+    "tenGoc": "Harry Potter and the Deathly Hallows",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1938,10 +1971,12 @@
     "giaBia": 150000,
     "moTa": "Tập 7: cuộc chiến cuối cùng với Voldemort.",
     "soBanSao": 2,
-    "viTriKe": "NN-03"
+    "viTriKe": "NN-03",
+    "anhBia": "harry-potter-va-bao-boi-tu-than.jpg"
   },
   {
     "ten": "Tội ác và hình phạt",
+    "tenGoc": "Crime and Punishment",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1958,6 +1993,7 @@
   },
   {
     "ten": "Anh em nhà Karamazov",
+    "tenGoc": "The Brothers Karamazov",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1969,10 +2005,12 @@
     "giaBia": 135000,
     "moTa": "Tiểu thuyết triết lý về gia đình, đức tin và tội lỗi.",
     "soBanSao": 2,
-    "viTriKe": "NN-03"
+    "viTriKe": "NN-03",
+    "anhBia": "anh-em-nha-karamazov.jpg"
   },
   {
     "ten": "Đêm trắng",
+    "tenGoc": "White Nights",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1984,10 +2022,12 @@
     "giaBia": 150000,
     "moTa": "Truyện vừa về mối tình mong manh trong những đêm trắng ở Sankt-Peterburg.",
     "soBanSao": 1,
-    "viTriKe": "NN-03"
+    "viTriKe": "NN-03",
+    "anhBia": "dem-trang.jpg"
   },
   {
     "ten": "Chiến tranh và hòa bình",
+    "tenGoc": "War and Peace",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -1999,7 +2039,8 @@
     "giaBia": 160000,
     "moTa": "Bộ tiểu thuyết sử thi về nước Nga thời chiến tranh với Napoléon.",
     "soBanSao": 2,
-    "viTriKe": "NN-03"
+    "viTriKe": "NN-03",
+    "anhBia": "chien-tranh-va-hoa-binh.jpg"
   },
   {
     "ten": "Anna Karenina",
@@ -2018,6 +2059,7 @@
   },
   {
     "ten": "Phục sinh",
+    "tenGoc": "Resurrection",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -2029,7 +2071,8 @@
     "giaBia": 115000,
     "moTa": "Tiểu thuyết về sự sám hối và phục sinh tâm hồn của công tước Nekhlyudov.",
     "soBanSao": 1,
-    "viTriKe": "NN-04"
+    "viTriKe": "NN-04",
+    "anhBia": ""
   },
   {
     "ten": "1984",
@@ -2049,6 +2092,7 @@
   },
   {
     "ten": "Trại súc vật",
+    "tenGoc": "Animal Farm",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -2060,7 +2104,8 @@
     "giaBia": 170000,
     "moTa": "Ngụ ngôn về một cuộc cách mạng của loài vật bị biến chất.",
     "soBanSao": 2,
-    "viTriKe": "NN-04"
+    "viTriKe": "NN-04",
+    "anhBia": "trai-suc-vat.jpg"
   },
   {
     "ten": "Nhà giả kim",
@@ -2080,6 +2125,7 @@
   },
   {
     "ten": "Veronika quyết chết",
+    "tenGoc": "Veronika Decides to Die",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -2091,10 +2137,12 @@
     "giaBia": 190000,
     "moTa": "Câu chuyện về cô gái trẻ chọn cái chết rồi tìm lại ý nghĩa cuộc sống.",
     "soBanSao": 2,
-    "viTriKe": "NN-04"
+    "viTriKe": "NN-04",
+    "anhBia": "veronika-quyet-chet.jpg"
   },
   {
     "ten": "Bên bờ sông Piedra tôi đã ngồi khóc",
+    "tenGoc": "By the River Piedra I Sat Down and Wept",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -2110,6 +2158,7 @@
   },
   {
     "ten": "Mười một phút",
+    "tenGoc": "Eleven Minutes",
     "isbn": null,
     "theLoai": "Văn học nước ngoài",
     "tacGia": [
@@ -2121,10 +2170,12 @@
     "giaBia": 155000,
     "moTa": "Câu chuyện về tình yêu và tình dục qua cuộc đời cô gái Maria.",
     "soBanSao": 1,
-    "viTriKe": "NN-05"
+    "viTriKe": "NN-05",
+    "anhBia": "muoi-mot-phut.jpg"
   },
   {
     "ten": "Đắc nhân tâm",
+    "tenGoc": "How to Win Friends and Influence People",
     "isbn": null,
     "theLoai": "Kỹ năng sống",
     "tacGia": [
@@ -2136,10 +2187,12 @@
     "giaBia": 115000,
     "moTa": "Nghệ thuật ứng xử và thu phục lòng người.",
     "soBanSao": 1,
-    "viTriKe": "KS-01"
+    "viTriKe": "KS-01",
+    "anhBia": "dac-nhan-tam.jpg"
   },
   {
     "ten": "Quẳng gánh lo đi và vui sống",
+    "tenGoc": "How to Stop Worrying and Start Living",
     "isbn": null,
     "theLoai": "Kỹ năng sống",
     "tacGia": [
@@ -2151,7 +2204,8 @@
     "giaBia": 105000,
     "moTa": "Những phương pháp thực tế để vượt qua lo âu.",
     "soBanSao": 3,
-    "viTriKe": "KS-01"
+    "viTriKe": "KS-01",
+    "anhBia": "quang-ganh-lo-di-va-vui-song.jpg"
   },
   {
     "ten": "The Art of Public Speaking",
@@ -2182,10 +2236,12 @@
     "giaBia": 185000,
     "moTa": "Hướng dẫn nhanh để nói trước đám đông hiệu quả.",
     "soBanSao": 1,
-    "viTriKe": "KS-01"
+    "viTriKe": "KS-01",
+    "anhBia": "the-quick-and-easy-way-to-effective-speaking.jpg"
   },
   {
     "ten": "Lược sử thời gian",
+    "tenGoc": "A Brief History of Time",
     "isbn": null,
     "theLoai": "Khoa học & Xã hội",
     "tacGia": [
@@ -2197,10 +2253,12 @@
     "giaBia": 170000,
     "moTa": "Nhập môn vũ trụ học từ vụ nổ lớn đến hố đen.",
     "soBanSao": 1,
-    "viTriKe": "KH-01"
+    "viTriKe": "KH-01",
+    "anhBia": "luoc-su-thoi-gian.jpg"
   },
   {
     "ten": "Vũ trụ trong vỏ hạt dẻ",
+    "tenGoc": "The Universe in a Nutshell",
     "isbn": null,
     "theLoai": "Khoa học & Xã hội",
     "tacGia": [
@@ -2212,10 +2270,12 @@
     "giaBia": 185000,
     "moTa": "Tiếp nối Lược sử thời gian với các khám phá vật lý mới.",
     "soBanSao": 2,
-    "viTriKe": "KH-01"
+    "viTriKe": "KH-01",
+    "anhBia": ""
   },
   {
     "ten": "Thiết kế vĩ đại",
+    "tenGoc": "The Grand Design",
     "isbn": null,
     "theLoai": "Khoa học & Xã hội",
     "tacGia": [
@@ -2227,10 +2287,12 @@
     "giaBia": 145000,
     "moTa": "Những câu hỏi lớn về nguồn gốc vũ trụ và vai trò của vật lý.",
     "soBanSao": 2,
-    "viTriKe": "KH-01"
+    "viTriKe": "KH-01",
+    "anhBia": "thiet-ke-vi-dai.jpg"
   },
   {
     "ten": "Câu trả lời ngắn cho những câu hỏi lớn",
+    "tenGoc": "Brief Answers to the Big Questions",
     "isbn": null,
     "theLoai": "Khoa học & Xã hội",
     "tacGia": [
@@ -2242,10 +2304,12 @@
     "giaBia": 200000,
     "moTa": "Hawking trả lời các câu hỏi lớn về vũ trụ, trí tuệ nhân tạo và tương lai loài người.",
     "soBanSao": 2,
-    "viTriKe": "KH-01"
+    "viTriKe": "KH-01",
+    "anhBia": "cau-tra-loi-ngan-cho-nhung-cau-hoi-lon.jpg"
   },
   {
     "ten": "Sapiens: Lược sử loài người",
+    "tenGoc": "Sapiens: A Brief History of Humankind",
     "isbn": null,
     "theLoai": "Khoa học & Xã hội",
     "tacGia": [
@@ -2257,10 +2321,12 @@
     "giaBia": 170000,
     "moTa": "Lịch sử loài người từ thời nguyên thủy đến hiện đại.",
     "soBanSao": 1,
-    "viTriKe": "KH-01"
+    "viTriKe": "KH-01",
+    "anhBia": ""
   },
   {
     "ten": "Homo Deus: Lược sử tương lai",
+    "tenGoc": "Homo Deus: A Brief History of Tomorrow",
     "isbn": null,
     "theLoai": "Khoa học & Xã hội",
     "tacGia": [
@@ -2276,6 +2342,7 @@
   },
   {
     "ten": "21 bài học cho thế kỷ 21",
+    "tenGoc": "21 Lessons for the 21st Century",
     "isbn": null,
     "theLoai": "Khoa học & Xã hội",
     "tacGia": [
@@ -2287,10 +2354,12 @@
     "giaBia": 210000,
     "moTa": "Những thách thức lớn của thế giới đương đại.",
     "soBanSao": 2,
-    "viTriKe": "KH-02"
+    "viTriKe": "KH-02",
+    "anhBia": "21-bai-hoc-cho-the-ky-21.jpg"
   },
   {
     "ten": "Outliers: Những kẻ xuất chúng",
+    "tenGoc": "Outliers: The Story of Success",
     "isbn": null,
     "theLoai": "Khoa học & Xã hội",
     "tacGia": [
@@ -2306,6 +2375,7 @@
   },
   {
     "ten": "Điểm bùng phát",
+    "tenGoc": "The Tipping Point",
     "isbn": null,
     "theLoai": "Khoa học & Xã hội",
     "tacGia": [
@@ -2317,10 +2387,12 @@
     "giaBia": 205000,
     "moTa": "Những thay đổi nhỏ có thể tạo ra hiệu ứng lan rộng như thế nào.",
     "soBanSao": 2,
-    "viTriKe": "KH-02"
+    "viTriKe": "KH-02",
+    "anhBia": "diem-bung-phat.jpg"
   },
   {
     "ten": "Blink: Trong chớp mắt",
+    "tenGoc": "Blink: The Power of Thinking Without Thinking",
     "isbn": null,
     "theLoai": "Khoa học & Xã hội",
     "tacGia": [
